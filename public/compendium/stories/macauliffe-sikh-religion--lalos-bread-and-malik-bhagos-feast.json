@@ -1,0 +1,34 @@
+{
+ "id": "macauliffe-sikh-religion--lalos-bread-and-malik-bhagos-feast",
+ "collectionId": "macauliffe-sikh-religion",
+ "order": 2,
+ "title": "Lalo's Bread and Malik Bhago's Feast",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "From Macauliffe's life of Guru Nanak (1469–1539), the first of the ten Sikh Gurus, which he told from the Janamsakhis, the old lives of the Guru. Mardana, a Muslim minstrel, travelled with the Guru and played the rebeck (rabab) while he sang his hymns. Hindus were divided into four castes, and a Khatri like Nanak was not expected to eat in the house of a Sudar, of the lowest caste. Saiyidpur is Eminabad, now in Pakistan."
+  },
+  {
+   "type": "p",
+   "text": "After a short stay with the holy men with whom he had recently been consorting, the Guru, in company with Mardana, proceeded to Saiyidpur, the present city of Eminabad, in the Gujranwala district of the Panjab. Nanak and his companion took shelter in the house of Lalo, a carpenter. When dinner was ready, Lalo informed the Guru, and asked him to eat it within sacred lines. The Guru said, 'The whole earth is my sacred lines, and he who loveth truth is pure. Wherefore remove doubt from thy mind.' On this Lalo served dinner, and the Guru ate it where he was seated. After two days the Guru desired to take his departure, but was prevailed on by Lalo to make a longer stay. The Guru consented, but soon found himself an object of obloquy because he, the son of a Khatri, abode in the house of a Sudar. After a fortnight, Malik Bhago, steward of the Pathan who owned Saiyidpur, gave a great feast, to which Hindus of all four castes were invited. A Brahman went and told the Guru that, as all the four castes had been invited, he too should partake of Malik Bhago's bounty. The Guru replied, 'I belong not to any of the four castes; why am I invited?' The Brahman replied, 'It is on this account people call thee a heretic. Malik Bhago will be displeased with thee for refusing his hospitality.' On this the Brahman went away, and Malik Bhago fed his guests, but the Guru was not among them."
+  },
+  {
+   "type": "p",
+   "text": "When subsequently Malik Bhago heard of the Guru's absence from the feast, he ordered him to be produced. Bhago inquired why he had not responded to his invitation. The Guru replied, that he was a faqir who did not desire dainty food, but if his eating from the hands of Malik Bhago afforded that functionary any gratification, he would not be found wanting. Malik Bhago was not appeased, but charged the Guru, who was the son of a Khatri, while refusing to attend his feast, with dining with the low-caste Lalo. Upon this the Guru asked Malik Bhago for his share, and at the same time requested Lalo to bring him bread from his house. When both viands arrived, the Guru took Lalo's coarse bread in his right hand and Malik Bhago's dainty bread in his left, and squeezed them both. It is said that from Lalo's bread there issued milk, and from Malik Bhago's, blood. The meaning was that Lalo's bread had been obtained by honest labour and was pure, while Malik Bhago's had been obtained by bribery and oppression and was therefore impure. The Guru hesitated not to accept the former."
+  }
+ ],
+ "workId": "sikh-nanak-lalo",
+ "livingTradition": "Sikhs",
+ "wordCount": 526,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 8.7,
+  "avgSentenceWords": 19.6,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-sikh--lalos-bread-and-malik-bhagos-feast"
+}

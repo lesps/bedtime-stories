@@ -93,7 +93,11 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           extract_buddhist.py: seven Jātaka tales from Cowell's Jātaka
                           (sacred-texts.com's edition), the four omens, the renunciation and the
                           Bo-tree from Rhys Davids's Buddhist Birth Stories, and Kisā Gotamī from
-                          Carus's The Gospel of Buddha)
+                          Carus's The Gospel of Buddha; extract_jain.py: Trisalā's fourteen dreams
+                          (Kalpa Sūtra) and Arishtanemi's wedding (Uttarādhyayana) from Jacobi's
+                          Jaina Sūtras; extract_sikh.py: three stories of Guru Nanak from
+                          Macauliffe's The Sikh Religion, all sacred-texts.com's editions)
+tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
 tools/simplified/*.md     editable source of the simplified retellings (front matter, whose values
                           may be quoted, + paragraphs; a paragraph of `> ` lines is verse)
 tools/build_simplified.py builds simplified collections from those files and links both ways
@@ -148,7 +152,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1194 stories, 108 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1204 stories, 112 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -188,7 +192,7 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-46 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+48 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
@@ -220,10 +224,12 @@ Russian epic heroes, since the Russian collections are fairy-tale books). Regene
   "Christians" (not the Seven Sleepers, a saints' legend), the Qur'an passages "Muslims", and the
   Avesta's Yima and the Zoroastrian creation "Zoroastrians", and the Mahabharata, Vishnu Purana and
   Ramayana passages (both Dutts'), Bharati's Krishna, the three Hindu ‡ retellings and the Tamil Murugan "Hindus", and the
-  Jātaka tales, Rhys Davids's Nidānakathā passages and Carus's Kisā Gotamī "Buddhists"; a retelling
+  Jātaka tales, Rhys Davids's Nidānakathā passages and Carus's Kisā Gotamī "Buddhists", Jacobi's
+  Jain passages "Jains" and Macauliffe's Guru Nanak stories "Sikhs"; a retelling
   inherits its original's (`build_simplified.py`). Their
-  themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU` and `BUDDHIST` in
-  `tag_stories.py`), and the Buddhist ones, like the Bible's and the Qur'an's, not `gods-heroes`. A story sacred to Muslims never has a
+  themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU`, `BUDDHIST`, `JAIN`
+  and `SIKH` in `tag_stories.py`), and the Buddhist, Jain and Sikh ones, like the Bible's and the
+  Qur'an's, not `gods-heroes`. A story sacred to Muslims never has a
   picture, since the prophets are not depicted; the integrity test checks.
 - **Store** (`storage/store.ts`): key `storybook:v1` holds `{ version, settings, favorites,
 progress, history, recentPicks, openStoryId, annotations, storyNotes }`. Progress entries also carry `blockCount` (when
@@ -352,7 +358,7 @@ fine)`.
   `myths-celtic` (Scottish, Manx and Breton), `myths-arthurian`, `myths-finnic` (Finnish,
   Estonian and Sámi), `myths-baltic` (Lithuanian and Latvian), `myths-russian`, `myths-west-slavic` (Polish and Czech),
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
-  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil` or `myths-buddhist` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain` or `myths-sikh` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -398,6 +404,18 @@ fine)`.
   three of the four omens), and Kisā Gotamī from Carus's The Gospel of Buddha (1894). The
   Jātaka retellings end with the Buddha's identification of himself; the others in it are left
   out. The Buddhist retellings use the Sanskrit "Siddhartha" for Rhys Davids's Pāli "Siddhattha".
+- The Jain passages are Hermann Jacobi's Jaina Sūtras (Sacred Books of the East 22, 1884, and 45,
+  1895; a story from vol. 45 carries its `source` and `firstPublished`), from sacred-texts.com's
+  digitization, with Jacobi's section and verse numbers left out. Trisalā's dreams run from her
+  dreams to Mahāvīra's birth (Kalpa Sūtra §§ 32–96); the note says that the embryo's transfer from
+  Devānandā, in the sections before, is a Śvetāmbara belief, and the retelling leaves it out.
+  Arishtanemi's wedding is Uttarādhyayana 22, verses 1–32: the rest of the lecture, Rathanemi
+  tempted by Rāgīmatī undressed in a cave, is left out. The plan's Rishabha story isn't used:
+  Jacobi's Life of Rishabha is dates and numbers, with one sentence on his teaching writing. The
+  Sikh stories are Max Arthur Macauliffe's The Sikh Religion, vol. I (1909), his life of Guru Nanak
+  from the Janamsakhis, from sacred-texts.com (`extract_sikh.py` reads its older markup: hymns in
+  `<dir>`, footnotes in the running text). The Sikh retellings say "Muslim" for Macauliffe's
+  "Musalman" and "Muhammadan".
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 
