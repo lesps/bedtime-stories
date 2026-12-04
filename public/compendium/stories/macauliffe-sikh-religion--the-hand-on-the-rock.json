@@ -1,0 +1,34 @@
+{
+ "id": "macauliffe-sikh-religion--the-hand-on-the-rock",
+ "collectionId": "macauliffe-sikh-religion",
+ "order": 3,
+ "title": "The Hand on the Rock",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "From Macauliffe's life of Guru Nanak (1469–1539), the first of the ten Sikh Gurus, which he told from the Janamsakhis, the old lives of the Guru. Mardana, a Muslim minstrel, travelled with the Guru and played the rebeck (rabab) while he sang his hymns. The Sidhs are yogis whom the Guru had met in the mountains. Hasan Abdal is a town now in Pakistan, and Panja Sahib is the gurdwara, the Sikh temple, built around the rock."
+  },
+  {
+   "type": "p",
+   "text": "After his sojourn with the Sidhs the Guru returned to the plains of the Panjab and travelled in a north westerly direction until he reached Hasan Abdal, then a great centre of Muhammadan religious enthusiasm."
+  },
+  {
+   "type": "p",
+   "text": "There abode on a small hillock a bigoted and selfish priest known as Bawa Wali of Kandhar. The Guru and his minstrel needed water for their evening repast, and it could only be obtained from the Wali. Mardana told him that he and Guru Nanak had arrived, and he advised him to see the Guru, who was a great saint of God. Bawa Wali, who claimed exclusive holiness for himself, became offended on hearing the Guru's praises, and refused the required water. He said if Mardana's master were such a holy man, he ought to provide water for himself. When this reply was communicated to the Guru, he sent Mardana back to the Wali with the message that he himself was a very poor creature of God, and laid no claims to the character of a saint. The Wali paid no heed to this protestation, but persisted in his refusal to afford water to the Guru and his minstrel. The Guru was then compelled to bore a hole near where he had taken shelter, and a stream of water immediately issued forth. Upon this, the Wali's well dried up, there being only a limited supply of water in the locality. The Wali's rage naturally increased, and it is said that he hurled the hillock upon Guru Nanak's unoffending head. The Guru, on seeing the descending volume of earth, raised his right arm to protect himself. It is related that upon this the fall of the hillock was arrested. The impression of the palm of the Guru's hand was left on the descending mass, which is now known as 'Panja Sahib' and held in reverence by the Sikhs."
+  }
+ ],
+ "workId": "sikh-nanak-panja-sahib",
+ "livingTradition": "Sikhs",
+ "wordCount": 389,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 10.3,
+  "avgSentenceWords": 22.3,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-sikh--the-hand-on-the-rock"
+}

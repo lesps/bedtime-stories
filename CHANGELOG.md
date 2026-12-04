@@ -7,6 +7,11 @@ versioning: [SemVer](https://semver.org/).
 
 ### Changed
 
+- The sacred-texts.com page reader, passage cutter and fix-up helper moved from
+  `extract_buddhist.py` into `tools/sacred_texts.py`, shared with the Jain and Sikh extractors. A
+  removed note marker now keeps the space after it ("lines. The", not "lines.The"); the Buddhist
+  stories come out unchanged.
+
 - A collection's `originalLanguage` may now be a three-letter ISO 639-2/3 code where the language
   has no two-letter one (`egy`, Ancient Egyptian); the schema accepted only two letters.
 
@@ -38,6 +43,15 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 31: Jain and Sikh stories, two new collections, two new cultures (`jain`, `sikh`)
+  and two retelling collections (`myths-jain`, `myths-sikh`). From Hermann Jacobi's Jaina Sūtras
+  (`jacobi-jaina-sutras`): Queen Trisalā's fourteen dreams and Mahāvīra's birth (Kalpa Sūtra, 1884)
+  and Arishtanemi's wedding day (Uttarādhyayana, 1895), marked as sacred to Jains. From Max Arthur
+  Macauliffe's The Sikh Religion (1909, `macauliffe-sikh-religion`): Guru Nanak's call at the river
+  Bein, Lalo's bread and Malik Bhago's feast, and the hand on the rock at Hasan Abdal, marked as
+  sacred to Sikhs. All five are `advanced` and retold. Arishtanemi replaces the plan's Rishabha,
+  whose life in Jacobi's Kalpa Sūtra is dates and numbers rather than a story; the river Bein is
+  an addition to the plan's two Sikh stories, as the founding story of the faith.
 - Mythology, part 30: Buddhist stories, three new collections and a new `buddhist` culture, every
   story marked as sacred to Buddhists. Seven Jātaka tales from the Cambridge translation edited by
   E. B. Cowell (`cowell-jataka`; volumes I–III, 1895–97, translated by Robert Chalmers, W. H. D.

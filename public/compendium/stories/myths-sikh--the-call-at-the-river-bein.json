@@ -1,0 +1,108 @@
+{
+ "id": "myths-sikh--the-call-at-the-river-bein",
+ "collectionId": "myths-sikh",
+ "order": 1,
+ "title": "The Call at the River Bein",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "When Nanak was a young man, he worked as a storekeeper for Daulat Khan, the governor of the town of Sultanpur. Every morning, before it was light, he went down to the river Bein nearby to bathe. Then, when the day came, he went to do his work."
+  },
+  {
+   "type": "p",
+   "text": "One day, after bathing, Nanak disappeared into the forest. And in a vision he was taken into the presence of God. He was given a cup of nectar to drink, and he took it gratefully. And God said to him, \"I am with you. I have made you happy, and all who take your name will be happy too. Go and repeat My name, and teach others to do the same. Keep yourself pure, untouched by the world. Repeat My name, give to those in need, wash, worship and pray. I have given you this cup of nectar as a sign of My care for you.\""
+  },
+  {
+   "type": "p",
+   "text": "Nanak stood up, and bowed down to the ground. Then, as the music of heaven played all by itself, he sang:"
+  },
+  {
+   "type": "verse",
+   "text": "If I lived for millions of years, and drank only the air;\nif I lived in a cave where I never saw the sun or the moon, and never slept;\nI still could not tell how great You are. How great shall I call Your name?"
+  },
+  {
+   "type": "verse",
+   "text": "If I became a bird, and flew to a hundred heavens;\nif I had all the paper in the world, and ink that never ran out,\nand a pen that moved like the wind;\nI still could not tell how great You are. How great shall I call Your name?"
+  },
+  {
+   "type": "p",
+   "text": "Then a voice said, \"Nanak, you have seen My glory.\""
+  },
+  {
+   "type": "p",
+   "text": "\"Lord,\" said Nanak, \"what can anyone say, after what I have seen? Even the animals sing Your praises.\" And he said:"
+  },
+  {
+   "type": "verse",
+   "text": "There is but one God, whose name is True,\nthe Creator, without fear and without hatred,\nwho never dies, who was never born, who exists by Himself, great and generous.\nThe True One was in the beginning.\nThe True One is, and was, and always shall be."
+  },
+  {
+   "type": "p",
+   "text": "Then the voice spoke again: \"Nanak, be kind to everyone I look on with kindness, as I am kind to them. My name is God, and you are the Guru.\""
+  },
+  {
+   "type": "p",
+   "text": "And Nanak sang:"
+  },
+  {
+   "type": "verse",
+   "text": "You are an ocean, wise, and knowing all things.\nHow can I, a little fish, find where You end?\nWherever I look, there You are.\nWhen I am sad, I remember You.\nYou are near, You are far, and You are in between.\nYou see and You hear; by Your power You made the world.\nWhatever pleases You, says Nanak, is good."
+  },
+  {
+   "type": "p",
+   "text": "Three days later, Nanak came out of the forest. Everyone had thought that he had drowned in the river, and they could not understand how he had come back to life. He went home, and gave away everything he had to the poor. A great crowd gathered, and the governor came too, and asked what had happened to Nanak. But Nanak did not answer. The governor understood that Nanak had given up the world, and he was sad, and went home."
+  },
+  {
+   "type": "p",
+   "text": "People thought that an evil spirit had got into Nanak, so they sent for a Mulla to drive it out. The Mulla began to write a charm to hang around Nanak's neck. But as he wrote, Nanak said:"
+  },
+  {
+   "type": "verse",
+   "text": "When the field is ruined, where is the harvest?\nShame on those who write God's name and sell it!"
+  },
+  {
+   "type": "p",
+   "text": "The Mulla took no notice, and went on trying to drive out the spirit. At last he called out to it, \"Who are you?\" And Nanak answered:"
+  },
+  {
+   "type": "verse",
+   "text": "Some say that poor Nanak is a spirit, and some that he is a demon,\nand others say that he is a man."
+  },
+  {
+   "type": "p",
+   "text": "So the people decided that Nanak did not have an evil spirit in him after all. Instead, they said, he had gone mad. When Nanak heard that, he asked Mardana to play his rebeck, and he sang:"
+  },
+  {
+   "type": "verse",
+   "text": "Simple Nanak has gone mad for the Lord,\nand knows no one but God.\nWhen someone loves the Lord and thinks little of himself,\nand thinks well of everyone else, people call him mad."
+  },
+  {
+   "type": "p",
+   "text": "After this, Nanak dressed as a holy man, and spent all his time with holy men. For one whole day he said nothing at all. And the next day he said, \"There is no Hindu and no Muslim.\""
+  },
+  {
+   "type": "p",
+   "text": "The Sikhs say that this means that the Hindus and the Muslims had both forgotten what their religions taught them."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Max Arthur Macauliffe's “The Call at the River Bein” in The Sikh Religion (1909). The original is listed under Other versions. Guru Nanak (1469–1539) was the first of the ten Sikh Gurus. The words beginning \"There is but one God\" open the Japji, the morning prayer of the Sikhs. Mardana was the Guru's friend, a Muslim minstrel who played the rebeck, a stringed instrument, and a Mulla is a Muslim teacher."
+  }
+ ],
+ "workId": "sikh-nanak-bein",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "macauliffe-sikh-religion--the-call-at-the-river-bein",
+ "livingTradition": "Sikhs",
+ "wordCount": 836,
+ "readingMinutes": 5,
+ "readingLevel": {
+  "fkGrade": 4.6,
+  "avgSentenceWords": 14.4,
+  "band": "middle"
+ }
+}
