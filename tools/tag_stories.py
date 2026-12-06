@@ -71,6 +71,8 @@ CULTURES = [
     ("mongol", "Mongol"),
     ("altai", "Altai"),
     ("chinese", "Chinese"),
+    ("ainu", "Ainu"),
+    ("ryukyuan", "Ryukyuan"),
 ]
 
 THEMES = [
@@ -215,6 +217,10 @@ COLLECTION_CULTURE = {
     "wilhelm-chinese": "chinese",
     "chinese-sources": "chinese",
     "myths-chinese": "chinese",
+    "chamberlain-kojiki": "japanese",
+    "myths-japanese": "japanese",
+    "ainu-sources": "ainu",
+    "ryukyuan-sources": "ryukyuan",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -323,6 +329,10 @@ MYTH_COLLECTIONS = {
     "wilhelm-chinese",
     "chinese-sources",
     "myths-chinese",
+    "chamberlain-kojiki",
+    "myths-japanese",
+    "ainu-sources",
+    "ryukyuan-sources",
 }
 
 ORIGIN_CULTURE = [
@@ -1055,6 +1065,28 @@ for _sid, _o in {
     "myths-chinese--the-butterfly-lovers": {"add": ["legends", "magic"], "remove": ["tricksters", "wishes", "gods-heroes", "kindness"]},
     "myths-chinese--the-great-race": {"add": ["how-things-began", "tricksters", "gentle"], "remove": ["monsters", "kindness", "gods-heroes"]},
     "myths-chinese--nian-the-new-year-monster": {"add": ["how-things-began", "legends"], "remove": ["gods-heroes"]},
+}.items():
+    OVERRIDES[_sid] = _o
+# Japanese, Ainu and Ryukyuan: all sacred to living traditions, so never "magic" or "ghosts".
+# Chamberlain's Kojiki passages share their retellings' themes.
+JAPANESE = {
+    ("chamberlain-kojiki--mount-tema-and-the-nether-distant-land", "okuninushi-and-his-brothers"):
+        {"add": ["family", "quests", "animals", "legends"], "remove": ["royalty"]},
+    ("chamberlain-kojiki--the-descent-of-the-august-grandchild", "ninigi-and-the-two-princesses"):
+        {"add": ["royalty", "family", "how-things-began", "legends"], "remove": ["gentle"]},
+}
+for (_orig, _retold), _o in JAPANESE.items():
+    OVERRIDES[_orig] = OVERRIDES[f"myths-japanese--{_retold}"] = _o
+for _sid, _o in {
+    "myths-japanese--the-moon-god-and-the-food-goddess": {"add": ["how-things-began", "legends"], "remove": ["kindness"]},
+    "ainu-sources--the-owl-gods-song": {"add": ["kindness", "greed-pride", "underdogs"]},
+    "ainu-sources--the-hares-song": {"add": ["how-things-began"], "remove": ["fools"]},
+    "ainu-sources--the-wolf-cubs-song": {"add": ["how-things-began"]},
+    "ainu-sources--the-frogs-song": {"remove": ["fools"]},
+    "ainu-sources--little-okikirmui-and-the-salmon": {"add": ["animals", "kindness"]},
+    "ainu-sources--the-otters-song": {"add": ["animals"], "remove": ["family", "fools"]},
+    "ainu-sources--the-marsh-shells-song": {"add": ["animals", "how-things-began"], "remove": ["fools", "quests"]},
+    "ryukyuan-sources--amamikyu-and-the-first-seeds": {"add": ["how-things-began", "family"], "remove": ["underdogs"]},
 }.items():
     OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---

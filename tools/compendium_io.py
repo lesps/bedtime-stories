@@ -90,3 +90,12 @@ def sync_entry(index, story):
             index["stories"][i] = entry_of(story)
             return
     raise KeyError(story["id"])
+
+
+def link_work(index, sid, work_id):
+    """Give an existing story (from another book) the workId of a new version of the same tale."""
+    story = load_story(sid)
+    if story.get("workId", work_id) != work_id:
+        raise SystemExit(f"{sid}: workId {story['workId']} differs from {work_id}")
+    story["workId"] = work_id
+    sync_entry(index, story)

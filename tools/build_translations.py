@@ -9,6 +9,7 @@ story, named `<storyId>.md`; the collection is the id's prefix:
     order: 1
     workId: etruscan-tages
     flags: optional comma list (default none)
+    livingTradition: optional, who holds the story sacred today (e.g. the Ainu)
     sources: the Latin of Cicero (ed. Müller, Teubner, 1915) and ...
     ---
     ## Cicero, On Divination 2.50–51      -> heading block naming the passage
@@ -74,6 +75,20 @@ COLLECTIONS = {
         "author": "The Classic of Mountains and Seas",
         "originalLanguage": "lzh",
     },
+    "ainu-sources": {
+        **COMMON,
+        "id": "ainu-sources",
+        "title": "Songs of the Ainu Gods",
+        "author": "Chiri Yukie, Ainu Shin'yōshū",
+        "originalLanguage": "ain",
+    },
+    "ryukyuan-sources": {
+        **COMMON,
+        "id": "ryukyuan-sources",
+        "title": "Myths from the Ryukyuan Chronicles",
+        "author": "Xu Baoguang, after the Chūzan Seikan",
+        "originalLanguage": "lzh",
+    },
     "hungarian-sources": {
         **COMMON,
         "id": "hungarian-sources",
@@ -129,6 +144,7 @@ def main():
             "moral": None,
             "blocks": blocks,
             "workId": meta["workId"],
+            **({"livingTradition": meta["livingTradition"]} if meta.get("livingTradition") else {}),
         }))
     for cid, stories in by_collection.items():
         if stories:

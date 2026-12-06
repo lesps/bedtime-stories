@@ -10,13 +10,15 @@ Both are Gutenberg plain texts in Latin-1. A story is one or more runs of paragr
 `sacred_texts.run`); a run may start at a section heading of Werner's, kept as a heading block.
 Wilhelm's "Note:" paragraphs are note blocks. Werner's footnote markers are left out. Writes
 `werner-china` and `wilhelm-chinese`. The Monkey King is a serial: four parts from Wilhelm (his
-birth to the Buddha's hand) and a fifth from Werner (the pilgrims and their return).
+birth to the Buddha's hand) and a fifth from Werner (the pilgrims and their return). Ozaki's "The
+Stones of Five Colors and the Empress Jokwa", a Japanese telling of Nü Kua's mending of the sky, gets
+Werner's workId.
 """
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from compendium_io import load_index, save_index, upsert_collection  # noqa: E402
+from compendium_io import link_work, load_index, save_index, upsert_collection  # noqa: E402
 from plain_text import make_story, paragraphs, report  # noqa: E402
 from sacred_texts import run  # noqa: E402
 
@@ -106,6 +108,7 @@ def main(src):
         built = build(collection, path, stories)
         upsert_collection(index, collection, built)
         report(built)
+    link_work(index, "japan-ozaki--the-stones-of-five-colors-and-the-empress-jokwa", "chinese-nuwa")
     save_index(index)
 
 
