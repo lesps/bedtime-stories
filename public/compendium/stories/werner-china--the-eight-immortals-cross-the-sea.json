@@ -1,0 +1,37 @@
+{
+ "id": "werner-china--the-eight-immortals-cross-the-sea",
+ "collectionId": "werner-china",
+ "order": 5,
+ "title": "The Eight Immortals Cross the Sea",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Eight Immortals are eight people of Chinese legend who became immortal through the Taoist arts."
+  },
+  {
+   "type": "p",
+   "text": "The phrase Pa Hsien kuo hai, 'the Eight Immortals crossing the sea,' refers to the legend of an expedition made by these deities. Their object was to behold the wondrous things of the sea not to be found in the celestial sphere."
+  },
+  {
+   "type": "p",
+   "text": "The usual mode of celestial locomotion--by taking a seat on a cloud--was discarded at the suggestion of Lü Yen who recommended that they should show the infinite variety of their talents by placing things on the surface of the sea and stepping on them."
+  },
+  {
+   "type": "p",
+   "text": "Li T'ieh-kuai threw down his crutch, and scudded rapidly over the waves. Chung-li Ch'üan used his feather-fan, Chang Kuo his paper mule, Lü Tung-pin his sword, Han Hsiang Tzu his flower-basket, Ho Hsien Ku her lotus-flower, Lan Ts'ai-ho his musical instrument, and Ts'ao Kuo-chiu his tablet of admission to Court. The popular pictures often represent most of these articles changed into various kinds of sea-monsters. The musical instrument was noticed by the son of the Dragon-king of the Eastern Sea. This avaricious prince conceived the idea of stealing the instrument and imprisoning its owner. The Immortals thereupon declared war, the details of which are described at length by the Chinese writers, the outcome being that the Dragon-king was utterly defeated. After this the Eight Immortals continued their submarine exploits for an indefinite time, encountering numberless adventures; but here the author travels far into the fertile region of romance, beyond the frontiers of our present province."
+  }
+ ],
+ "workId": "chinese-eight-immortals",
+ "wordCount": 257,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 11.8,
+  "avgSentenceWords": 25.5,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-chinese--the-eight-immortals-cross-the-sea"
+}

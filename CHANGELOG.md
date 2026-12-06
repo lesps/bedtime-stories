@@ -50,6 +50,19 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 34: Chinese. From E. T. C. Werner's Myths and Legends of China (1922,
+  `werner-china`): P'an Ku makes the world, Nü Kua repairs the heavens, the divine archer and the
+  lady of the moon, the kitchen god, the Eight Immortals cross the sea, and the Monkey King's journey
+  to the west; from Richard Wilhelm's Chinese Fairy Tales, translated by Frederick H. Martens (1921,
+  `wilhelm-chinese`): the herd boy and the weaving maiden, Notscha (Nezha), and the Monkey King's
+  birth, iron rod, peaches of heaven and the Buddha's hand. Claude's own translations from the
+  Classic of Mountains and Seas (`chinese-sources`): Jingwei fills the sea and Kuafu chases the sun.
+  `myths-chinese` has retellings of every `advanced` original, of the 24-minute iron rod and of
+  Notscha (which is `mature-themes`; the retelling isn't), and ten ‡ retellings: Fu Xi's trigrams,
+  Shennong's herbs, Cangjie's writing, Yu and the flood, the carp at the Dragon Gate, Lady White
+  Snake, Lady Meng Jiang, the Butterfly Lovers, and two late folk stories, the zodiac race and Nian.
+  New culture `chinese`. `plain_text.paragraphs` can now read headings and `Note:` lines, and
+  `sacred_texts.run` keeps headings and notes.
 - Mythology, part 33: Turkic, Mongol and Altai, seven ‡ retellings in `myths-turkic-mongol`, since the
   plan's sources (Diez, Radloff, Palladius, Holmberg) could not be reached: Asena the grey wolf,
   Ergenekon, Basat and the one-eyed giant (Dede Korkut), young Manas (Kyrgyz), the blue wolf and the

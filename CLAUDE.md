@@ -98,7 +98,9 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           Jaina Sūtras; extract_sikh.py: three stories of Guru Nanak from
                           Macauliffe's The Sikh Religion, all sacred-texts.com's editions;
                           extract_himalayan.py: the lake of Nepal from Hamilton's An Account of the
-                          Kingdom of Nepal)
+                          Kingdom of Nepal; extract_chinese.py: six myths from Werner's Myths and
+                          Legends of China and six tales (four of them the Monkey King) from
+                          Wilhelm's Chinese Fairy Tales)
 tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
 tools/plain_text.py       shared helpers for Gutenberg plain texts: paragraphs, make_story, report
 tools/simplified/*.md     editable source of the simplified retellings (front matter, whose values
@@ -107,7 +109,7 @@ tools/build_simplified.py builds simplified collections from those files and lin
 tools/translations/*.md   Claude's own translations of ancient passages, for myths with no PD English
                           source (one story per file; `## Author, Work ref` headings per passage)
 tools/build_translations.py builds the `greek-sources` / `latin-sources` / `norse-sources` /
-                          `german-sources` / `hungarian-sources` collections (`> ` lines become verse
+                          `german-sources` / `hungarian-sources` / `chinese-sources` collections (`> ` lines become verse
                           blocks)
 tools/readability.py      Flesch-Kincaid grade, words per sentence, reading band
 tools/compendium_io.py    shared helpers: write story files and upsert a collection in index.json
@@ -155,7 +157,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1217 stories, 116 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1249 stories, 120 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -179,7 +181,9 @@ them.
   Ganesha's elephant head and his race with Kartikeya, Durga and the buffalo demon, and both Tamil
   stories, Murugan's fruit of wisdom and Kannagi, Prince Vijaya and Kuveni, the Tibetan monkey and the
   rock ogress, Avalokiteshvara's thousand arms, Joru's horse race from the Gesar epic, and all seven
-  Turkic, Mongol and Altai stories; ‡ in the
+  Turkic, Mongol and Altai stories, and ten Chinese ones (Fu Xi, Shennong, Cangjie, Yu and the
+  flood, the carp at the Dragon Gate, Lady White Snake, Lady Meng Jiang, the Butterfly Lovers, the
+  zodiac race and Nian); ‡ in the
   expansion plan) has no `adaptedFrom` and `adaptation: "retold"`; its end
   note says what it was retold from, and its front matter may set `livingTradition`. The integrity test checks that the links run both ways and
   stay within one `workId`.
@@ -197,7 +201,7 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-55 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+56 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
@@ -367,7 +371,7 @@ fine)`.
   `myths-celtic` (Scottish, Manx and Breton), `myths-arthurian`, `myths-finnic` (Finnish,
   Estonian and Sámi), `myths-baltic` (Lithuanian and Latvian), `myths-russian`, `myths-west-slavic` (Polish and Czech),
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
-  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese) or `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai) by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai) or `myths-chinese` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -375,7 +379,8 @@ fine)`.
   (`tools/translations/*.md`, from the Perseus Digital Library's Greek and Latin texts, The Latin
   Library's medieval Latin and the heimskringla.no Old Norse texts in the Classical Language
   Toolkit corpora, the TextGrid German poems in the German Poetry Corpus,
-  github.com/tnhaider/DLK, and Project Gutenberg's Hungarian text of Arany's Buda halála; the
+  github.com/tnhaider/DLK, and Project Gutenberg's Hungarian text of Arany's Buda halála, and the classical Chinese of the
+  Shanhaijing in the Daizhige corpus, github.com/garychowcmu/daizhigev20; the
   editions are named in each story's end note). Rebuild with
   `python3 tools/build_translations.py && python3 tools/build_simplified.py && python3 tools/tag_stories.py`
   (translations first: rebuilding a collection drops the `simplifiedId` links until
@@ -431,6 +436,14 @@ fine)`.
   Crawford told it him; Vijaya, the monkey and the ogress, Avalokiteshvara and Gesar are ‡. The
   Turkic, Mongol and Altai stories are all ‡ too: Diez's Dede Korkut, Radloff's Manas, Palladius's
   Secret History and Holmberg's Siberian volume could not be reached.
+- Chinese: E. T. C. Werner (d. 1954) for the creation myths, the archer, the kitchen god (his
+  version, in which the god tricks the emperor) and the Eight Immortals; Richard Wilhelm (d. 1930)
+  in Frederick H. Martens's translation (d. 1932) for the herd boy, Notscha and the Monkey King.
+  Helen Hayes's A Buddhist Pilgrim's Progress isn't used (her death date is unknown), so the Monkey
+  King runs as Wilhelm's four parts (birth to the Buddha's hand) and Werner's journey west as part 5.
+  Jingwei and Kuafu are Claude's translations from the Shanhaijing; the other Chinese myths without
+  a reachable public-domain English text are ‡, and the zodiac race and Nian are labelled in their
+  notes as late folk stories, not ancient myths.
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 

@@ -52,7 +52,7 @@ def run(paras, start, end):
     out = [list(p) for p in paras[first:last + 1]]
     out[-1][1] = out[-1][1][:out[-1][1].index(end) + len(end)]
     out[0][1] = out[0][1][out[0][1].index(start):]
-    return [{"type": "verse" if k == "verse" else "p", "text": t} for k, t in out]
+    return [{"type": k if k in ("verse", "heading", "note") else "p", "text": t} for k, t in out]
 
 
 def apply_fixes(blocks, fixes, used):
