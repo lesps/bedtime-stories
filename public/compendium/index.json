@@ -1392,6 +1392,54 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 7
+  },
+  {
+   "id": "werner-china",
+   "title": "Myths and Legends of China",
+   "author": "E. T. C. Werner",
+   "contributor": null,
+   "firstPublished": 1922,
+   "source": "https://www.gutenberg.org/ebooks/15250",
+   "originalLanguage": "zh",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 6
+  },
+  {
+   "id": "wilhelm-chinese",
+   "title": "The Chinese Fairy Book",
+   "author": "Richard Wilhelm",
+   "contributor": "Translated by Frederick H. Martens",
+   "firstPublished": 1921,
+   "source": "https://www.gutenberg.org/ebooks/29939",
+   "originalLanguage": "de",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 6
+  },
+  {
+   "contributor": "Translated by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/translations",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "id": "chinese-sources",
+   "title": "Myths from the Chinese Classics",
+   "author": "The Classic of Mountains and Seas",
+   "originalLanguage": "lzh",
+   "storyCount": 2
+  },
+  {
+   "id": "myths-chinese",
+   "title": "Chinese Myths, Simply Told",
+   "author": "Traditional (Chinese)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 18
   }
  ],
  "stories": [
@@ -19459,6 +19507,570 @@
     "fkGrade": 3.2,
     "avgSentenceWords": 12.2,
     "band": "early"
+   }
+  },
+  {
+   "id": "werner-china--pan-ku-makes-the-world",
+   "collectionId": "werner-china",
+   "order": 1,
+   "title": "P'an Ku Makes the World",
+   "wordCount": 706,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-pangu",
+   "readingLevel": {
+    "fkGrade": 12.8,
+    "avgSentenceWords": 31.1,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-chinese--pangu-makes-the-world"
+  },
+  {
+   "id": "werner-china--nu-kua-repairs-the-heavens",
+   "collectionId": "werner-china",
+   "order": 2,
+   "title": "Nü Kua Repairs the Heavens",
+   "wordCount": 521,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-nuwa",
+   "readingLevel": {
+    "fkGrade": 12.3,
+    "avgSentenceWords": 31.4,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-chinese--nuwa-mends-the-sky"
+  },
+  {
+   "id": "werner-china--the-divine-archer",
+   "collectionId": "werner-china",
+   "order": 3,
+   "title": "The Divine Archer",
+   "wordCount": 2416,
+   "readingMinutes": 13,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-archer-moon",
+   "readingLevel": {
+    "fkGrade": 7.6,
+    "avgSentenceWords": 20.2,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-chinese--the-archer-and-the-lady-of-the-moon"
+  },
+  {
+   "id": "werner-china--the-kitchen-god",
+   "collectionId": "werner-china",
+   "order": 4,
+   "title": "The Kitchen-god",
+   "wordCount": 478,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-kitchen-god",
+   "readingLevel": {
+    "fkGrade": 11.4,
+    "avgSentenceWords": 26.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-chinese--the-kitchen-god"
+  },
+  {
+   "id": "werner-china--the-eight-immortals-cross-the-sea",
+   "collectionId": "werner-china",
+   "order": 5,
+   "title": "The Eight Immortals Cross the Sea",
+   "wordCount": 257,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-eight-immortals",
+   "readingLevel": {
+    "fkGrade": 11.8,
+    "avgSentenceWords": 25.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-chinese--the-eight-immortals-cross-the-sea"
+  },
+  {
+   "id": "werner-china--the-monkey-king-part-5-the-journey-to-the-west",
+   "collectionId": "werner-china",
+   "order": 6,
+   "title": "The Monkey King, Part 5: The Journey to the West",
+   "wordCount": 1666,
+   "readingMinutes": 9,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "chinese-monkey-5",
+   "readingLevel": {
+    "fkGrade": 10.2,
+    "avgSentenceWords": 24.1,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-chinese--the-monkey-king-part-5-the-journey-to-the-west"
+  },
+  {
+   "id": "wilhelm-chinese--the-herd-boy-and-the-weaving-maiden",
+   "collectionId": "wilhelm-chinese",
+   "order": 1,
+   "title": "The Herd Boy and the Weaving Maiden",
+   "wordCount": 1254,
+   "readingMinutes": 7,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-cowherd-weaver",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 15.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "wilhelm-chinese--notscha",
+   "collectionId": "wilhelm-chinese",
+   "order": 2,
+   "title": "Notscha",
+   "wordCount": 2743,
+   "readingMinutes": 15,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "chinese-nezha",
+   "readingLevel": {
+    "fkGrade": 6.0,
+    "avgSentenceWords": 16.4,
+    "band": "middle"
+   },
+   "simplifiedId": "myths-chinese--nezha"
+  },
+  {
+   "id": "wilhelm-chinese--the-monkey-king-part-1-the-stone-ape",
+   "collectionId": "wilhelm-chinese",
+   "order": 3,
+   "title": "The Monkey King, Part 1: The Stone Ape",
+   "wordCount": 3360,
+   "readingMinutes": 19,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-monkey-1",
+   "readingLevel": {
+    "fkGrade": 5.2,
+    "avgSentenceWords": 15.8,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "wilhelm-chinese--the-monkey-king-part-2-the-iron-rod",
+   "collectionId": "wilhelm-chinese",
+   "order": 4,
+   "title": "The Monkey King, Part 2: The Iron Rod",
+   "wordCount": 4314,
+   "readingMinutes": 24,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-monkey-2",
+   "readingLevel": {
+    "fkGrade": 5.6,
+    "avgSentenceWords": 16.1,
+    "band": "middle"
+   },
+   "simplifiedId": "myths-chinese--the-monkey-king-part-2-the-iron-rod"
+  },
+  {
+   "id": "wilhelm-chinese--the-monkey-king-part-3-the-peaches-of-heaven",
+   "collectionId": "wilhelm-chinese",
+   "order": 5,
+   "title": "The Monkey King, Part 3: The Peaches of Heaven",
+   "wordCount": 3382,
+   "readingMinutes": 19,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-monkey-3",
+   "readingLevel": {
+    "fkGrade": 5.5,
+    "avgSentenceWords": 16.3,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "wilhelm-chinese--the-monkey-king-part-4-the-buddhas-hand",
+   "collectionId": "wilhelm-chinese",
+   "order": 6,
+   "title": "The Monkey King, Part 4: The Buddha's Hand",
+   "wordCount": 777,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-monkey-4",
+   "readingLevel": {
+    "fkGrade": 5.4,
+    "avgSentenceWords": 15.3,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "chinese-sources--jingwei-fills-the-sea",
+   "collectionId": "chinese-sources",
+   "order": 1,
+   "title": "Jingwei Fills the Sea",
+   "wordCount": 229,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-jingwei",
+   "readingLevel": {
+    "fkGrade": 3.5,
+    "avgSentenceWords": 12.3,
+    "band": "early"
+   }
+  },
+  {
+   "id": "chinese-sources--kuafu-chases-the-sun",
+   "collectionId": "chinese-sources",
+   "order": 2,
+   "title": "Kuafu Chases the Sun",
+   "wordCount": 315,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-kuafu",
+   "readingLevel": {
+    "fkGrade": 3.6,
+    "avgSentenceWords": 12.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--pangu-makes-the-world",
+   "collectionId": "myths-chinese",
+   "order": 1,
+   "title": "Pangu Makes the World",
+   "wordCount": 460,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-pangu",
+   "readingLevel": {
+    "fkGrade": 4.7,
+    "avgSentenceWords": 15.6,
+    "band": "middle"
+   },
+   "adaptedFrom": "werner-china--pan-ku-makes-the-world"
+  },
+  {
+   "id": "myths-chinese--nuwa-mends-the-sky",
+   "collectionId": "myths-chinese",
+   "order": 2,
+   "title": "Nüwa Mends the Sky",
+   "wordCount": 344,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-nuwa",
+   "readingLevel": {
+    "fkGrade": 4.7,
+    "avgSentenceWords": 15.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "werner-china--nu-kua-repairs-the-heavens"
+  },
+  {
+   "id": "myths-chinese--fuxi-and-the-eight-trigrams",
+   "collectionId": "myths-chinese",
+   "order": 3,
+   "title": "Fuxi and the Eight Trigrams",
+   "wordCount": 397,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-fuxi",
+   "readingLevel": {
+    "fkGrade": 4.6,
+    "avgSentenceWords": 14.6,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--shennong-tastes-a-hundred-herbs",
+   "collectionId": "myths-chinese",
+   "order": 4,
+   "title": "Shennong Tastes a Hundred Herbs",
+   "wordCount": 376,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-shennong",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 16.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--cangjie-invents-writing",
+   "collectionId": "myths-chinese",
+   "order": 5,
+   "title": "Cangjie Invents Writing",
+   "wordCount": 385,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-cangjie",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 12.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--yu-tames-the-flood",
+   "collectionId": "myths-chinese",
+   "order": 6,
+   "title": "Yu Tames the Flood",
+   "wordCount": 514,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-yu-flood",
+   "readingLevel": {
+    "fkGrade": 5.0,
+    "avgSentenceWords": 15.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--the-archer-and-the-lady-of-the-moon",
+   "collectionId": "myths-chinese",
+   "order": 7,
+   "title": "The Archer and the Lady of the Moon",
+   "wordCount": 999,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-archer-moon",
+   "readingLevel": {
+    "fkGrade": 3.4,
+    "avgSentenceWords": 12.7,
+    "band": "early"
+   },
+   "adaptedFrom": "werner-china--the-divine-archer"
+  },
+  {
+   "id": "myths-chinese--the-carp-leaps-the-dragon-gate",
+   "collectionId": "myths-chinese",
+   "order": 8,
+   "title": "The Carp Leaps the Dragon Gate",
+   "wordCount": 309,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-dragon-gate",
+   "readingLevel": {
+    "fkGrade": 4.1,
+    "avgSentenceWords": 13.6,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--the-kitchen-god",
+   "collectionId": "myths-chinese",
+   "order": 9,
+   "title": "The Kitchen God",
+   "wordCount": 451,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-kitchen-god",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 13.9,
+    "band": "middle"
+   },
+   "adaptedFrom": "werner-china--the-kitchen-god"
+  },
+  {
+   "id": "myths-chinese--the-eight-immortals-cross-the-sea",
+   "collectionId": "myths-chinese",
+   "order": 10,
+   "title": "The Eight Immortals Cross the Sea",
+   "wordCount": 329,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-eight-immortals",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 12.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "werner-china--the-eight-immortals-cross-the-sea"
+  },
+  {
+   "id": "myths-chinese--nezha",
+   "collectionId": "myths-chinese",
+   "order": 11,
+   "title": "Nezha",
+   "wordCount": 1111,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-nezha",
+   "readingLevel": {
+    "fkGrade": 4.3,
+    "avgSentenceWords": 13.1,
+    "band": "middle"
+   },
+   "adaptedFrom": "wilhelm-chinese--notscha"
+  },
+  {
+   "id": "myths-chinese--the-monkey-king-part-2-the-iron-rod",
+   "collectionId": "myths-chinese",
+   "order": 12,
+   "title": "The Monkey King, Part 2: The Iron Rod",
+   "wordCount": 1438,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-monkey-2",
+   "readingLevel": {
+    "fkGrade": 3.3,
+    "avgSentenceWords": 11.4,
+    "band": "early"
+   },
+   "adaptedFrom": "wilhelm-chinese--the-monkey-king-part-2-the-iron-rod"
+  },
+  {
+   "id": "myths-chinese--the-monkey-king-part-5-the-journey-to-the-west",
+   "collectionId": "myths-chinese",
+   "order": 13,
+   "title": "The Monkey King, Part 5: The Journey to the West",
+   "wordCount": 948,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-monkey-5",
+   "readingLevel": {
+    "fkGrade": 5.7,
+    "avgSentenceWords": 15.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "werner-china--the-monkey-king-part-5-the-journey-to-the-west"
+  },
+  {
+   "id": "myths-chinese--lady-white-snake",
+   "collectionId": "myths-chinese",
+   "order": 14,
+   "title": "Lady White Snake",
+   "wordCount": 616,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-white-snake",
+   "readingLevel": {
+    "fkGrade": 5.0,
+    "avgSentenceWords": 15.6,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--lady-meng-jiang",
+   "collectionId": "myths-chinese",
+   "order": 15,
+   "title": "Lady Meng Jiang and the Great Wall",
+   "wordCount": 411,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-meng-jiang",
+   "readingLevel": {
+    "fkGrade": 4.0,
+    "avgSentenceWords": 13.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--the-butterfly-lovers",
+   "collectionId": "myths-chinese",
+   "order": 16,
+   "title": "The Butterfly Lovers",
+   "wordCount": 445,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-butterfly-lovers",
+   "readingLevel": {
+    "fkGrade": 3.6,
+    "avgSentenceWords": 11.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-chinese--the-great-race",
+   "collectionId": "myths-chinese",
+   "order": 17,
+   "title": "The Great Race of the Animals",
+   "wordCount": 512,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-zodiac-race",
+   "readingLevel": {
+    "fkGrade": 3.1,
+    "avgSentenceWords": 11.9,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-chinese--nian-the-new-year-monster",
+   "collectionId": "myths-chinese",
+   "order": 18,
+   "title": "Nian, the New Year Monster",
+   "wordCount": 463,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chinese-nian",
+   "readingLevel": {
+    "fkGrade": 4.2,
+    "avgSentenceWords": 13.5,
+    "band": "middle"
    }
   }
  ]

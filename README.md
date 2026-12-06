@@ -1,6 +1,6 @@
 # Storybook
 
-A calm, offline-capable reader for 1217 public-domain children's stories in 116 collections — Aesop
+A calm, offline-capable reader for 1249 public-domain children's stories in 120 collections — Aesop
 (with Milo Winter's illustrations), Grimm (Taylor's selection and Hunt's complete translation),
 Andersen, Beatrix Potter's 21 illustrated tales, Lang's Blue Fairy Book, Jacobs' English Fairy
 Tales, Kipling's Just So Stories, two collections of Japanese fairy tales (Ozaki; James with Warwick
@@ -82,14 +82,20 @@ monkey and the rock ogress, Avalokiteshvara's thousand arms, and Joru's horse ra
 epic. Turkic, Mongol and Altai, all retold by Claude without a public-domain source: Asena the grey
 wolf, Ergenekon, Basat and the one-eyed giant from the Book of Dede Korkut, young Manas, the blue wolf
 and the fallow doe from the Secret History of the Mongols, the horse-head fiddle, and Ülgen and Erlik
-making the world. Where no
+making the world. Chinese: P'an Ku, Nü Kua, the divine archer, the kitchen god and the Eight
+Immortals from E. T. C. Werner's Myths and Legends of China (1922), and the herd boy and the weaving
+maiden, Nezha and the Monkey King from Richard Wilhelm's Chinese Fairy Tales (1921); and, retold by
+Claude without a public-domain source, Fu Xi, Shennong, Cangjie, Yu and the flood, the carp at the
+Dragon Gate, Lady White Snake, Lady Meng Jiang, the Butterfly Lovers, the zodiac race and Nian.
+Where no
 free English version exists, Claude's
 own translations from Homer, Pindar, Apollodorus, Pausanias, Cicero, Ovid, Snorri, the Golden
 Legend's Saint George, and the Lorelei and Wild Huntsman ballads of Brentano, Heine and Bürger,
-and Arany's Hungarian legend of the wondrous stag.
+Arany's Hungarian legend of the wondrous stag, and Jingwei and Kuafu from the Chinese Classic of
+Mountains and Seas.
 Simplified retellings for young readers in Greek, Roman, Norse, German, English, Irish, Welsh,
 Scottish, Manx and Breton, Arthurian, Finnish, Estonian and Sámi, Lithuanian and Latvian, Russian,
-Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, Egyptian, Mesopotamian, Hittite and Canaanite, Hebrew Bible, Jewish legend, Christian, Qur'an, Persian, Armenian, Hindu, Tamil, Buddhist, Jain, Sikh, Sri Lankan, Tibetan and Nepalese, and Turkic and Mongol collections "Simply Told".
+Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, Egyptian, Mesopotamian, Hittite and Canaanite, Hebrew Bible, Jewish legend, Christian, Qur'an, Persian, Armenian, Hindu, Tamil, Buddhist, Jain, Sikh, Sri Lankan, Tibetan and Nepalese, Turkic and Mongol, and Chinese collections "Simply Told".
 
 **Live:** https://lesps.github.io/bedtime-stories/
 
@@ -158,7 +164,7 @@ trademarks on Peter Rabbit and other Potter characters, so don't use them in the
 or marketing. Check translator dates before distributing outside
 the US. To regenerate the data, see "Regenerating the compendium" in `SPEC.md`.
 
-The simplified retellings (the thirty-four "Simply Told" collections, `myths-*`, `hebrew-bible`, `jewish-legends`, `christian-stories` and `quran-stories`) were written by Claude
+The simplified retellings (the thirty-five "Simply Told" collections, `myths-*`, `hebrew-bible`, `jewish-legends`, `christian-stories` and `quran-stories`) were written by Claude
 (Anthropic) from public-domain originals; their editable source is `tools/simplified/*.md`, rebuilt
 into story JSON by `tools/build_simplified.py`. Each one links to its original, except the few
 legends with no public-domain text available, whose end note says what they were retold from.

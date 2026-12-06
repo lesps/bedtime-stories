@@ -1,0 +1,62 @@
+{
+ "id": "myths-chinese--nian-the-new-year-monster",
+ "collectionId": "myths-chinese",
+ "order": 18,
+ "title": "Nian, the New Year Monster",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, in a village in China, there lived a monster called Nian. He had a big head with a sharp horn, and he lived at the bottom of the sea. For most of the year he slept there. But every year, on the last night of the old year, Nian climbed out of the sea and came to the village, and he gobbled up the crops and the animals, and anyone he could catch."
+  },
+  {
+   "type": "p",
+   "text": "So every year, on that night, the villagers ran away into the mountains to hide, until Nian had gone back into the sea."
+  },
+  {
+   "type": "p",
+   "text": "One year, just as everyone was packing up to leave, an old beggar man came to the village, with a bag over his shoulder and a stick in his hand. Everyone was too busy and too frightened to notice him, except one old woman, who gave him some food. \"You'd better come with us into the mountains,\" she said. \"The monster Nian is coming tonight.\""
+  },
+  {
+   "type": "p",
+   "text": "The old man smiled. \"Let me stay in your house tonight,\" he said, \"and I will drive Nian away.\""
+  },
+  {
+   "type": "p",
+   "text": "The old woman thought he must be mad. But she could not persuade him to leave, so she went off to the mountains with the others."
+  },
+  {
+   "type": "p",
+   "text": "That night, Nian came stomping into the village. But when he came to the old woman's house, he stopped. Red paper was pasted all over the doors, and the house was lit up with candles. Nian roared, and came closer. Suddenly there was a terrible crackling and banging: bang! crack! bang! The old man was burning bamboo in the fire, and it was cracking and popping with loud bangs. Nian shivered. Then the door flew open, and out stepped the old man, dressed all in red, laughing."
+  },
+  {
+   "type": "p",
+   "text": "Nian was terrified. He turned around and ran all the way back to the sea, as fast as he could go."
+  },
+  {
+   "type": "p",
+   "text": "The next morning, the villagers came back down from the mountains. They found the village safe, and the old woman's house just as she had left it, with red paper on the door and the old man waiting there. He told them what had happened. Nian was afraid of three things, he said: the colour red, bright lights and loud noises."
+  },
+  {
+   "type": "p",
+   "text": "So, ever since, at New Year, people all over China paste red paper on their doors, hang red lanterns, keep their lights burning all night, and set off firecrackers with a bang. And Nian has never dared come back again."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Chinese folk story of the beast Nian, a late folk story, told to explain the red decorations and firecrackers of the Chinese New Year. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "chinese-nian",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 463,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 4.2,
+  "avgSentenceWords": 13.5,
+  "band": "middle"
+ }
+}

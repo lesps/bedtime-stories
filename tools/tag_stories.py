@@ -70,6 +70,7 @@ CULTURES = [
     ("kyrgyz", "Kyrgyz"),
     ("mongol", "Mongol"),
     ("altai", "Altai"),
+    ("chinese", "Chinese"),
 ]
 
 THEMES = [
@@ -210,6 +211,10 @@ COLLECTION_CULTURE = {
     "myths-sri-lanka": "sinhalese",
     "myths-tibet-nepal": "tibetan",
     "myths-turkic-mongol": "turkic",
+    "werner-china": "chinese",
+    "wilhelm-chinese": "chinese",
+    "chinese-sources": "chinese",
+    "myths-chinese": "chinese",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -314,6 +319,10 @@ MYTH_COLLECTIONS = {
     "myths-mesopotamian",
     "myths-hittite-canaanite",
     "myths-turkic-mongol",
+    "werner-china",
+    "wilhelm-chinese",
+    "chinese-sources",
+    "myths-chinese",
 }
 
 ORIGIN_CULTURE = [
@@ -1009,6 +1018,45 @@ OVERRIDES["myths-turkic-mongol--young-manas"] = {"add": ["royalty", "legends"]}
 OVERRIDES["myths-turkic-mongol--the-blue-wolf-and-the-fallow-doe"] = {"add": ["family", "how-things-began", "legends"], "remove": ["underdogs"]}
 OVERRIDES["myths-turkic-mongol--the-horse-head-fiddle"] = {"add": ["how-things-began", "legends"], "remove": ["gods-heroes"]}
 OVERRIDES["myths-turkic-mongol--ulgen-and-erlik"] = {"add": ["how-things-began"], "remove": ["quests"]}
+# Chinese. Werner's and Wilhelm's originals share their retellings' themes (CHINESE pairs).
+CHINESE = {
+    ("werner-china--pan-ku-makes-the-world", "pangu-makes-the-world"):
+        {"add": ["how-things-began", "legends"], "remove": ["monsters", "quests", "magic"]},
+    ("werner-china--nu-kua-repairs-the-heavens", "nuwa-mends-the-sky"):
+        {"add": ["how-things-began", "legends"], "remove": ["greed-pride", "quests"]},
+    ("werner-china--the-divine-archer", "the-archer-and-the-lady-of-the-moon"):
+        {"add": ["monsters", "quests", "how-things-began", "legends"], "remove": ["ghosts", "royalty"]},
+    ("werner-china--the-kitchen-god", "the-kitchen-god"): {"add": ["tricksters", "legends"], "remove": ["wishes"]},
+    ("werner-china--the-eight-immortals-cross-the-sea", "the-eight-immortals-cross-the-sea"):
+        {"add": ["magic", "monsters", "quests", "legends"], "remove": ["royalty"]},
+    ("werner-china--the-monkey-king-part-5-the-journey-to-the-west", "the-monkey-king-part-5-the-journey-to-the-west"):
+        {"add": ["animals", "monsters", "quests", "legends"], "remove": ["kindness", "royalty", "greed-pride", "wishes"]},
+    ("wilhelm-chinese--notscha", "nezha"):
+        {"add": ["magic", "monsters", "family", "legends"], "remove": ["ghosts", "underdogs", "royalty"]},
+    ("wilhelm-chinese--the-monkey-king-part-2-the-iron-rod", "the-monkey-king-part-2-the-iron-rod"):
+        {"add": ["animals", "monsters", "magic", "tricksters", "legends"], "remove": ["ghosts", "royalty"]},
+}
+for (_orig, _retold), _o in CHINESE.items():
+    OVERRIDES[_orig] = OVERRIDES[f"myths-chinese--{_retold}"] = _o
+for _sid, _o in {
+    "wilhelm-chinese--the-herd-boy-and-the-weaving-maiden": {"add": ["animals", "how-things-began"]},
+    "wilhelm-chinese--the-monkey-king-part-1-the-stone-ape": {"add": ["magic"], "remove": ["royalty"]},
+    "wilhelm-chinese--the-monkey-king-part-3-the-peaches-of-heaven": {"add": ["tricksters"], "remove": ["royalty"]},
+    "wilhelm-chinese--the-monkey-king-part-4-the-buddhas-hand": {"remove": ["royalty", "tricksters"]},
+    "chinese-sources--jingwei-fills-the-sea": {"add": ["animals", "how-things-began"], "remove": ["quests", "underdogs", "gods-heroes"]},
+    "chinese-sources--kuafu-chases-the-sun": {"add": ["how-things-began", "legends", "quests"], "remove": ["monsters"]},
+    "myths-chinese--fuxi-and-the-eight-trigrams": {"add": ["how-things-began", "legends"], "remove": ["quests"]},
+    "myths-chinese--shennong-tastes-a-hundred-herbs": {"add": ["how-things-began", "legends", "gentle"]},
+    "myths-chinese--cangjie-invents-writing": {"add": ["how-things-began", "legends", "gentle"], "remove": ["ghosts"]},
+    "myths-chinese--yu-tames-the-flood": {"add": ["quests", "how-things-began"]},
+    "myths-chinese--the-carp-leaps-the-dragon-gate": {"add": ["legends", "gentle"], "remove": ["monsters", "gods-heroes"]},
+    "myths-chinese--lady-white-snake": {"add": ["family"], "remove": ["ghosts", "kindness", "gods-heroes"]},
+    "myths-chinese--lady-meng-jiang": {"add": ["family"], "remove": ["kindness", "gods-heroes"]},
+    "myths-chinese--the-butterfly-lovers": {"add": ["legends", "magic"], "remove": ["tricksters", "wishes", "gods-heroes", "kindness"]},
+    "myths-chinese--the-great-race": {"add": ["how-things-began", "tricksters", "gentle"], "remove": ["monsters", "kindness", "gods-heroes"]},
+    "myths-chinese--nian-the-new-year-monster": {"add": ["how-things-began", "legends"], "remove": ["gods-heroes"]},
+}.items():
+    OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---
 OVERRIDES["jps-1917--cain-and-abel"] = {"add": ["family", "legends"]}
 OVERRIDES["jps-1917--jacob-wrestles-with-the-angel"] = {"add": ["family", "legends"]}

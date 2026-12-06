@@ -4,13 +4,16 @@
 verse), `sacred_texts.run` cuts a passage out of them, and `make_story` builds the story record.
 """
 import re
+import unicodedata
 
 from compendium_io import finish
 
 
-def paragraphs(text, verse_indent=2):
+def paragraphs(text, verse_indent=2, headings=False):
     """(kind, text) for each paragraph: footnotes, page numbers ({12}) and note markers ([1]) left out,
-    _italics_ unmarked; a paragraph whose lines are all indented by `verse_indent` or more is verse."""
+    _italics_ unmarked; a paragraph whose lines are all indented by `verse_indent` or more is verse,
+    and one that starts "Note:" a note. With `headings`, a short one-line paragraph with no closing
+    punctuation that starts with a capital is a heading."""
     text = re.sub(r"\[Footnote[^\]]*(?:\[[^\]]*\][^\]]*)*\]", "", text)
     text = re.sub(r"\[Illustration[^\]]*\]", "", text)
     out = []
@@ -18,7 +21,13 @@ def paragraphs(text, verse_indent=2):
         lines = [x.rstrip() for x in para.split("\n") if x.strip()]
         if not lines:
             continue
-        if all(len(x) - len(x.lstrip()) >= verse_indent for x in lines) and len(lines) > 1:
+        first = lines[0].strip()
+        if first.startswith("Note:"):
+            out.append(("note", tidy(" ".join(x.strip() for x in lines))[len("Note:"):].strip()))
+        elif (headings and len(lines) == 1 and len(first) <= 60 and first[0].isupper()
+              and not re.search(r"[.!?:;,\"'\u2019\u201d)]$", first)):
+            out.append(("heading", tidy(first)))
+        elif all(len(x) - len(x.lstrip()) >= verse_indent for x in lines) and len(lines) > 1:
             out.append(("verse", "\n".join(tidy(x) for x in lines)))
         else:
             out.append(("p", tidy(" ".join(x.strip() for x in lines))))
@@ -32,7 +41,8 @@ def tidy(t):
 
 
 def slug(title):
-    return re.sub(r"[^a-z0-9]+", "-", title.lower().replace("'", "").replace("’", "")).strip("-")
+    plain = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", plain.lower().replace("'", "")).strip("-")
 
 
 def make_story(collection, order, title, blocks, *, work_id=None, note=None, flags=(), living=None, **extra):

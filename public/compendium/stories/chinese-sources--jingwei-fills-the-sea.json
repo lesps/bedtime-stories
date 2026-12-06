@@ -1,0 +1,44 @@
+{
+ "id": "chinese-sources--jingwei-fills-the-sea",
+ "collectionId": "chinese-sources",
+ "order": 1,
+ "title": "Jingwei Fills the Sea",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "The Classic of Mountains and Seas, the Northern Mountains, Third Book"
+  },
+  {
+   "type": "note",
+   "text": "The Classic of Mountains and Seas is an ancient Chinese book, put together more than two thousand years ago, which goes through the mountains of the world one by one and tells what grows, lives and flows there. The Flame Emperor, Yan Di, is one of the first rulers in the Chinese legends. His daughter's name, Nüwa, means \"little girl\"; she is not the goddess Nüwa, whose name is written differently."
+  },
+  {
+   "type": "p",
+   "text": "Two hundred li further north is the mountain called Fajiu. On its top grow many mulberry trees. There is a bird there. It looks like a crow, with a patterned head, a white beak and red feet. Its name is Jingwei, and its cry is the sound of its own name."
+  },
+  {
+   "type": "p",
+   "text": "She was once the youngest daughter of the Flame Emperor, and her name was Nüwa. Nüwa went to play in the Eastern Sea, and she drowned, and never came back. And so she became Jingwei. All the time she carries twigs and stones in her beak from the Western Mountains, to fill up the Eastern Sea."
+  },
+  {
+   "type": "p",
+   "text": "The Zhang river rises on this mountain, and flows east into the Yellow River."
+  },
+  {
+   "type": "note",
+   "text": "Translated by Claude (Anthropic), 2026, from the classical Chinese of the Classic of Mountains and Seas (Shanhaijing), in the Daizhige corpus of ancient Chinese texts (github.com/garychowcmu/daizhigev20)."
+  }
+ ],
+ "workId": "chinese-jingwei",
+ "wordCount": 229,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 3.5,
+  "avgSentenceWords": 12.3,
+  "band": "early"
+ }
+}

@@ -67,6 +67,13 @@ COLLECTIONS = {
         "author": "Clemens Brentano, Heinrich Heine and Gottfried August Bürger",
         "originalLanguage": "de",
     },
+    "chinese-sources": {
+        **COMMON,
+        "id": "chinese-sources",
+        "title": "Myths from the Chinese Classics",
+        "author": "The Classic of Mountains and Seas",
+        "originalLanguage": "lzh",
+    },
     "hungarian-sources": {
         **COMMON,
         "id": "hungarian-sources",
