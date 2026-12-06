@@ -50,10 +50,21 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 35: Japanese, Ainu and Ryukyuan. From Basil Hall Chamberlain's translation of the
+  Kojiki (1882, `chamberlain-kojiki`): Ōkuninushi's trials, from Mount Tema to the Nether-Distant
+  Land, and Ninigi's descent with the two princesses (`mature-themes`, for a Latin sentence); both
+  marked as sacred to followers of Shinto, with retellings in `myths-japanese`, which also has a ‡
+  retelling of the moon god and the food goddess. Claude's translations of seven songs from Chiri
+  Yukie's Ainu Shin'yōshū (1923, `ainu-sources`): the owl god, the hare, the wolf cub, the frog,
+  little Okikirmui and the salmon, the otter and the marsh shell; and of Amamikyu and the first seeds
+  from Xu Baoguang's Record of Chūzan (1721, `ryukyuan-sources`). New cultures `ainu` and `ryukyuan`.
+  Grace James's "The Star Lovers" now shares a workId with the Chinese herd boy and weaving maiden,
+  and Ozaki's "Empress Jokwa" with Nü Kua. `build_translations.py` reads `livingTradition`, and the
+  integrity test checks that no story sacred to a living tradition is tagged `magic` or `ghosts`.
 - Mythology, part 34: Chinese. From E. T. C. Werner's Myths and Legends of China (1922,
   `werner-china`): P'an Ku makes the world, Nü Kua repairs the heavens, the divine archer and the
   lady of the moon, the kitchen god, the Eight Immortals cross the sea, and the Monkey King's journey
-  to the west; from Richard Wilhelm's Chinese Fairy Tales, translated by Frederick H. Martens (1921,
+  to the west; from Richard Wilhelm's The Chinese Fairy Book, translated by Frederick H. Martens (1921,
   `wilhelm-chinese`): the herd boy and the weaving maiden, Notscha (Nezha), and the Monkey King's
   birth, iron rod, peaches of heaven and the Buddha's hand. Claude's own translations from the
   Classic of Mountains and Seas (`chinese-sources`): Jingwei fills the sea and Kuafu chases the sun.

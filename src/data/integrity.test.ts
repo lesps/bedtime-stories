@@ -136,6 +136,23 @@ describe('compendium integrity', () => {
     }
   });
 
+  it('never tags a story sacred to a living tradition with magic or ghosts', () => {
+    const sacred = index.stories.filter((entry) => {
+      const story = JSON.parse(readFileSync(join(root, 'stories', `${entry.id}.json`), 'utf8')) as {
+        livingTradition?: string;
+      };
+      return Boolean(story.livingTradition);
+    });
+    expect(sacred.length).toBeGreaterThan(0);
+    for (const entry of sacred) {
+      const themes = tags.stories[entry.id]?.themes ?? [];
+      expect(
+        themes.filter((t) => t === 'magic' || t === 'ghosts'),
+        entry.id,
+      ).toEqual([]);
+    }
+  });
+
   it('uses well-formed workIds', () => {
     for (const s of index.stories) if (s.workId) expect(s.workId).toMatch(/^[a-z]+(-[a-z0-9]+)+$/);
   });

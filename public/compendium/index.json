@@ -1440,6 +1440,54 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 18
+  },
+  {
+   "id": "chamberlain-kojiki",
+   "title": "The Kojiki",
+   "author": "Ō no Yasumaro",
+   "contributor": "Translated by Basil Hall Chamberlain",
+   "firstPublished": 1882,
+   "source": "https://sacred-texts.com/shi/kj/index.htm",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "ja",
+   "storyCount": 2
+  },
+  {
+   "contributor": "Translated by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/translations",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "id": "ainu-sources",
+   "title": "Songs of the Ainu Gods",
+   "author": "Chiri Yukie, Ainu Shin'yōshū",
+   "originalLanguage": "ain",
+   "storyCount": 7
+  },
+  {
+   "contributor": "Translated by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/translations",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "id": "ryukyuan-sources",
+   "title": "Myths from the Ryukyuan Chronicles",
+   "author": "Xu Baoguang, after the Chūzan Seikan",
+   "originalLanguage": "lzh",
+   "storyCount": 1
+  },
+  {
+   "id": "myths-japanese",
+   "title": "Japanese Myths, Simply Told",
+   "author": "Traditional (Japanese)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 3
   }
  ],
  "stories": [
@@ -8119,7 +8167,8 @@
    "readingMinutes": 17,
    "excluded": false,
    "flags": [],
-   "hasImages": false
+   "hasImages": false,
+   "workId": "chinese-nuwa"
   },
   {
    "id": "japan-james--green-willow",
@@ -8210,7 +8259,8 @@
    "readingMinutes": 7,
    "excluded": false,
    "flags": [],
-   "hasImages": false
+   "hasImages": false,
+   "workId": "chinese-cowherd-weaver"
   },
   {
    "id": "japan-james--horaizan",
@@ -20072,6 +20122,233 @@
     "avgSentenceWords": 13.5,
     "band": "middle"
    }
+  },
+  {
+   "id": "chamberlain-kojiki--mount-tema-and-the-nether-distant-land",
+   "collectionId": "chamberlain-kojiki",
+   "order": 1,
+   "title": "Mount Tema and the Nether-Distant Land",
+   "wordCount": 1130,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ja-okuninushi",
+   "readingLevel": {
+    "fkGrade": 12.0,
+    "avgSentenceWords": 31.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-japanese--okuninushi-and-his-brothers"
+  },
+  {
+   "id": "chamberlain-kojiki--the-descent-of-the-august-grandchild",
+   "collectionId": "chamberlain-kojiki",
+   "order": 2,
+   "title": "The Descent of the August Grandchild",
+   "wordCount": 1013,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "ja-ninigi",
+   "readingLevel": {
+    "fkGrade": 13.8,
+    "avgSentenceWords": 31.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-japanese--ninigi-and-the-two-princesses"
+  },
+  {
+   "id": "ainu-sources--the-owl-gods-song",
+   "collectionId": "ainu-sources",
+   "order": 1,
+   "title": "The Owl God's Song",
+   "wordCount": 1928,
+   "readingMinutes": 11,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ainu-owl-silver-drops",
+   "readingLevel": {
+    "fkGrade": 5.4,
+    "avgSentenceWords": 17.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "ainu-sources--the-hares-song",
+   "collectionId": "ainu-sources",
+   "order": 2,
+   "title": "The Hare's Song",
+   "wordCount": 894,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ainu-hare-sampaya",
+   "readingLevel": {
+    "fkGrade": 4.1,
+    "avgSentenceWords": 13.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "ainu-sources--the-wolf-cubs-song",
+   "collectionId": "ainu-sources",
+   "order": 3,
+   "title": "The Wolf Cub's Song",
+   "wordCount": 632,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ainu-wolf-cub-hotenao",
+   "readingLevel": {
+    "fkGrade": 4.3,
+    "avgSentenceWords": 15.5,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "ainu-sources--the-frogs-song",
+   "collectionId": "ainu-sources",
+   "order": 4,
+   "title": "The Frog's Song",
+   "wordCount": 475,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ainu-frog-tororo",
+   "readingLevel": {
+    "fkGrade": 4.0,
+    "avgSentenceWords": 13.2,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "ainu-sources--little-okikirmui-and-the-salmon",
+   "collectionId": "ainu-sources",
+   "order": 5,
+   "title": "Little Okikirmui and the Salmon",
+   "wordCount": 402,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ainu-okikirmui-kutnisa",
+   "readingLevel": {
+    "fkGrade": 5.8,
+    "avgSentenceWords": 16.8,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "ainu-sources--the-otters-song",
+   "collectionId": "ainu-sources",
+   "order": 6,
+   "title": "The Otter's Song",
+   "wordCount": 538,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ainu-otter-kappa",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 13.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "ainu-sources--the-marsh-shells-song",
+   "collectionId": "ainu-sources",
+   "order": 7,
+   "title": "The Marsh Shell's Song",
+   "wordCount": 512,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ainu-marsh-shell-tonupeka",
+   "readingLevel": {
+    "fkGrade": 4.7,
+    "avgSentenceWords": 14.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "ryukyuan-sources--amamikyu-and-the-first-seeds",
+   "collectionId": "ryukyuan-sources",
+   "order": 1,
+   "title": "Amamikyu and the First Seeds",
+   "wordCount": 514,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ryukyu-amamikyu",
+   "readingLevel": {
+    "fkGrade": 5.6,
+    "avgSentenceWords": 13.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-japanese--the-moon-god-and-the-food-goddess",
+   "collectionId": "myths-japanese",
+   "order": 1,
+   "title": "The Moon God and the Food Goddess",
+   "wordCount": 483,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ja-tsukuyomi-ukemochi",
+   "readingLevel": {
+    "fkGrade": 4.7,
+    "avgSentenceWords": 12.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-japanese--okuninushi-and-his-brothers",
+   "collectionId": "myths-japanese",
+   "order": 2,
+   "title": "Ōkuninushi and His Brothers",
+   "wordCount": 986,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ja-okuninushi",
+   "readingLevel": {
+    "fkGrade": 5.3,
+    "avgSentenceWords": 15.0,
+    "band": "middle"
+   },
+   "adaptedFrom": "chamberlain-kojiki--mount-tema-and-the-nether-distant-land"
+  },
+  {
+   "id": "myths-japanese--ninigi-and-the-two-princesses",
+   "collectionId": "myths-japanese",
+   "order": 3,
+   "title": "Ninigi and the Two Princesses",
+   "wordCount": 738,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ja-ninigi",
+   "readingLevel": {
+    "fkGrade": 5.3,
+    "avgSentenceWords": 15.0,
+    "band": "middle"
+   },
+   "adaptedFrom": "chamberlain-kojiki--the-descent-of-the-august-grandchild"
   }
  ]
 }
