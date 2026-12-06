@@ -105,7 +105,9 @@ describe('compendium integrity', () => {
   it('caps the service-worker caches well above the number of stories and pictures (else "all offline" evicts some)', () => {
     const config = readFileSync(join(__dirname, '../../vite.config.ts'), 'utf8');
     const cap = (name: string) => {
-      const m = new RegExp(`cacheName: '${name}',\\s*expiration: \\{ maxEntries: (\\d+)`).exec(config);
+      const m = new RegExp(`cacheName: '${name}',\\s*expiration: \\{ maxEntries: (\\d+)`).exec(
+        config,
+      );
       expect(m, `no maxEntries for the ${name} cache`).not.toBeNull();
       return Number(m?.[1]);
     };
