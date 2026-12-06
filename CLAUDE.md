@@ -345,7 +345,9 @@ fine)`.
   live. Applied app-wide via `html[data-theme]`; an inline script in `index.html` sets it before
   first paint; `meta[name=theme-color]` follows.
 - **Offline**: app shell, `index.json` and `tags.json` precached; story JSON stale-while-revalidate (`stories`
-  cache), images cache-first (`images` cache); both capped at 1000 entries. The settings download
+  cache), images cache-first (`images` cache); both capped at 5000 entries, and the integrity test fails
+  if a cap falls below 1.5 × the stories or pictures on disk (the download fetches through the service
+  worker, so a cap below the count evicts the oldest entries: at 1000, 1210 stories lost Grimm). The settings download
   (optionally text-only) writes straight into those caches; its advertised sizes live in
   `OFFLINE_MB` and the integrity test fails if they drift >25% from disk. Cache names in `vite.config.ts` and `offline/download.ts` must
   match.

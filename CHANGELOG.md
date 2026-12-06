@@ -33,6 +33,11 @@ versioning: [SemVer](https://semver.org/).
 
 ### Fixed
 
+- "Make all stories available offline" lost stories once there were more than 1000: the download
+  fetches through the service worker, whose `stories` cache was capped at 1000 entries, so the
+  oldest were evicted (Grimm's Iron Hans, at 1210 stories, in the e2e test). Both caps are now 5000,
+  and the integrity test fails if either falls below 1.5 × the stories or pictures on disk.
+
 - Dutt's Ramayana kept the digitization's italic underscores ("_Yugas_") in Vamana's three steps;
   `extract_hindu.py` now drops them.
 - CI runs on `ubuntu-24.04` instead of `ubuntu-latest`: GitHub moved `ubuntu-latest` to Ubuntu 26.04,
