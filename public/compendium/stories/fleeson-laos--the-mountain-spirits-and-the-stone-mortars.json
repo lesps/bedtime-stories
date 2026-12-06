@@ -1,0 +1,45 @@
+{
+ "id": "fleeson-laos--the-mountain-spirits-and-the-stone-mortars",
+ "collectionId": "fleeson-laos",
+ "order": 4,
+ "title": "The Mountain Spirits and the Stone Mortars",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Katherine Neville Fleeson was an American missionary in Chiang Mai, in what is now northern Thailand, whose Tai Yuan people she calls the Laos. "
+  },
+  {
+   "type": "p",
+   "text": "The spirits, who lived in the mountains near a large city, upon a time wanted money for some purpose, and they brought down to the people of the city a number of large and heavy stone mortars which they commanded them to buy at an exorbitant price."
+  },
+  {
+   "type": "p",
+   "text": "The men of the city said, \"The price you ask is too great; moreover, we have no need of your mortars, as they are too large for us to use in pounding out our rice, or for any other purpose. Therefore, we do not wish to buy them.\""
+  },
+  {
+   "type": "p",
+   "text": "The spirits were very angry because they did not cheerfully agree to pay the money, and answered, \"If you will not buy these mortars which we have brought for your use, you shall carry them up to our home on the top of the mountain, for the labor of bringing them down has wearied us.\""
+  },
+  {
+   "type": "p",
+   "text": "Not daring to incur the wrath of the spirits, and yet being utterly unable to carry the huge mortars to the high mountain, they paid the price, for, they reasoned, \"Is any price too great to risk our falling under the displeasure of the evil spirits?\""
+  },
+  {
+   "type": "p",
+   "text": "The spirits departed with the money, and to this day, the stone mortars are scattered about the streets of that city, and, when strangers ask why they are there and what use is made of them, this story will be told, and all people say it is verily the truth, for do you not see them with your eyes, and how else could they have come here, had not the spirits brought them?"
+  }
+ ],
+ "workId": "thai-stone-mortars",
+ "wordCount": 293,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 16.9,
+  "avgSentenceWords": 44.8,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-southeast-asia--the-mountain-spirits-and-the-stone-mortars"
+}

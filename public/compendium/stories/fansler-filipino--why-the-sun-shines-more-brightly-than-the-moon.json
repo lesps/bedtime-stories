@@ -1,0 +1,41 @@
+{
+ "id": "fansler-filipino--why-the-sun-shines-more-brightly-than-the-moon",
+ "collectionId": "fansler-filipino",
+ "order": 2,
+ "title": "Why the Sun Shines More Brightly than the Moon",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Fansler, an American teacher in Manila, collected these tales from his Filipino students between 1908 and 1914; each begins with who told it. Tagalog, Pampango and Ilocano are peoples and languages of Luzon, the northern island, and Iloilo is on the island of Panay. Araw means \"sun\" or \"day\" in Tagalog, and Buwan \"moon\"."
+  },
+  {
+   "type": "note",
+   "text": "A Tagalog story narrated by Francisco M. Africa."
+  },
+  {
+   "type": "p",
+   "text": "Long, long ago there lived a fairy with two very beautiful daughters. Araw, the elder daughter, was very amiable, and had a kindly disposition; but Buwan, unlike her sister, was disobedient, cruel, and harsh. She was always finding fault with Araw. One night, when the fairy came home from her nocturnal rambles and saw Buwan badly mistreating her elder sister, she asked God for help against her unruly daughter."
+  },
+  {
+   "type": "p",
+   "text": "Before this time God had prepared very valuable gifts for the two sisters. These gifts were two enormous diamonds that could light the whole universe. When God heard the prayer of the fairy, he descended to earth disguised as a beggar. On learning for himself how bad-tempered Buwan was, and how sweet and kind-hearted Araw, God gave the older sister her diamond as a reward. Buwan was greatly angered by this favoritism on the part of the Almighty, so she went to the heavenly kingdom and stole one of God's diamonds. Then she returned to earth with the precious stone, but there she found that her jewel was not so brilliant as Araw's."
+  },
+  {
+   "type": "p",
+   "text": "When God went back to heaven and learned what Buwan had done, he sent two angels to punish her. But the angels abused their commission: they seized both sisters and hurled them into the sea. Then they threw the two stones upward into the sky, and there they stuck. But Araw's diamond was bigger and brighter than the one Buwan stole. Thereafter the bigger jewel was called Araw (\"day\" or \"sun\"); and the smaller one, Buwan (\"moon\")."
+  }
+ ],
+ "workId": "filipino-sun-moon",
+ "wordCount": 321,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 8.0,
+  "avgSentenceWords": 17.4,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-filipino--why-the-sun-is-brighter-than-the-moon"
+}

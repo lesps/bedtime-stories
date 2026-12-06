@@ -1,0 +1,36 @@
+{
+ "id": "fansler-filipino--why-the-sky-is-high",
+ "collectionId": "fansler-filipino",
+ "order": 1,
+ "title": "Why the Sky Is High",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Fansler, an American teacher in Manila, collected these tales from his Filipino students between 1908 and 1914; each begins with who told it. Tagalog, Pampango and Ilocano are peoples and languages of Luzon, the northern island, and Iloilo is on the island of Panay. A sayao is a war dance. The storyteller brings in Adam and Eve, as Filipino storytellers, most of them Christians, often did; Fansler notes that the Bagobo of Mindanao tell the same myth."
+  },
+  {
+   "type": "note",
+   "text": "Narrated by Deogracias Lutero of Janiuay, Iloilo. He says that the story is often heard in his barrio."
+  },
+  {
+   "type": "p",
+   "text": "In olden days the sky was low,--so low that it could be reached by a stick of ordinary length. The people in those days said that God had created the sky in such a way that he could hear his people when they called to him. In turn, God could send his blessings to earth as soon as men needed them. Because of this close connection between God and his subjects, the people were well-provided for, and they did not need to work. Whenever they wanted to eat, they would simply call God. Before their request was made, almost, the food would be on the table; but after the expulsion of Adam and Eve, God made men work for their own living. With this change in their condition came the custom of holding feasts, when the men would rest from their labors."
+  },
+  {
+   "type": "p",
+   "text": "One day one of the chiefs, Abing by name, held a feast. Many people came to enjoy it. A sayao, or native war-dance, was given in honor of the men belonging to the chief, and it was acted by men brandishing spears. While acting, one of the actors, who was drunk, tried to show his skill, but he forgot that the sky was so low. When he darted his spear, he happened to pierce the sky, and one of the gods was wounded. This angered God the Father: so he raised the sky as we have it to-day, far from the earth."
+  }
+ ],
+ "workId": "filipino-sky-high",
+ "wordCount": 339,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 6.3,
+  "avgSentenceWords": 19.1,
+  "band": "middle"
+ }
+}

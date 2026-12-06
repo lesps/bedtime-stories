@@ -1,0 +1,46 @@
+{
+ "id": "myths-filipino--malakas-and-maganda",
+ "collectionId": "myths-filipino",
+ "order": 1,
+ "title": "Malakas and Maganda",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "In the very beginning there was only the sky above and the sea below, and between them flew a great bird. The bird flew and flew, but there was nowhere to land, and at last it grew tired."
+  },
+  {
+   "type": "p",
+   "text": "So the bird stirred up the sea, until the waves rose up and splashed against the sky. The sky was angry, and threw down great rocks to calm the sea, and the rocks became the islands. Then the sky said to the bird, \"Now build your nest on the islands, and leave us in peace.\""
+  },
+  {
+   "type": "p",
+   "text": "One day the bird landed on an island, beside a tall stalk of bamboo that had washed up on the shore. As it rested, it heard a voice from inside the bamboo: \"Let us out! Let us out!\""
+  },
+  {
+   "type": "p",
+   "text": "The bird pecked at the bamboo, once, twice, and the stalk split open. Out stepped a man and a woman. The man was called Malakas, which means strong, and the woman was called Maganda, which means beautiful. They were the first people."
+  },
+  {
+   "type": "p",
+   "text": "Bathala, the great god, looked down from the sky and was glad. He blessed Malakas and Maganda, and gave them the islands to live on. They married, and had many children, and from them came all the people of the islands."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Tagalog legend of the first man and woman, as it was told in the Philippines and written down by Spanish and American writers from the seventeenth century on. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "filipino-malakas-maganda",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 264,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 4.3,
+  "avgSentenceWords": 14.3,
+  "band": "middle"
+ }
+}

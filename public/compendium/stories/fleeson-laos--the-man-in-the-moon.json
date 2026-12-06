@@ -1,0 +1,68 @@
+{
+ "id": "fleeson-laos--the-man-in-the-moon",
+ "collectionId": "fleeson-laos",
+ "order": 1,
+ "title": "The Man in the Moon",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Katherine Neville Fleeson was an American missionary in Chiang Mai, in what is now northern Thailand, whose Tai Yuan people she calls the Laos. "
+  },
+  {
+   "type": "p",
+   "text": "There was a blacksmith once, who complained: \"I am not well, and my work is too warm. I want to be a stone on the mountain. There it must be cool, for the wind blows and the trees give a shade.\""
+  },
+  {
+   "type": "p",
+   "text": "A wise man, who had power over all things, replied, \"Go thou, be a stone.\" And he was a stone, high up on the mountain-side."
+  },
+  {
+   "type": "p",
+   "text": "It happened a stone-cutter came that way for stone, and, when he saw the one that had been the blacksmith, he knew it was what he sought and he began to cut it."
+  },
+  {
+   "type": "p",
+   "text": "The stone cried out: \"This hurts. I no longer want to be a stone. A stone-cutter I want to be. That would be pleasant.\""
+  },
+  {
+   "type": "p",
+   "text": "The wise man, humoring him, said, \"Be a cutter.\" Thus he became a stone-cutter and, as he went seeking suitable stone, he grew tired, and his feet were sore. He whimpered, \"I no longer want to cut stone. I would be the sun, that would be pleasant.\""
+  },
+  {
+   "type": "p",
+   "text": "The wise man commanded, \"Be the sun.\" And he was the sun."
+  },
+  {
+   "type": "p",
+   "text": "But the sun was warmer than the blacksmith, than a stone, than a stone-cutter, and he complained, \"I do not like this. I would be the moon. It looks cool.\""
+  },
+  {
+   "type": "p",
+   "text": "The wise man spake yet again, \"Be the moon.\" And he was the moon."
+  },
+  {
+   "type": "p",
+   "text": "\"This is warmer than being the sun,\" murmured he, \"for the light from the sun shines on me ever. I do not want to be the moon. I would be a smith again. That, verily, is the best life.\""
+  },
+  {
+   "type": "p",
+   "text": "But the wise man replied, \"I am weary of your changing. You wanted to be the moon; the moon you are, and it you will remain.\""
+  },
+  {
+   "type": "p",
+   "text": "And in yon high heaven lives he to this day."
+  }
+ ],
+ "workId": "thai-man-in-the-moon",
+ "wordCount": 325,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 2.1,
+  "avgSentenceWords": 10.9,
+  "band": "early"
+ }
+}

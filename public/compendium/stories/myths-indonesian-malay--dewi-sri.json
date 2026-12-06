@@ -1,0 +1,54 @@
+{
+ "id": "myths-indonesian-malay--dewi-sri",
+ "collectionId": "myths-indonesian-malay",
+ "order": 1,
+ "title": "Dewi Sri, the Rice Goddess",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, the king of the gods, Batara Guru, ordered all the gods to help build him a new palace in heaven. Anyone who did not help would lose their arms and legs."
+  },
+  {
+   "type": "p",
+   "text": "The serpent god, Antaboga, was worried. \"I have no arms and legs,\" he said. \"How can I help?\" He was so sad that he cried, and three of his tears turned into three shining eggs."
+  },
+  {
+   "type": "p",
+   "text": "Antaboga took the eggs in his mouth and set off for heaven, to give them to Batara Guru. But on the way, an eagle asked him a question, and when he opened his mouth to answer, two of the eggs fell down to the earth and broke. Only one egg reached heaven."
+  },
+  {
+   "type": "p",
+   "text": "Batara Guru took the egg, and out of it hatched a beautiful baby girl. He named her Nyi Pohaci, and the goddesses brought her up. She grew into the most beautiful girl in heaven, so beautiful that the gods began to quarrel over her."
+  },
+  {
+   "type": "p",
+   "text": "The other gods were afraid that the quarrelling would ruin the peace of heaven. And before long, sadly, Nyi Pohaci fell ill and died, still young and good, and they buried her on the earth."
+  },
+  {
+   "type": "p",
+   "text": "But a wonder happened at her grave. From her head grew the coconut palm. From her hands grew the banana tree. From her teeth grew the maize. And from her eyes, and from her heart, grew the rice plant, the most precious of all."
+  },
+  {
+   "type": "p",
+   "text": "So the people of the earth had rice, to feed them for ever. And they honoured the girl as Dewi Sri, the goddess of rice. And to this day, when the rice is harvested, the farmers of Java and Bali still make offerings to Dewi Sri, and cut the first stalks gently, so as not to hurt her."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Sundanese and Javanese legend of Dewi Sri, as the Sundanese poem Wawacan Sulanjana tells it (written down in the nineteenth century) and as it is told in Java and Bali today. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "javanese-dewi-sri",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 354,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.6,
+  "avgSentenceWords": 13.7,
+  "band": "middle"
+ }
+}
