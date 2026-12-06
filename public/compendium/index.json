@@ -1380,6 +1380,18 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 4
+  },
+  {
+   "id": "myths-turkic-mongol",
+   "title": "Turkic and Mongol Stories, Simply Told",
+   "author": "Traditional (Turkic, Mongol and Altai)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 7
   }
  ],
  "stories": [
@@ -19328,6 +19340,125 @@
     "fkGrade": 3.8,
     "avgSentenceWords": 12.5,
     "band": "middle"
+   }
+  },
+  {
+   "id": "myths-turkic-mongol--asena-the-grey-wolf",
+   "collectionId": "myths-turkic-mongol",
+   "order": 1,
+   "title": "Asena the Grey Wolf",
+   "wordCount": 441,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "turkic-asena",
+   "readingLevel": {
+    "fkGrade": 5.8,
+    "avgSentenceWords": 17.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-turkic-mongol--ergenekon",
+   "collectionId": "myths-turkic-mongol",
+   "order": 2,
+   "title": "Ergenekon",
+   "wordCount": 526,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "turkic-ergenekon",
+   "readingLevel": {
+    "fkGrade": 6.1,
+    "avgSentenceWords": 16.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-turkic-mongol--basat-and-tepegoz",
+   "collectionId": "myths-turkic-mongol",
+   "order": 3,
+   "title": "Basat and the One-Eyed Giant",
+   "wordCount": 794,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "turkic-basat-tepegoz",
+   "readingLevel": {
+    "fkGrade": 4.0,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-turkic-mongol--young-manas",
+   "collectionId": "myths-turkic-mongol",
+   "order": 4,
+   "title": "Young Manas",
+   "wordCount": 397,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kyrgyz-manas",
+   "readingLevel": {
+    "fkGrade": 5.2,
+    "avgSentenceWords": 14.5,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-turkic-mongol--the-blue-wolf-and-the-fallow-doe",
+   "collectionId": "myths-turkic-mongol",
+   "order": 5,
+   "title": "The Blue Wolf and the Fallow Doe",
+   "wordCount": 302,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mongol-blue-wolf",
+   "readingLevel": {
+    "fkGrade": 5.4,
+    "avgSentenceWords": 13.6,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-turkic-mongol--the-horse-head-fiddle",
+   "collectionId": "myths-turkic-mongol",
+   "order": 6,
+   "title": "The Horse-Head Fiddle",
+   "wordCount": 442,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mongol-horse-head-fiddle",
+   "readingLevel": {
+    "fkGrade": 5.8,
+    "avgSentenceWords": 17.4,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-turkic-mongol--ulgen-and-erlik",
+   "collectionId": "myths-turkic-mongol",
+   "order": 7,
+   "title": "Ülgen and Erlik Make the World",
+   "wordCount": 401,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "altai-ulgen-erlik",
+   "readingLevel": {
+    "fkGrade": 3.2,
+    "avgSentenceWords": 12.2,
+    "band": "early"
    }
   }
  ]

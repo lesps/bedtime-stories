@@ -50,6 +50,11 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 33: Turkic, Mongol and Altai, seven ‡ retellings in `myths-turkic-mongol`, since the
+  plan's sources (Diez, Radloff, Palladius, Holmberg) could not be reached: Asena the grey wolf,
+  Ergenekon, Basat and the one-eyed giant (Dede Korkut), young Manas (Kyrgyz), the blue wolf and the
+  fallow doe with Alan Qo'a's arrows (Secret History), the horse-head fiddle, and Ülgen and Erlik
+  (Altai). New cultures `turkic`, `kyrgyz`, `mongol` and `altai`.
 - Mythology, part 32: Sri Lanka, Nepal and Tibet. Manjushri drains the lake of Nepal, from Francis
   Buchanan-Hamilton's An Account of the Kingdom of Nepal (1819, `hamilton-nepal`), marked as
   sacred to Buddhists, with a retelling; and four ‡ retellings, since none of the plan's sources

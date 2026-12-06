@@ -1,0 +1,62 @@
+{
+ "id": "myths-turkic-mongol--ergenekon",
+ "collectionId": "myths-turkic-mongol",
+ "order": 2,
+ "title": "Ergenekon",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, the people of the steppe were defeated in a terrible war. Their enemies destroyed their camps and drove away their herds, until almost no one was left."
+  },
+  {
+   "type": "p",
+   "text": "Only two men escaped, with their wives. Their names were Kayan and Nüküz. They fled into the mountains, with a few horses and cattle and sheep, and they climbed and climbed until they came to a narrow, steep path, so narrow that only one person could walk along it at a time. They followed the path, and at the end of it they found a wonderful valley."
+  },
+  {
+   "type": "p",
+   "text": "It was green and wide, with sweet grass for the animals, cool streams, fruit trees and plenty of game to hunt. And all around it were high mountains, so steep that no one could climb them. The only way in or out was the narrow path. They called the valley Ergenekon."
+  },
+  {
+   "type": "p",
+   "text": "The two families stayed in Ergenekon, safe from their enemies. They had children, and their children had children, and their herds grew and grew. Four hundred years went by. And by then there were so many people and so many animals that the valley was full. There was not enough grass for the herds, nor enough room for the tents. They had to get out."
+  },
+  {
+   "type": "p",
+   "text": "But the narrow path had long since been lost, and no one could find a way through the mountains."
+  },
+  {
+   "type": "p",
+   "text": "Then a blacksmith said, \"I have seen a place where one of the mountains is made of iron. If we could melt that iron, we could make a road right through the mountain.\""
+  },
+  {
+   "type": "p",
+   "text": "So everyone set to work. They cut down trees and gathered wood and charcoal, and they piled it up against the iron mountain, from the bottom to the top. They killed seventy oxen and horses, and from their hides they made seventy enormous bellows. Then they set the wood on fire, and seventy people pumped the bellows, and the fire roared and blazed, hotter and hotter, until the iron of the mountain began to glow and melt. And the melted iron flowed away, and there was a road through the mountain, wide enough for a loaded camel to pass."
+  },
+  {
+   "type": "p",
+   "text": "Then, some tell, a grey wolf appeared at the opening, and led the people out, along the road and down out of the mountains, onto the wide open steppe. And the people of Ergenekon spread out across the land, and became a great nation once again."
+  },
+  {
+   "type": "p",
+   "text": "And on the day they had come out of the valley, every year, they remembered Ergenekon. The khan and the chiefs would heat a piece of iron in the fire until it glowed, and strike it with a hammer, to remember how their people had melted a mountain to find their way back into the world."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the story of Ergenekon as it is told by the Persian historian Rashid al-Din (fourteenth century) about the Mongols, and by Abu'l-Ghazi Bahadur, Khan of Khiva, in his Genealogy of the Turkmens (seventeenth century), and remembered by Turkic peoples today. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "turkic-ergenekon",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 526,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 6.1,
+  "avgSentenceWords": 16.7,
+  "band": "middle"
+ }
+}

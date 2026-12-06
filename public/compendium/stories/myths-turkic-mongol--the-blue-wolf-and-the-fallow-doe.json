@@ -1,0 +1,54 @@
+{
+ "id": "myths-turkic-mongol--the-blue-wolf-and-the-fallow-doe",
+ "collectionId": "myths-turkic-mongol",
+ "order": 5,
+ "title": "The Blue Wolf and the Fallow Doe",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, by the will of Heaven above, there was born a blue-grey wolf. And his wife was a fallow doe, as soft and brown as the autumn grass."
+  },
+  {
+   "type": "p",
+   "text": "Together, the wolf and the doe crossed the great lake, and they came to the place where the Onon river begins, below the sacred mountain Burkhan Khaldun. There they made their home, and there a son was born to them, called Batachi Khan. And from him, generation after generation, came the families of the Mongols."
+  },
+  {
+   "type": "p",
+   "text": "Many generations later, among those families, there lived a wise woman called Alan Qo'a. She had five sons. But after her husband died, her two older sons began to grumble about their three younger brothers."
+  },
+  {
+   "type": "p",
+   "text": "So one spring day, Alan Qo'a cooked a sheep, and she sat her five sons down in a row. She gave each of them one arrow. \"Break it,\" she said. Each son broke his arrow easily, snap!"
+  },
+  {
+   "type": "p",
+   "text": "Then she tied five arrows together in a bundle, and handed the bundle to each son in turn. \"Break it,\" she said. And each son pulled and pushed and strained, but not one of them could break the bundle of five arrows."
+  },
+  {
+   "type": "p",
+   "text": "\"My sons,\" said Alan Qo'a, \"you are all born from one mother. If each of you goes his own way, like one arrow alone, anyone can break you. But if you stay together, like the five arrows in the bundle, no one will ever be able to break you.\""
+  },
+  {
+   "type": "p",
+   "text": "And her youngest son, Bodonchar, became the ancestor of Genghis Khan."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the opening of The Secret History of the Mongols, written in Mongolian in the thirteenth century, which tells the ancestors of Genghis Khan. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "mongol-blue-wolf",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 302,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.4,
+  "avgSentenceWords": 13.6,
+  "band": "middle"
+ }
+}

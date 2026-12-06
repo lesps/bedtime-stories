@@ -66,6 +66,10 @@ CULTURES = [
     ("sinhalese", "Sinhalese"),
     ("nepalese", "Nepalese"),
     ("tibetan", "Tibetan"),
+    ("turkic", "Turkic"),
+    ("kyrgyz", "Kyrgyz"),
+    ("mongol", "Mongol"),
+    ("altai", "Altai"),
 ]
 
 THEMES = [
@@ -205,6 +209,7 @@ COLLECTION_CULTURE = {
     "hamilton-nepal": "nepalese",
     "myths-sri-lanka": "sinhalese",
     "myths-tibet-nepal": "tibetan",
+    "myths-turkic-mongol": "turkic",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -236,6 +241,10 @@ STORY_CULTURE = {
     "myths-finnic--kalevipoeg-at-the-gates": "estonian",
     "myths-finnic--the-son-of-the-sun": "sami",
     "myths-tibet-nepal--manjushri-and-the-lake-of-nepal": "nepalese",
+    "myths-turkic-mongol--young-manas": "kyrgyz",
+    "myths-turkic-mongol--the-blue-wolf-and-the-fallow-doe": "mongol",
+    "myths-turkic-mongol--the-horse-head-fiddle": "mongol",
+    "myths-turkic-mongol--ulgen-and-erlik": "altai",
 }
 
 # Myth collections: every story gets the gods-heroes theme.
@@ -304,6 +313,7 @@ MYTH_COLLECTIONS = {
     "jastrow-babylonia",
     "myths-mesopotamian",
     "myths-hittite-canaanite",
+    "myths-turkic-mongol",
 }
 
 ORIGIN_CULTURE = [
@@ -991,6 +1001,14 @@ OVERRIDES["myths-tibet-nepal--the-monkey-and-the-rock-ogress"] = {
 OVERRIDES["myths-tibet-nepal--avalokiteshvaras-thousand-arms"] = {"add": ["kindness", "legends"], "remove": ["quests", "wishes"]}
 OVERRIDES["myths-tibet-nepal--joru-wins-the-horse-race"] = {"add": ["gods-heroes", "legends"], "remove": ["gentle"]}
 OVERRIDES["myths-sri-lanka--prince-vijaya-and-kuveni"] = {"add": ["monsters", "how-things-began", "gods-heroes"]}
+# Turkic, Mongol and Altai (all ‡ retellings in myths-turkic-mongol).
+OVERRIDES["myths-turkic-mongol--asena-the-grey-wolf"] = {"add": ["how-things-began", "legends"]}
+OVERRIDES["myths-turkic-mongol--ergenekon"] = {"add": ["how-things-began", "legends", "quests"]}
+OVERRIDES["myths-turkic-mongol--basat-and-tepegoz"] = {"add": ["legends"], "remove": ["tricksters"]}
+OVERRIDES["myths-turkic-mongol--young-manas"] = {"add": ["royalty", "legends"]}
+OVERRIDES["myths-turkic-mongol--the-blue-wolf-and-the-fallow-doe"] = {"add": ["family", "how-things-began", "legends"], "remove": ["underdogs"]}
+OVERRIDES["myths-turkic-mongol--the-horse-head-fiddle"] = {"add": ["how-things-began", "legends"], "remove": ["gods-heroes"]}
+OVERRIDES["myths-turkic-mongol--ulgen-and-erlik"] = {"add": ["how-things-began"], "remove": ["quests"]}
 # --- end of per-shelf overrides ---
 OVERRIDES["jps-1917--cain-and-abel"] = {"add": ["family", "legends"]}
 OVERRIDES["jps-1917--jacob-wrestles-with-the-angel"] = {"add": ["family", "legends"]}
