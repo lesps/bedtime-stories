@@ -1488,6 +1488,54 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 3
+  },
+  {
+   "contributor": "Translated by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/translations",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "id": "korean-sources",
+   "title": "Myths from the Korean Chronicles",
+   "author": "Iryeon and Kim Busik",
+   "originalLanguage": "lzh",
+   "storyCount": 3
+  },
+  {
+   "contributor": "Translated by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/translations",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "id": "vietnamese-sources",
+   "title": "Strange Tales from South of the Passes",
+   "author": "The Lĩnh Nam chích quái",
+   "originalLanguage": "lzh",
+   "storyCount": 5
+  },
+  {
+   "id": "myths-korean",
+   "title": "Korean Myths, Simply Told",
+   "author": "Traditional (Korean)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 3
+  },
+  {
+   "id": "myths-vietnamese",
+   "title": "Vietnamese Myths, Simply Told",
+   "author": "Traditional (Vietnamese)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 1
   }
  ],
  "stories": [
@@ -20349,6 +20397,210 @@
     "band": "middle"
    },
    "adaptedFrom": "chamberlain-kojiki--the-descent-of-the-august-grandchild"
+  },
+  {
+   "id": "korean-sources--dangun",
+   "collectionId": "korean-sources",
+   "order": 1,
+   "title": "Dangun, the Bear's Son",
+   "wordCount": 575,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "korean-dangun",
+   "readingLevel": {
+    "fkGrade": 6.5,
+    "avgSentenceWords": 17.6,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "korean-sources--bak-hyeokgeose",
+   "collectionId": "korean-sources",
+   "order": 2,
+   "title": "Bak Hyeokgeose, the King from the Egg",
+   "wordCount": 630,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "korean-hyeokgeose",
+   "readingLevel": {
+    "fkGrade": 6.3,
+    "avgSentenceWords": 19.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "korean-sources--jumong",
+   "collectionId": "korean-sources",
+   "order": 3,
+   "title": "Jumong Crosses the River",
+   "wordCount": 1154,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "korean-jumong",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 16.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "vietnamese-sources--the-dragon-lord-and-the-fairy",
+   "collectionId": "vietnamese-sources",
+   "order": 1,
+   "title": "The Dragon Lord and the Fairy",
+   "wordCount": 1350,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "vietnamese-lac-long-quan",
+   "readingLevel": {
+    "fkGrade": 5.7,
+    "avgSentenceWords": 16.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "vietnamese-sources--saint-giong",
+   "collectionId": "vietnamese-sources",
+   "order": 2,
+   "title": "Saint Gióng and the Iron Horse",
+   "wordCount": 1119,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "vietnamese-giong",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 15.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "vietnamese-sources--the-square-cake-and-the-round-cake",
+   "collectionId": "vietnamese-sources",
+   "order": 3,
+   "title": "The Square Cake and the Round Cake",
+   "wordCount": 690,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "vietnamese-banh-chung",
+   "readingLevel": {
+    "fkGrade": 5.5,
+    "avgSentenceWords": 18.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "vietnamese-sources--mai-an-tiem-and-the-watermelon",
+   "collectionId": "vietnamese-sources",
+   "order": 4,
+   "title": "Mai An Tiêm and the Watermelon",
+   "wordCount": 637,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "vietnamese-watermelon",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 15.9,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "vietnamese-sources--the-mountain-spirit-and-the-water-spirit",
+   "collectionId": "vietnamese-sources",
+   "order": 5,
+   "title": "The Mountain Spirit and the Water Spirit",
+   "wordCount": 721,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "vietnamese-son-tinh-thuy-tinh",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 15.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-korean--princess-bari",
+   "collectionId": "myths-korean",
+   "order": 1,
+   "title": "Princess Bari",
+   "wordCount": 599,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "korean-bari",
+   "readingLevel": {
+    "fkGrade": 3.4,
+    "avgSentenceWords": 12.0,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-korean--the-sun-and-the-moon",
+   "collectionId": "myths-korean",
+   "order": 2,
+   "title": "The Brother and Sister Who Became the Sun and the Moon",
+   "wordCount": 590,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "korean-sun-and-moon",
+   "readingLevel": {
+    "fkGrade": 3.1,
+    "avgSentenceWords": 11.9,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-korean--heungbu-and-nolbu",
+   "collectionId": "myths-korean",
+   "order": 3,
+   "title": "Heungbu, Nolbu and the Swallow's Gourds",
+   "wordCount": 503,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "korean-heungbu",
+   "readingLevel": {
+    "fkGrade": 4.2,
+    "avgSentenceWords": 13.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-vietnamese--the-turtle-and-the-sword",
+   "collectionId": "myths-vietnamese",
+   "order": 1,
+   "title": "The Turtle Takes Back the Sword",
+   "wordCount": 425,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "vietnamese-returned-sword",
+   "readingLevel": {
+    "fkGrade": 5.2,
+    "avgSentenceWords": 16.4,
+    "band": "middle"
+   }
   }
  ]
 }

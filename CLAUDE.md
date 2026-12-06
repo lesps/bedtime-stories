@@ -111,7 +111,7 @@ tools/translations/*.md   Claude's own translations of ancient passages, for myt
                           source (one story per file; `## Author, Work ref` headings per passage)
 tools/build_translations.py builds the `greek-sources` / `latin-sources` / `norse-sources` /
                           `german-sources` / `hungarian-sources` / `chinese-sources` / `ainu-sources` /
-                          `ryukyuan-sources` collections; front matter may set `livingTradition` (`> ` lines become verse
+                          `ryukyuan-sources` / `korean-sources` / `vietnamese-sources` collections; front matter may set `livingTradition` (`> ` lines become verse
                           blocks)
 tools/readability.py      Flesch-Kincaid grade, words per sentence, reading band
 tools/compendium_io.py    shared helpers: write story files, upsert a collection in index.json, and
@@ -160,7 +160,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1262 stories, 124 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1274 stories, 128 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -186,7 +186,8 @@ them.
   rock ogress, Avalokiteshvara's thousand arms, Joru's horse race from the Gesar epic, and all seven
   Turkic, Mongol and Altai stories, and ten Chinese ones (Fu Xi, Shennong, Cangjie, Yu and the
   flood, the carp at the Dragon Gate, Lady White Snake, Lady Meng Jiang, the Butterfly Lovers, the
-  zodiac race and Nian), and the Japanese moon god and food goddess; ‡ in the
+  zodiac race and Nian), the Japanese moon god and food goddess, Princess Bari, the Korean sun and moon, Heungbu and
+  Nolbu, and the Vietnamese turtle's sword; ‡ in the
   expansion plan) has no `adaptedFrom` and `adaptation: "retold"`; its end
   note says what it was retold from, and its front matter may set `livingTradition`. The integrity test checks that the links run both ways and
   stay within one `workId`.
@@ -204,7 +205,7 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-58 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+60 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
@@ -241,7 +242,7 @@ Russian epic heroes, since the Russian collections are fairy-tale books). Regene
   Jain passages "Jains", Macauliffe's Guru Nanak stories "Sikhs", Hamilton's lake of Nepal and the
   ‡ Avalokiteshvara "Buddhists", Chamberlain's Kojiki passages and the ‡ moon god and food goddess
   "followers of Shinto", Chiri Yukie's Ainu songs "the Ainu", and Amamikyu "followers of the
-  Ryukyuan religion"; a retelling
+  Ryukyuan religion", and the ‡ Princess Bari "followers of Korean shamanism"; a retelling
   inherits its original's (`build_simplified.py`). Their
   themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU`, `BUDDHIST`, `JAIN`
   and `SIKH` in `tag_stories.py`, among others; the integrity test checks), and the Buddhist, Jain and Sikh ones, like the Bible's and the
@@ -376,7 +377,7 @@ fine)`.
   `myths-celtic` (Scottish, Manx and Breton), `myths-arthurian`, `myths-finnic` (Finnish,
   Estonian and Sámi), `myths-baltic` (Lithuanian and Latvian), `myths-russian`, `myths-west-slavic` (Polish and Czech),
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
-  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai), `myths-chinese` or `myths-japanese` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai), `myths-chinese`, `myths-japanese`, `myths-korean` or `myths-vietnamese` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -385,7 +386,8 @@ fine)`.
   Library's medieval Latin and the heimskringla.no Old Norse texts in the Classical Language
   Toolkit corpora, the TextGrid German poems in the German Poetry Corpus,
   github.com/tnhaider/DLK, and Project Gutenberg's Hungarian text of Arany's Buda halála, and the classical Chinese of the
-  Shanhaijing and of Xu Baoguang's Record of Chūzan in the Daizhige corpus,
+  Shanhaijing, Xu Baoguang's Record of Chūzan, Iryeon's Samguk yusa, Kim Busik's Samguk sagi
+  and the Vietnamese Lĩnh Nam chích quái in the Daizhige corpus,
   github.com/garychowcmu/daizhigev20, and Chiri Yukie's Japanese in Ainu Shin'yōshū from Aozora Bunko,
   github.com/aozorahack/aozorabunko_text; the
   editions are named in each story's end note). Rebuild with
@@ -461,6 +463,12 @@ fine)`.
   seven of the thirteen in Chiri Yukie's Ainu Shin'yōshū (1923; she died in 1922), translated from her
   Japanese. Amamikyu is translated from Xu Baoguang's quotation of the Chūzan Seikan (1650), whose
   own text could not be reached; it tells of Amamikyu and the first seeds, not of building the islands.
+- Korean and Vietnamese: the founding myths are Claude's translations from the classical Chinese
+  (Dangun and Bak Hyeokgeose from the Samguk yusa, Jumong from the Samguk sagi, and five tales from
+  the Lĩnh Nam chích quái), leaving out the Lĩnh Nam chích quái's asides (the wars of the Chinese
+  emperors, Gao Pian's rituals against the mountain god), with a note where a passage of the Hồng
+  Bàng tale is skipped and where a few words of the Gióng tale are lost. Landes's Contes et légendes
+  annamites could not be reached, so the turtle and the sword is ‡, like the three Korean folk tales.
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 

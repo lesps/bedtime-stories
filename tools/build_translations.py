@@ -89,6 +89,20 @@ COLLECTIONS = {
         "author": "Xu Baoguang, after the Chūzan Seikan",
         "originalLanguage": "lzh",
     },
+    "korean-sources": {
+        **COMMON,
+        "id": "korean-sources",
+        "title": "Myths from the Korean Chronicles",
+        "author": "Iryeon and Kim Busik",
+        "originalLanguage": "lzh",
+    },
+    "vietnamese-sources": {
+        **COMMON,
+        "id": "vietnamese-sources",
+        "title": "Strange Tales from South of the Passes",
+        "author": "The Lĩnh Nam chích quái",
+        "originalLanguage": "lzh",
+    },
     "hungarian-sources": {
         **COMMON,
         "id": "hungarian-sources",

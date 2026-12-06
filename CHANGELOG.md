@@ -50,6 +50,14 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 36: Korean and Vietnamese. Claude's translations from the classical Chinese:
+  Dangun and Bak Hyeokgeose from Iryeon's Samguk yusa (about 1281) and Jumong from Kim Busik's
+  Samguk sagi (1145) in `korean-sources`; and from the Lĩnh Nam chích quái (fifteenth century), in
+  `vietnamese-sources`, the Dragon Lord and the fairy, Saint Gióng, the square cake and the round
+  cake, Mai An Tiêm's watermelon, and the Mountain Spirit and the Water Spirit. ‡ retellings in
+  `myths-korean` (Princess Bari, marked as sacred to followers of Korean shamanism, the brother and
+  sister who became the sun and the moon, and Heungbu and Nolbu) and `myths-vietnamese` (the turtle
+  takes back Lê Lợi's sword). New cultures `korean` and `vietnamese`.
 - Mythology, part 35: Japanese, Ainu and Ryukyuan. From Basil Hall Chamberlain's translation of the
   Kojiki (1882, `chamberlain-kojiki`): Ōkuninushi's trials, from Mount Tema to the Nether-Distant
   Land, and Ninigi's descent with the two princesses (`mature-themes`, for a Latin sentence); both
