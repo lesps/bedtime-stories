@@ -73,6 +73,8 @@ CULTURES = [
     ("chinese", "Chinese"),
     ("ainu", "Ainu"),
     ("ryukyuan", "Ryukyuan"),
+    ("korean", "Korean"),
+    ("vietnamese", "Vietnamese"),
 ]
 
 THEMES = [
@@ -221,6 +223,10 @@ COLLECTION_CULTURE = {
     "myths-japanese": "japanese",
     "ainu-sources": "ainu",
     "ryukyuan-sources": "ryukyuan",
+    "korean-sources": "korean",
+    "myths-korean": "korean",
+    "vietnamese-sources": "vietnamese",
+    "myths-vietnamese": "vietnamese",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -333,6 +339,10 @@ MYTH_COLLECTIONS = {
     "myths-japanese",
     "ainu-sources",
     "ryukyuan-sources",
+    "korean-sources",
+    "myths-korean",
+    "vietnamese-sources",
+    "myths-vietnamese",
 }
 
 ORIGIN_CULTURE = [
@@ -1087,6 +1097,22 @@ for _sid, _o in {
     "ainu-sources--the-otters-song": {"add": ["animals"], "remove": ["family", "fools"]},
     "ainu-sources--the-marsh-shells-song": {"add": ["animals", "how-things-began"], "remove": ["fools", "quests"]},
     "ryukyuan-sources--amamikyu-and-the-first-seeds": {"add": ["how-things-began", "family"], "remove": ["underdogs"]},
+}.items():
+    OVERRIDES[_sid] = _o
+# Korean and Vietnamese. Princess Bari is sacred to Korean shamans: no "magic" or "ghosts".
+for _sid, _o in {
+    "korean-sources--dangun": {"add": ["how-things-began", "royalty"], "remove": ["quests"]},
+    "korean-sources--bak-hyeokgeose": {"add": ["how-things-began", "animals"], "remove": ["monsters"]},
+    "korean-sources--jumong": {"add": ["animals", "underdogs", "quests"]},
+    "vietnamese-sources--the-dragon-lord-and-the-fairy": {"add": ["family", "how-things-began", "legends"], "remove": ["monsters"]},
+    "vietnamese-sources--saint-giong": {"add": ["underdogs", "magic"], "remove": ["animals"]},
+    "vietnamese-sources--the-square-cake-and-the-round-cake": {"add": ["family", "how-things-began", "legends", "gentle"], "remove": ["ghosts"]},
+    "vietnamese-sources--mai-an-tiem-and-the-watermelon": {"add": ["how-things-began", "animals"], "remove": ["royalty"]},
+    "vietnamese-sources--the-mountain-spirit-and-the-water-spirit": {"add": ["magic", "how-things-began"], "remove": ["ghosts"]},
+    "myths-korean--princess-bari": {"add": ["family", "kindness", "legends"], "remove": ["tricksters", "royalty"]},
+    "myths-korean--the-sun-and-the-moon": {"add": ["animals", "tricksters", "how-things-began", "monsters"], "remove": ["fools", "gentle", "gods-heroes"]},
+    "myths-korean--heungbu-and-nolbu": {"add": ["animals", "magic", "legends"], "remove": ["gods-heroes"]},
+    "myths-vietnamese--the-turtle-and-the-sword": {"add": ["royalty", "magic", "legends"]},
 }.items():
     OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---
