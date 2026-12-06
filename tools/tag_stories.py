@@ -63,6 +63,9 @@ CULTURES = [
     ("jain", "Jain"),
     ("sikh", "Sikh"),
     ("japanese", "Japanese"),
+    ("sinhalese", "Sinhalese"),
+    ("nepalese", "Nepalese"),
+    ("tibetan", "Tibetan"),
 ]
 
 THEMES = [
@@ -199,6 +202,9 @@ COLLECTION_CULTURE = {
     "myths-jain": "jain",
     "macauliffe-sikh-religion": "sikh",
     "myths-sikh": "sikh",
+    "hamilton-nepal": "nepalese",
+    "myths-sri-lanka": "sinhalese",
+    "myths-tibet-nepal": "tibetan",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -229,6 +235,7 @@ STORY_CULTURE = {
     "myths-finnic--how-kalevipoeg-became-king": "estonian",
     "myths-finnic--kalevipoeg-at-the-gates": "estonian",
     "myths-finnic--the-son-of-the-sun": "sami",
+    "myths-tibet-nepal--manjushri-and-the-lake-of-nepal": "nepalese",
 }
 
 # Myth collections: every story gets the gods-heroes theme.
@@ -975,6 +982,16 @@ SIKH = {
 for _prefix, _table in (("myths-jain", JAIN), ("myths-sikh", SIKH)):
     for (_orig, _retold), _o in _table.items():
         OVERRIDES[_orig] = OVERRIDES[f"{_prefix}--{_retold}"] = _o
+# Sri Lanka, Nepal and Tibet. The lake of Nepal and Avalokiteshvara are sacred to Buddhists: no
+# "magic", "ghosts" or "gods-heroes".
+OVERRIDES["hamilton-nepal--the-lake-of-nepal"] = OVERRIDES["myths-tibet-nepal--manjushri-and-the-lake-of-nepal"] = {
+    "add": ["legends", "how-things-began", "gentle"], "remove": ["ghosts"]}
+OVERRIDES["myths-tibet-nepal--the-monkey-and-the-rock-ogress"] = {
+    "add": ["how-things-began", "legends"], "remove": ["ghosts"]}
+OVERRIDES["myths-tibet-nepal--avalokiteshvaras-thousand-arms"] = {"add": ["kindness", "legends"], "remove": ["quests", "wishes"]}
+OVERRIDES["myths-tibet-nepal--joru-wins-the-horse-race"] = {"add": ["gods-heroes", "legends"], "remove": ["gentle"]}
+OVERRIDES["myths-sri-lanka--prince-vijaya-and-kuveni"] = {"add": ["monsters", "how-things-began", "gods-heroes"]}
+# --- end of per-shelf overrides ---
 OVERRIDES["jps-1917--cain-and-abel"] = {"add": ["family", "legends"]}
 OVERRIDES["jps-1917--jacob-wrestles-with-the-angel"] = {"add": ["family", "legends"]}
 

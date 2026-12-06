@@ -7,6 +7,8 @@ versioning: [SemVer](https://semver.org/).
 
 ### Changed
 
+- README: the count of "Simply Told" collections had drifted (it said twenty-seven); it now matches
+  `build_simplified.py`.
 - The sacred-texts.com page reader, passage cutter and fix-up helper moved from
   `extract_buddhist.py` into `tools/sacred_texts.py`, shared with the Jain and Sikh extractors. A
   removed note marker now keeps the space after it ("lines. The", not "lines.The"); the Buddhist
@@ -43,6 +45,14 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 32: Sri Lanka, Nepal and Tibet. Manjushri drains the lake of Nepal, from Francis
+  Buchanan-Hamilton's An Account of the Kingdom of Nepal (1819, `hamilton-nepal`), marked as
+  sacred to Buddhists, with a retelling; and four ‡ retellings, since none of the plan's sources
+  (Geiger's Mahāvaṃsa, Wright's History of Nepal, Francke's Kesar Saga) could be reached: Prince
+  Vijaya and Kuveni (`myths-sri-lanka`), and the monkey and the rock ogress, Avalokiteshvara's
+  thousand arms (sacred to Buddhists) and Joru's horse race from the Gesar epic
+  (`myths-tibet-nepal`). New cultures `sinhalese`, `nepalese` and `tibetan`. A shared
+  `tools/plain_text.py` for Gutenberg plain-text extractors.
 - Mythology, part 31: Jain and Sikh stories, two new collections, two new cultures (`jain`, `sikh`)
   and two retelling collections (`myths-jain`, `myths-sikh`). From Hermann Jacobi's Jaina Sūtras
   (`jacobi-jaina-sutras`): Queen Trisalā's fourteen dreams and Mahāvīra's birth (Kalpa Sūtra, 1884)

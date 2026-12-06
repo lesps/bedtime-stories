@@ -1,0 +1,70 @@
+{
+ "id": "myths-tibet-nepal--the-monkey-and-the-rock-ogress",
+ "collectionId": "myths-tibet-nepal",
+ "order": 2,
+ "title": "The Monkey and the Rock Ogress",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, before there were any people in the Land of Snows, a monkey lived there, high in the mountains. He was no ordinary monkey. He had made holy promises to Avalokiteshvara, the kind and gentle one, to live a quiet, peaceful life, and he spent his days sitting in a cave, thinking good and gentle thoughts."
+  },
+  {
+   "type": "p",
+   "text": "Not far away, among the rocks, there lived an ogress. She was fierce and wild, and she was lonely. One day she came to the monkey's cave, and she said, \"Monkey, marry me.\""
+  },
+  {
+   "type": "p",
+   "text": "\"I can't marry you,\" said the monkey. \"I have made holy promises.\""
+  },
+  {
+   "type": "p",
+   "text": "The ogress began to cry. \"If you won't marry me,\" she said, \"then I will marry one of the demons. And we will have thousands and thousands of demon children, and they will gobble up every living thing in this land. And it will all be your fault!\""
+  },
+  {
+   "type": "p",
+   "text": "The monkey didn't know what to do. So he went to Mount Potala, to ask Avalokiteshvara. \"If I marry the ogress,\" he said, \"I will break my promise. But if I don't, the land will be filled with demons. What should I do?\""
+  },
+  {
+   "type": "p",
+   "text": "Avalokiteshvara smiled. \"Marry her,\" he said. \"From your children, a people will come who will one day follow the way of goodness.\""
+  },
+  {
+   "type": "p",
+   "text": "So the monkey married the rock ogress, and they had six children. Each child was different. Some were gentle and patient, like their father. Some were fierce and quick-tempered, like their mother. And some were a little of both."
+  },
+  {
+   "type": "p",
+   "text": "The monkey took his children to a forest full of fruit trees, and left them there to grow up. Three years later, he came back to see how they were. But now there were not six of them any more, but five hundred! They had eaten all the fruit in the forest, and they were thin and hungry. They held up their hands to their father and cried, \"Father, what shall we eat?\""
+  },
+  {
+   "type": "p",
+   "text": "The monkey went back to Mount Potala. And Avalokiteshvara gave him seeds of the five grains: barley and wheat, and beans and other good grains. The monkey scattered the seeds over the land, and they grew into fields of grain, and his children had plenty to eat."
+  },
+  {
+   "type": "p",
+   "text": "And as they ate the grain, the monkey's children slowly changed. Their fur grew shorter, and their tails grew shorter, until at last they disappeared altogether. They began to talk, and to stand up straight. They had become people, the first people of Tibet."
+  },
+  {
+   "type": "p",
+   "text": "And the old storytellers say that is why Tibetans are the way they are. From their father, the monkey, they are kind, patient and wise. From their mother, the ogress, they are brave and strong, and they have a bit of a temper too."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the story of how the Tibetan people began, as it is told in the old Buddhist histories of Tibet, such as the Mani Kabum and The Clear Mirror of Royal Genealogies (fourteenth century). There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "tibetan-monkey-ogress",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 516,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 4.5,
+  "avgSentenceWords": 11.6,
+  "band": "middle"
+ }
+}

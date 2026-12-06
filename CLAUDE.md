@@ -96,8 +96,11 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           Carus's The Gospel of Buddha; extract_jain.py: Trisalā's fourteen dreams
                           (Kalpa Sūtra) and Arishtanemi's wedding (Uttarādhyayana) from Jacobi's
                           Jaina Sūtras; extract_sikh.py: three stories of Guru Nanak from
-                          Macauliffe's The Sikh Religion, all sacred-texts.com's editions)
+                          Macauliffe's The Sikh Religion, all sacred-texts.com's editions;
+                          extract_himalayan.py: the lake of Nepal from Hamilton's An Account of the
+                          Kingdom of Nepal)
 tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
+tools/plain_text.py       shared helpers for Gutenberg plain texts: paragraphs, make_story, report
 tools/simplified/*.md     editable source of the simplified retellings (front matter, whose values
                           may be quoted, + paragraphs; a paragraph of `> ` lines is verse)
 tools/build_simplified.py builds simplified collections from those files and links both ways
@@ -152,7 +155,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1204 stories, 112 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1210 stories, 115 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -174,7 +177,8 @@ them.
   Mari of Anboto, Inanna and the gifts of wisdom, Lugalbanda and the Anzu bird, the Atrahasis
   making of people from clay, the three Hittite and Hurrian myths, Baal and Yam, Honi the Circle-Maker, the Zoroastrian creation, all four Armenian stories,
   Ganesha's elephant head and his race with Kartikeya, Durga and the buffalo demon, and both Tamil
-  stories, Murugan's fruit of wisdom and Kannagi; ‡ in the
+  stories, Murugan's fruit of wisdom and Kannagi, Prince Vijaya and Kuveni, the Tibetan monkey and the
+  rock ogress, Avalokiteshvara's thousand arms, and Joru's horse race from the Gesar epic; ‡ in the
   expansion plan) has no `adaptedFrom` and `adaptation: "retold"`; its end
   note says what it was retold from, and its front matter may set `livingTradition`. The integrity test checks that the links run both ways and
   stay within one `workId`.
@@ -192,11 +196,11 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-48 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+51 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
-and Mujo in `myths-balkan` as `romanian` and `albanian`, Amirani in `myths-caucasus` as `georgian`, and Baal and the purple dye in `myths-hittite-canaanite` as `canaanite`; the Arthurian legends
+and Mujo in `myths-balkan` as `romanian` and `albanian`, Amirani in `myths-caucasus` as `georgian`, and Baal and the purple dye in `myths-hittite-canaanite` as `canaanite`, and the lake of Nepal in `myths-tibet-nepal` as `nepalese`; the Arthurian legends
 are their own culture, `arthurian`)
 and 18 themes (`gods-heroes` comes from the `MYTH_COLLECTIONS` rule, and from `OVERRIDES` for the
 Russian epic heroes, since the Russian collections are fairy-tale books). Regenerate with `python3 tools/tag_stories.py` after any data change.
@@ -225,7 +229,8 @@ Russian epic heroes, since the Russian collections are fairy-tale books). Regene
   Avesta's Yima and the Zoroastrian creation "Zoroastrians", and the Mahabharata, Vishnu Purana and
   Ramayana passages (both Dutts'), Bharati's Krishna, the three Hindu ‡ retellings and the Tamil Murugan "Hindus", and the
   Jātaka tales, Rhys Davids's Nidānakathā passages and Carus's Kisā Gotamī "Buddhists", Jacobi's
-  Jain passages "Jains" and Macauliffe's Guru Nanak stories "Sikhs"; a retelling
+  Jain passages "Jains", Macauliffe's Guru Nanak stories "Sikhs", and Hamilton's lake of Nepal and the
+  ‡ Avalokiteshvara "Buddhists"; a retelling
   inherits its original's (`build_simplified.py`). Their
   themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU`, `BUDDHIST`, `JAIN`
   and `SIKH` in `tag_stories.py`), and the Buddhist, Jain and Sikh ones, like the Bible's and the
@@ -358,7 +363,7 @@ fine)`.
   `myths-celtic` (Scottish, Manx and Breton), `myths-arthurian`, `myths-finnic` (Finnish,
   Estonian and Sámi), `myths-baltic` (Lithuanian and Latvian), `myths-russian`, `myths-west-slavic` (Polish and Czech),
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
-  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain` or `myths-sikh` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka` or `myths-tibet-nepal` (Tibetan and Nepalese) by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -416,6 +421,10 @@ fine)`.
   from the Janamsakhis, from sacred-texts.com (`extract_sikh.py` reads its older markup: hymns in
   `<dir>`, footnotes in the running text). The Sikh retellings say "Muslim" for Macauliffe's
   "Musalman" and "Muhammadan".
+- Sri Lanka, Nepal and Tibet: none of the plan's sources could be reached (Geiger's Mahāvaṃsa,
+  Wright's History of Nepal, Francke's Kesar Saga; the Pāli canon on GitHub leaves out the
+  Mahāvaṃsa). The lake of Nepal is Francis Buchanan-Hamilton's short account (1819), as Colonel
+  Crawford told it him; Vijaya, the monkey and the ogress, Avalokiteshvara and Gesar are ‡.
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 

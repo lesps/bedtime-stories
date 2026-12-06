@@ -1344,6 +1344,42 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 3
+  },
+  {
+   "id": "hamilton-nepal",
+   "title": "An Account of the Kingdom of Nepal",
+   "author": "Francis Buchanan-Hamilton",
+   "contributor": null,
+   "firstPublished": 1819,
+   "source": "https://www.gutenberg.org/ebooks/30364",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "new",
+   "storyCount": 1
+  },
+  {
+   "id": "myths-sri-lanka",
+   "title": "Sri Lankan Stories, Simply Told",
+   "author": "Traditional (Sinhalese)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "myths-tibet-nepal",
+   "title": "Stories from Tibet and Nepal, Simply Told",
+   "author": "Traditional (Tibetan and Nepalese)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 4
   }
  ],
  "stories": [
@@ -19189,6 +19225,110 @@
     "band": "middle"
    },
    "adaptedFrom": "macauliffe-sikh-religion--the-hand-on-the-rock"
+  },
+  {
+   "id": "hamilton-nepal--the-lake-of-nepal",
+   "collectionId": "hamilton-nepal",
+   "order": 1,
+   "title": "The Lake of Nepal",
+   "wordCount": 322,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "newar-manjushri-lake",
+   "readingLevel": {
+    "fkGrade": 15.2,
+    "avgSentenceWords": 34.4,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-tibet-nepal--manjushri-and-the-lake-of-nepal"
+  },
+  {
+   "id": "myths-sri-lanka--prince-vijaya-and-kuveni",
+   "collectionId": "myths-sri-lanka",
+   "order": 1,
+   "title": "Prince Vijaya and Kuveni",
+   "wordCount": 894,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "sinhalese-vijaya",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 14.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-tibet-nepal--manjushri-and-the-lake-of-nepal",
+   "collectionId": "myths-tibet-nepal",
+   "order": 1,
+   "title": "Manjushri and the Lake of Nepal",
+   "wordCount": 348,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "newar-manjushri-lake",
+   "readingLevel": {
+    "fkGrade": 5.5,
+    "avgSentenceWords": 15.6,
+    "band": "middle"
+   },
+   "adaptedFrom": "hamilton-nepal--the-lake-of-nepal"
+  },
+  {
+   "id": "myths-tibet-nepal--the-monkey-and-the-rock-ogress",
+   "collectionId": "myths-tibet-nepal",
+   "order": 2,
+   "title": "The Monkey and the Rock Ogress",
+   "wordCount": 516,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tibetan-monkey-ogress",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 11.6,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-tibet-nepal--avalokiteshvaras-thousand-arms",
+   "collectionId": "myths-tibet-nepal",
+   "order": 3,
+   "title": "Avalokiteshvara's Thousand Arms",
+   "wordCount": 430,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tibetan-avalokiteshvara",
+   "readingLevel": {
+    "fkGrade": 6.4,
+    "avgSentenceWords": 14.8,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-tibet-nepal--joru-wins-the-horse-race",
+   "collectionId": "myths-tibet-nepal",
+   "order": 4,
+   "title": "Joru Wins the Horse Race",
+   "wordCount": 631,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tibetan-gesar-horse-race",
+   "readingLevel": {
+    "fkGrade": 3.8,
+    "avgSentenceWords": 12.5,
+    "band": "middle"
+   }
   }
  ]
 }
