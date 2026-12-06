@@ -51,7 +51,7 @@ export default defineConfig({
             handler: 'StaleWhileRevalidate',
             options: {
               cacheName: 'stories',
-              expiration: { maxEntries: 1000 },
+              expiration: { maxEntries: 5000 },
               cacheableResponse: { statuses: [0, 200] },
             },
           },
@@ -60,7 +60,7 @@ export default defineConfig({
             handler: 'CacheFirst',
             options: {
               cacheName: 'images',
-              expiration: { maxEntries: 1000, maxAgeSeconds: 60 * 60 * 24 * 365 },
+              expiration: { maxEntries: 5000, maxAgeSeconds: 60 * 60 * 24 * 365 },
               cacheableResponse: { statuses: [0, 200] },
             },
           },

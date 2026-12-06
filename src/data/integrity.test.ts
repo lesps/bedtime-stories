@@ -102,6 +102,20 @@ describe('compendium integrity', () => {
     }
   });
 
+  it('caps the service-worker caches well above the number of stories and pictures (else "all offline" evicts some)', () => {
+    const config = readFileSync(join(__dirname, '../../vite.config.ts'), 'utf8');
+    const cap = (name: string) => {
+      const m = new RegExp(`cacheName: '${name}',\\s*expiration: \\{ maxEntries: (\\d+)`).exec(
+        config,
+      );
+      expect(m, `no maxEntries for the ${name} cache`).not.toBeNull();
+      return Number(m?.[1]);
+    };
+    const pictures = Object.keys(imageSizes).length;
+    expect(cap('stories')).toBeGreaterThanOrEqual(index.stories.length * 1.5);
+    expect(cap('images')).toBeGreaterThanOrEqual(pictures * 1.5);
+  });
+
   it('never puts a picture in a story sacred to Muslims (the prophets are not depicted)', () => {
     const sacred = index.stories.filter((entry) => {
       const story = JSON.parse(readFileSync(join(root, 'stories', `${entry.id}.json`), 'utf8')) as {
