@@ -1536,6 +1536,66 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 1
+  },
+  {
+   "id": "fansler-filipino",
+   "title": "Filipino Popular Tales",
+   "author": "Dean S. Fansler",
+   "contributor": null,
+   "firstPublished": 1921,
+   "source": "https://www.gutenberg.org/ebooks/8299",
+   "originalLanguage": "tl",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 4
+  },
+  {
+   "id": "fleeson-laos",
+   "title": "Laos Folk-Lore of Farther India",
+   "author": "Katherine Neville Fleeson",
+   "contributor": null,
+   "firstPublished": 1899,
+   "source": "https://www.gutenberg.org/ebooks/35564",
+   "originalLanguage": "th",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 4
+  },
+  {
+   "id": "myths-filipino",
+   "title": "Filipino Myths, Simply Told",
+   "author": "Traditional (Filipino)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 3
+  },
+  {
+   "id": "myths-indonesian-malay",
+   "title": "Indonesian and Malay Myths, Simply Told",
+   "author": "Traditional (Indonesian and Malay)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 5
+  },
+  {
+   "id": "myths-southeast-asia",
+   "title": "Thai, Lao and Khmer Myths, Simply Told",
+   "author": "Traditional (Thai, Lao and Khmer)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 6
   }
  ],
  "stories": [
@@ -20599,6 +20659,388 @@
    "readingLevel": {
     "fkGrade": 5.2,
     "avgSentenceWords": 16.4,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "fansler-filipino--why-the-sky-is-high",
+   "collectionId": "fansler-filipino",
+   "order": 1,
+   "title": "Why the Sky Is High",
+   "wordCount": 339,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "filipino-sky-high",
+   "readingLevel": {
+    "fkGrade": 6.3,
+    "avgSentenceWords": 19.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "fansler-filipino--why-the-sun-shines-more-brightly-than-the-moon",
+   "collectionId": "fansler-filipino",
+   "order": 2,
+   "title": "Why the Sun Shines More Brightly than the Moon",
+   "wordCount": 321,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "filipino-sun-moon",
+   "readingLevel": {
+    "fkGrade": 8.0,
+    "avgSentenceWords": 17.4,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-filipino--why-the-sun-is-brighter-than-the-moon"
+  },
+  {
+   "id": "fansler-filipino--why-the-ocean-is-salty",
+   "collectionId": "fansler-filipino",
+   "order": 3,
+   "title": "Why the Ocean Is Salty",
+   "wordCount": 396,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "filipino-salty-ocean",
+   "readingLevel": {
+    "fkGrade": 5.6,
+    "avgSentenceWords": 15.9,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "fansler-filipino--the-monkey-and-the-turtle",
+   "collectionId": "fansler-filipino",
+   "order": 4,
+   "title": "The Monkey and the Turtle",
+   "wordCount": 698,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "filipino-monkey-turtle",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 13.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "fleeson-laos--the-man-in-the-moon",
+   "collectionId": "fleeson-laos",
+   "order": 1,
+   "title": "The Man in the Moon",
+   "wordCount": 325,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "thai-man-in-the-moon",
+   "readingLevel": {
+    "fkGrade": 2.1,
+    "avgSentenceWords": 10.9,
+    "band": "early"
+   }
+  },
+  {
+   "id": "fleeson-laos--the-origin-of-lightning",
+   "collectionId": "fleeson-laos",
+   "order": 2,
+   "title": "The Origin of Lightning",
+   "wordCount": 572,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "thai-origin-of-lightning",
+   "readingLevel": {
+    "fkGrade": 11.6,
+    "avgSentenceWords": 33.1,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-southeast-asia--the-origin-of-lightning"
+  },
+  {
+   "id": "fleeson-laos--the-legend-of-the-rice",
+   "collectionId": "fleeson-laos",
+   "order": 3,
+   "title": "The Legend of the Rice",
+   "wordCount": 276,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "thai-legend-of-rice",
+   "readingLevel": {
+    "fkGrade": 11.0,
+    "avgSentenceWords": 31.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-southeast-asia--why-rice-grains-are-small"
+  },
+  {
+   "id": "fleeson-laos--the-mountain-spirits-and-the-stone-mortars",
+   "collectionId": "fleeson-laos",
+   "order": 4,
+   "title": "The Mountain Spirits and the Stone Mortars",
+   "wordCount": 293,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "thai-stone-mortars",
+   "readingLevel": {
+    "fkGrade": 16.9,
+    "avgSentenceWords": 44.8,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-southeast-asia--the-mountain-spirits-and-the-stone-mortars"
+  },
+  {
+   "id": "myths-filipino--malakas-and-maganda",
+   "collectionId": "myths-filipino",
+   "order": 1,
+   "title": "Malakas and Maganda",
+   "wordCount": 264,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "filipino-malakas-maganda",
+   "readingLevel": {
+    "fkGrade": 4.3,
+    "avgSentenceWords": 14.3,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-filipino--the-bakunawa-and-the-moons",
+   "collectionId": "myths-filipino",
+   "order": 2,
+   "title": "The Bakunawa and the Seven Moons",
+   "wordCount": 289,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "filipino-bakunawa",
+   "readingLevel": {
+    "fkGrade": 5.4,
+    "avgSentenceWords": 15.3,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-filipino--why-the-sun-is-brighter-than-the-moon",
+   "collectionId": "myths-filipino",
+   "order": 3,
+   "title": "Why the Sun Is Brighter than the Moon",
+   "wordCount": 294,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "filipino-sun-moon",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 13.6,
+    "band": "middle"
+   },
+   "adaptedFrom": "fansler-filipino--why-the-sun-shines-more-brightly-than-the-moon"
+  },
+  {
+   "id": "myths-indonesian-malay--dewi-sri",
+   "collectionId": "myths-indonesian-malay",
+   "order": 1,
+   "title": "Dewi Sri, the Rice Goddess",
+   "wordCount": 354,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "javanese-dewi-sri",
+   "readingLevel": {
+    "fkGrade": 4.6,
+    "avgSentenceWords": 13.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-indonesian-malay--malin-kundang",
+   "collectionId": "myths-indonesian-malay",
+   "order": 2,
+   "title": "Malin Kundang",
+   "wordCount": 420,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "minangkabau-malin-kundang",
+   "readingLevel": {
+    "fkGrade": 3.4,
+    "avgSentenceWords": 12.4,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-indonesian-malay--sang-kancil-and-the-crocodiles",
+   "collectionId": "myths-indonesian-malay",
+   "order": 3,
+   "title": "Sang Kancil and the Crocodiles",
+   "wordCount": 325,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "malay-kancil-crocodiles",
+   "readingLevel": {
+    "fkGrade": 3.1,
+    "avgSentenceWords": 8.5,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-indonesian-malay--the-princess-of-mount-ledang",
+   "collectionId": "myths-indonesian-malay",
+   "order": 4,
+   "title": "The Princess of Mount Ledang",
+   "wordCount": 355,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "malay-gunung-ledang",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 14.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-indonesian-malay--nyai-roro-kidul",
+   "collectionId": "myths-indonesian-malay",
+   "order": 5,
+   "title": "Nyai Roro Kidul, Queen of the Southern Sea",
+   "wordCount": 319,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "javanese-roro-kidul",
+   "readingLevel": {
+    "fkGrade": 6.3,
+    "avgSentenceWords": 17.5,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-southeast-asia--the-origin-of-lightning",
+   "collectionId": "myths-southeast-asia",
+   "order": 1,
+   "title": "The Chief, His Wife and the Lightning",
+   "wordCount": 565,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "thai-origin-of-lightning",
+   "readingLevel": {
+    "fkGrade": 4.1,
+    "avgSentenceWords": 14.3,
+    "band": "middle"
+   },
+   "adaptedFrom": "fleeson-laos--the-origin-of-lightning"
+  },
+  {
+   "id": "myths-southeast-asia--why-rice-grains-are-small",
+   "collectionId": "myths-southeast-asia",
+   "order": 2,
+   "title": "Why Rice Grains Are Small",
+   "wordCount": 292,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "thai-legend-of-rice",
+   "readingLevel": {
+    "fkGrade": 4.1,
+    "avgSentenceWords": 13.3,
+    "band": "middle"
+   },
+   "adaptedFrom": "fleeson-laos--the-legend-of-the-rice"
+  },
+  {
+   "id": "myths-southeast-asia--the-mountain-spirits-and-the-stone-mortars",
+   "collectionId": "myths-southeast-asia",
+   "order": 3,
+   "title": "The Mountain Spirits and the Stone Mortars",
+   "wordCount": 304,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "thai-stone-mortars",
+   "readingLevel": {
+    "fkGrade": 4.3,
+    "avgSentenceWords": 14.3,
+    "band": "middle"
+   },
+   "adaptedFrom": "fleeson-laos--the-mountain-spirits-and-the-stone-mortars"
+  },
+  {
+   "id": "myths-southeast-asia--mekhala-and-ramasoon",
+   "collectionId": "myths-southeast-asia",
+   "order": 4,
+   "title": "Mekhala and Ramasoon",
+   "wordCount": 378,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "thai-mekhala-ramasoon",
+   "readingLevel": {
+    "fkGrade": 4.1,
+    "avgSentenceWords": 13.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-southeast-asia--khun-borom-and-the-great-gourd",
+   "collectionId": "myths-southeast-asia",
+   "order": 5,
+   "title": "Khun Borom and the Great Gourd",
+   "wordCount": 370,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "lao-khun-borom",
+   "readingLevel": {
+    "fkGrade": 4.4,
+    "avgSentenceWords": 15.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-southeast-asia--preah-thong-and-the-naga-princess",
+   "collectionId": "myths-southeast-asia",
+   "order": 6,
+   "title": "Preah Thong and the Naga Princess",
+   "wordCount": 266,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "khmer-preah-thong",
+   "readingLevel": {
+    "fkGrade": 6.2,
+    "avgSentenceWords": 18.5,
     "band": "middle"
    }
   }

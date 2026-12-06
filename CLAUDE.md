@@ -101,7 +101,9 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           Kingdom of Nepal; extract_chinese.py: six myths from Werner's Myths and
                           Legends of China and six tales (four of them the Monkey King) from
                           Wilhelm's The Chinese Fairy Book; extract_japanese.py: Ōkuninushi's trials and
-                          Ninigi's descent from Chamberlain's Kojiki, sacred-texts.com's edition)
+                          Ninigi's descent from Chamberlain's Kojiki, sacred-texts.com's edition;
+                          extract_southeast_asian.py: four tales from Fansler's Filipino Popular Tales
+                          and four from Fleeson's Laos Folk-Lore of Farther India)
 tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
 tools/plain_text.py       shared helpers for Gutenberg plain texts: paragraphs, make_story, report
 tools/simplified/*.md     editable source of the simplified retellings (front matter, whose values
@@ -160,7 +162,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1274 stories, 128 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1296 stories, 133 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -187,7 +189,9 @@ them.
   Turkic, Mongol and Altai stories, and ten Chinese ones (Fu Xi, Shennong, Cangjie, Yu and the
   flood, the carp at the Dragon Gate, Lady White Snake, Lady Meng Jiang, the Butterfly Lovers, the
   zodiac race and Nian), the Japanese moon god and food goddess, Princess Bari, the Korean sun and moon, Heungbu and
-  Nolbu, and the Vietnamese turtle's sword; ‡ in the
+  Nolbu, the Vietnamese turtle's sword, Malakas and Maganda and the Bakunawa, five Indonesian
+  and Malay legends (Dewi Sri, Malin Kundang, Sang Kancil, the princess of Mount Ledang, Nyai Roro
+  Kidul), Mekhala and Ramasoon, Khun Borom and Preah Thong; ‡ in the
   expansion plan) has no `adaptedFrom` and `adaptation: "retold"`; its end
   note says what it was retold from, and its front matter may set `livingTradition`. The integrity test checks that the links run both ways and
   stay within one `workId`.
@@ -205,12 +209,14 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-60 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+66 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
 and Mujo in `myths-balkan` as `romanian` and `albanian`, Amirani in `myths-caucasus` as `georgian`, and Baal and the purple dye in `myths-hittite-canaanite` as `canaanite`, the lake of Nepal in `myths-tibet-nepal` as `nepalese`, and Manas, the two Mongol stories and Ülgen in
-`myths-turkic-mongol` as `kyrgyz`, `mongol` and `altai`; the Arthurian legends
+`myths-turkic-mongol` as `kyrgyz`, `mongol` and `altai`, Sang Kancil and Mount Ledang in
+`myths-indonesian-malay` as `malay`, and Khun Borom and Preah Thong in `myths-southeast-asia` as `lao`
+and `khmer`; the Arthurian legends
 are their own culture, `arthurian`)
 and 18 themes (`gods-heroes` comes from the `MYTH_COLLECTIONS` rule, and from `OVERRIDES` for the
 Russian epic heroes, since the Russian collections are fairy-tale books). Regenerate with `python3 tools/tag_stories.py` after any data change.
@@ -377,7 +383,8 @@ fine)`.
   `myths-celtic` (Scottish, Manx and Breton), `myths-arthurian`, `myths-finnic` (Finnish,
   Estonian and Sámi), `myths-baltic` (Lithuanian and Latvian), `myths-russian`, `myths-west-slavic` (Polish and Czech),
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
-  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai), `myths-chinese`, `myths-japanese`, `myths-korean` or `myths-vietnamese` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai), `myths-chinese`, `myths-japanese`, `myths-korean`, `myths-vietnamese`, `myths-filipino`, `myths-indonesian-malay` (Indonesian
+  and Malay) or `myths-southeast-asia` (Thai, Lao and Khmer) by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -469,6 +476,15 @@ fine)`.
   emperors, Gao Pian's rituals against the mountain god), with a note where a passage of the Hồng
   Bàng tale is skipped and where a few words of the Gióng tale are lost. Landes's Contes et légendes
   annamites could not be reached, so the turtle and the sword is ‡, like the three Korean folk tales.
+- Southeast Asia: Dean S. Fansler (d. 1945) for four Filipino tales, as his students told them
+  (Christian touches and all); Mabel Cook Cole (d. 1977) and Fay-Cooper Cole (d. 1961) aren't public
+  domain everywhere, and John Maurice Miller's death date is unknown, so Aponibolinayen is left out and
+  Malakas and Maganda is ‡. Katherine Neville Fleeson (d. by 1903) for four northern Thai tales; her
+  "Laos" are the Tai Yuan of Chiang Mai, tagged `thai`. Leyden's Malay Annals, Skeat, Bezemer,
+  Aymonier and Temple could not be reached; the Colonial Press "Malayan Literature" (1901) has no
+  named translator. So the Indonesian, Malay, Lao and Khmer stories are ‡, and Sangkuriang (a son who
+  wants to marry his mother), Hang Tuah, Barong and Rangda and the Mahagiri nats (the sister's death in
+  the fire) are left out.
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 

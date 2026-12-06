@@ -50,6 +50,16 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 37: Southeast Asia. From Dean S. Fansler's Filipino Popular Tales (1921,
+  `fansler-filipino`): why the sky is high, why the sun shines more brightly than the moon, why the
+  ocean is salty, and the monkey and the turtle; from Katherine Neville Fleeson's Laos Folk-Lore of
+  Farther India (1899, `fleeson-laos`, northern Thai): the man in the moon, the origin of lightning,
+  the legend of the rice and the mountain spirits' stone mortars. Retellings of the `advanced` ones in
+  `myths-filipino` and `myths-southeast-asia`, and ‡ retellings: Malakas and Maganda and the Bakunawa
+  (`myths-filipino`); Dewi Sri, Malin Kundang, Sang Kancil and the crocodiles, the princess of Mount
+  Ledang and Nyai Roro Kidul (`myths-indonesian-malay`); Mekhala and Ramasoon, Khun Borom and the
+  gourd, and Preah Thong and the naga princess (`myths-southeast-asia`). New cultures `filipino`,
+  `indonesian`, `malay`, `thai`, `lao` and `khmer`.
 - Mythology, part 36: Korean and Vietnamese. Claude's translations from the classical Chinese:
   Dangun and Bak Hyeokgeose from Iryeon's Samguk yusa (about 1281) and Jumong from Kim Busik's
   Samguk sagi (1145) in `korean-sources`; and from the Lĩnh Nam chích quái (fifteenth century), in

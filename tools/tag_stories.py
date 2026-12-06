@@ -75,6 +75,12 @@ CULTURES = [
     ("ryukyuan", "Ryukyuan"),
     ("korean", "Korean"),
     ("vietnamese", "Vietnamese"),
+    ("filipino", "Filipino"),
+    ("indonesian", "Indonesian"),
+    ("malay", "Malay"),
+    ("thai", "Thai"),
+    ("lao", "Lao"),
+    ("khmer", "Khmer"),
 ]
 
 THEMES = [
@@ -227,6 +233,11 @@ COLLECTION_CULTURE = {
     "myths-korean": "korean",
     "vietnamese-sources": "vietnamese",
     "myths-vietnamese": "vietnamese",
+    "fansler-filipino": "filipino",
+    "myths-filipino": "filipino",
+    "fleeson-laos": "thai",
+    "myths-southeast-asia": "thai",
+    "myths-indonesian-malay": "indonesian",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -262,6 +273,10 @@ STORY_CULTURE = {
     "myths-turkic-mongol--the-blue-wolf-and-the-fallow-doe": "mongol",
     "myths-turkic-mongol--the-horse-head-fiddle": "mongol",
     "myths-turkic-mongol--ulgen-and-erlik": "altai",
+    "myths-southeast-asia--khun-borom-and-the-great-gourd": "lao",
+    "myths-southeast-asia--preah-thong-and-the-naga-princess": "khmer",
+    "myths-indonesian-malay--sang-kancil-and-the-crocodiles": "malay",
+    "myths-indonesian-malay--the-princess-of-mount-ledang": "malay",
 }
 
 # Myth collections: every story gets the gods-heroes theme.
@@ -1113,6 +1128,36 @@ for _sid, _o in {
     "myths-korean--the-sun-and-the-moon": {"add": ["animals", "tricksters", "how-things-began", "monsters"], "remove": ["fools", "gentle", "gods-heroes"]},
     "myths-korean--heungbu-and-nolbu": {"add": ["animals", "magic", "legends"], "remove": ["gods-heroes"]},
     "myths-vietnamese--the-turtle-and-the-sword": {"add": ["royalty", "magic", "legends"]},
+}.items():
+    OVERRIDES[_sid] = _o
+# Southeast Asia. Fansler's and Fleeson's tales share their retellings' themes.
+SOUTHEAST_ASIA = {
+    ("fansler-filipino--why-the-sun-shines-more-brightly-than-the-moon", "myths-filipino--why-the-sun-is-brighter-than-the-moon"):
+        {"add": ["greed-pride", "gods-heroes"], "remove": ["magic", "quests"]},
+    ("fleeson-laos--the-origin-of-lightning", "myths-southeast-asia--the-origin-of-lightning"):
+        {"add": ["how-things-began", "family", "legends", "kindness"], "remove": ["greed-pride"]},
+    ("fleeson-laos--the-legend-of-the-rice", "myths-southeast-asia--why-rice-grains-are-small"):
+        {"add": ["how-things-began", "greed-pride", "legends"], "remove": ["quests"]},
+    ("fleeson-laos--the-mountain-spirits-and-the-stone-mortars", "myths-southeast-asia--the-mountain-spirits-and-the-stone-mortars"):
+        {"add": ["tricksters", "legends", "greed-pride"]},
+}
+for (_orig, _retold), _o in SOUTHEAST_ASIA.items():
+    OVERRIDES[_orig] = OVERRIDES[_retold] = _o
+for _sid, _o in {
+    "fansler-filipino--why-the-sky-is-high": {"add": ["gods-heroes"]},
+    "fansler-filipino--why-the-ocean-is-salty": {"add": ["gods-heroes"], "remove": ["monsters", "quests"]},
+    "fansler-filipino--the-monkey-and-the-turtle": {"add": ["tricksters", "greed-pride", "fables"]},
+    "fleeson-laos--the-man-in-the-moon": {"add": ["how-things-began", "greed-pride", "magic"]},
+    "myths-filipino--malakas-and-maganda": {"add": ["how-things-began", "gods-heroes", "legends"]},
+    "myths-filipino--the-bakunawa-and-the-moons": {"add": ["monsters", "how-things-began", "legends", "gods-heroes"], "remove": ["quests", "gentle"]},
+    "myths-indonesian-malay--dewi-sri": {"add": ["how-things-began", "gods-heroes"]},
+    "myths-indonesian-malay--malin-kundang": {"add": ["greed-pride", "magic"], "remove": ["tricksters", "gentle"]},
+    "myths-indonesian-malay--sang-kancil-and-the-crocodiles": {"add": ["fables"], "remove": ["royalty"]},
+    "myths-indonesian-malay--the-princess-of-mount-ledang": {"add": ["magic", "legends"]},
+    "myths-indonesian-malay--nyai-roro-kidul": {"add": ["family", "legends", "gods-heroes"], "remove": ["monsters"]},
+    "myths-southeast-asia--mekhala-and-ramasoon": {"add": ["how-things-began", "gods-heroes", "magic"], "remove": ["kindness"]},
+    "myths-southeast-asia--khun-borom-and-the-great-gourd": {"add": ["how-things-began", "royalty", "gods-heroes"]},
+    "myths-southeast-asia--preah-thong-and-the-naga-princess": {"add": ["how-things-began", "magic", "legends"]},
 }.items():
     OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---

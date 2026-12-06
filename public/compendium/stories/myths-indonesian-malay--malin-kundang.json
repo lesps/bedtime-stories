@@ -1,0 +1,62 @@
+{
+ "id": "myths-indonesian-malay--malin-kundang",
+ "collectionId": "myths-indonesian-malay",
+ "order": 2,
+ "title": "Malin Kundang",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, in a fishing village on the coast of West Sumatra, there lived a poor widow and her only son, Malin Kundang. She loved him with all her heart, and worked hard every day to feed him."
+  },
+  {
+   "type": "p",
+   "text": "When Malin grew up, he said, \"Mother, I want to go to sea and find my fortune, so that I can look after you.\" His mother did not want him to go, but at last she let him. She stood on the beach and waved as the ship sailed away. \"Come back to me, my son,\" she said."
+  },
+  {
+   "type": "p",
+   "text": "Malin worked hard on the ship, and he was clever. After many years he became a rich merchant, with ships of his own, and he married a beautiful wife from a rich family. But he never went home, and he never sent word to his mother."
+  },
+  {
+   "type": "p",
+   "text": "At last, one day, Malin's great ship sailed into the harbour of his old village. The people ran to tell his mother. \"Malin is back!\" they cried. The old woman hurried down to the beach in her old, patched clothes, and when she saw him she held out her arms. \"Malin, my son!\" she cried. \"You have come home!\""
+  },
+  {
+   "type": "p",
+   "text": "But Malin's rich wife looked at the poor old woman in her rags, and said, \"Is this your mother?\""
+  },
+  {
+   "type": "p",
+   "text": "Malin was ashamed. \"No,\" he said. \"I don't know this old beggar woman. My mother is not so poor.\" And he pushed her away, and went back to his ship, and ordered the sailors to set sail."
+  },
+  {
+   "type": "p",
+   "text": "His mother fell on the sand and wept. She lifted her hands to heaven and prayed, \"Oh God, if he is not my son, let him go in peace. But if he is my son, then let him be punished for his hard heart.\""
+  },
+  {
+   "type": "p",
+   "text": "As the ship sailed out to sea, a great storm came up. The wind howled, the waves crashed, and the ship was broken to pieces. And Malin Kundang was thrown up onto the beach, where he turned into stone."
+  },
+  {
+   "type": "p",
+   "text": "And the people of West Sumatra say that you can still see him there, on the beach, a stone in the shape of a man kneeling to ask his mother's forgiveness."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Minangkabau legend of Malin Kundang, as it is told in West Sumatra, where a stone said to be Malin Kundang lies on Air Manis beach near Padang. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "minangkabau-malin-kundang",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 420,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 3.4,
+  "avgSentenceWords": 12.4,
+  "band": "early"
+ }
+}

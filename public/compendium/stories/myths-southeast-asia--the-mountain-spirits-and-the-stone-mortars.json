@@ -1,0 +1,47 @@
+{
+ "id": "myths-southeast-asia--the-mountain-spirits-and-the-stone-mortars",
+ "collectionId": "myths-southeast-asia",
+ "order": 3,
+ "title": "The Mountain Spirits and the Stone Mortars",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Once upon a time, the spirits who lived in the mountains near a big city needed some money. So they carried a number of huge, heavy stone mortars down the mountain to the city, and told the people they must buy them, for a very high price."
+  },
+  {
+   "type": "p",
+   "text": "\"Your price is far too high,\" said the people of the city. \"And besides, we don't need your mortars. They're much too big for pounding rice, or for anything else. We don't want to buy them.\""
+  },
+  {
+   "type": "p",
+   "text": "The spirits were very angry. \"If you won't buy the mortars we have brought you,\" they said, \"then you must carry them all the way back up to our home on the top of the mountain. We're tired out from carrying them down.\""
+  },
+  {
+   "type": "p",
+   "text": "The people did not dare to make the spirits angry. But they could never carry those huge mortars up the high mountain. So they paid the spirits' price after all. \"No price is too high,\" they said, \"if it keeps the spirits from being cross with us.\""
+  },
+  {
+   "type": "p",
+   "text": "The spirits went away with the money. And to this day, the great stone mortars lie about in the streets of that city. When strangers ask why they are there, people tell them this story, and they say it must be true. For there are the mortars, you can see them with your own eyes; and how else could they have got there, if the spirits had not brought them?"
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Katherine Neville Fleeson's “The Mountain Spirits and the Stone Mortars” in Laos Folk-Lore of Farther India (1899). The original is listed under Other versions. This story is from the Tai Yuan people of Chiang Mai, in northern Thailand, whom Fleeson calls the Laos. A mortar is a heavy stone bowl, used with a pestle for pounding rice."
+  }
+ ],
+ "workId": "thai-stone-mortars",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "fleeson-laos--the-mountain-spirits-and-the-stone-mortars",
+ "wordCount": 304,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.3,
+  "avgSentenceWords": 14.3,
+  "band": "middle"
+ }
+}
