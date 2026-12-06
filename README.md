@@ -1,6 +1,6 @@
 # Storybook
 
-A calm, offline-capable reader for 1194 public-domain children's stories in 108 collections — Aesop
+A calm, offline-capable reader for 1204 public-domain children's stories in 112 collections — Aesop
 (with Milo Winter's illustrations), Grimm (Taylor's selection and Hunt's complete translation),
 Andersen, Beatrix Potter's 21 illustrated tales, Lang's Blue Fairy Book, Jacobs' English Fairy
 Tales, Kipling's Just So Stories, two collections of Japanese fairy tales (Ozaki; James with Warwick
@@ -71,14 +71,18 @@ the hare who thought the world was ending, and the monkey king's bridge) from th
 translation edited by E. B. Cowell (1895–97); Prince Siddhattha's four omens and leaving home, and
 his victory over Māra under the Bo-tree, from T. W. Rhys Davids's Buddhist Birth Stories (1880);
 and Kisā Gotamī and the mustard seed from Paul Carus's The Gospel of Buddha (1894); all marked as
-sacred to Buddhists. Where no
+sacred to Buddhists. Jain: Queen Trisalā's fourteen dreams before Mahāvīra's birth, from the Kalpa
+Sūtra, and Arishtanemi's wedding day, from the Uttarādhyayana, in Hermann Jacobi's Jaina Sūtras
+(1884, 1895); marked as sacred to Jains. Sikh: Guru Nanak's call at the river Bein, Lalo's bread
+and Malik Bhago's feast, and the hand on the rock at Hasan Abdal, from Max Arthur Macauliffe's The
+Sikh Religion (1909); marked as sacred to Sikhs. Where no
 free English version exists, Claude's
 own translations from Homer, Pindar, Apollodorus, Pausanias, Cicero, Ovid, Snorri, the Golden
 Legend's Saint George, and the Lorelei and Wild Huntsman ballads of Brentano, Heine and Bürger,
 and Arany's Hungarian legend of the wondrous stag.
 Simplified retellings for young readers in Greek, Roman, Norse, German, English, Irish, Welsh,
 Scottish, Manx and Breton, Arthurian, Finnish, Estonian and Sámi, Lithuanian and Latvian, Russian,
-Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, Egyptian, Mesopotamian, Hittite and Canaanite, Hebrew Bible, Jewish legend, Christian, Qur'an, Persian, Armenian, Hindu, Tamil and Buddhist collections "Simply Told".
+Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, Egyptian, Mesopotamian, Hittite and Canaanite, Hebrew Bible, Jewish legend, Christian, Qur'an, Persian, Armenian, Hindu, Tamil, Buddhist, Jain and Sikh collections "Simply Told".
 
 **Live:** https://lesps.github.io/bedtime-stories/
 

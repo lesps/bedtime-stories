@@ -60,6 +60,8 @@ CULTURES = [
     ("hindu", "Hindu"),
     ("tamil", "Tamil"),
     ("buddhist", "Buddhist"),
+    ("jain", "Jain"),
+    ("sikh", "Sikh"),
     ("japanese", "Japanese"),
 ]
 
@@ -193,6 +195,10 @@ COLLECTION_CULTURE = {
     "rhys-davids-birth-stories": "buddhist",
     "carus-gospel-of-buddha": "buddhist",
     "myths-buddhist": "buddhist",
+    "jacobi-jaina-sutras": "jain",
+    "myths-jain": "jain",
+    "macauliffe-sikh-religion": "sikh",
+    "myths-sikh": "sikh",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -951,6 +957,24 @@ for (_orig, _retold), _o in BUDDHIST.items():
     OVERRIDES[_orig] = _o
     if _retold:
         OVERRIDES[f"myths-buddhist--{_retold}"] = _o
+# Jain and Sikh: the same rules as BUDDHIST (no "magic", "ghosts" or "gods-heroes").
+JAIN = {
+    ("jacobi-jaina-sutras--the-fourteen-dreams", "queen-trishalas-fourteen-dreams"):
+        {"add": ["royalty", "family", "legends", "gentle"], "remove": ["kindness", "quests"]},
+    ("jacobi-jaina-sutras--arishtanemis-wedding-day", "arishtanemis-wedding-day"):
+        {"add": ["animals", "kindness", "royalty", "legends"], "remove": ["quests"]},
+}
+SIKH = {
+    ("macauliffe-sikh-religion--the-call-at-the-river-bein", "the-call-at-the-river-bein"):
+        {"add": ["legends", "gentle"], "remove": ["ghosts", "quests", "kindness"]},
+    ("macauliffe-sikh-religion--lalos-bread-and-malik-bhagos-feast", "lalos-bread-and-malik-bhagos-feast"):
+        {"add": ["greed-pride", "legends"], "remove": ["quests"]},
+    ("macauliffe-sikh-religion--the-hand-on-the-rock", "the-hand-on-the-rock"):
+        {"add": ["greed-pride", "legends"], "remove": ["quests", "gentle"]},
+}
+for _prefix, _table in (("myths-jain", JAIN), ("myths-sikh", SIKH)):
+    for (_orig, _retold), _o in _table.items():
+        OVERRIDES[_orig] = OVERRIDES[f"{_prefix}--{_retold}"] = _o
 OVERRIDES["jps-1917--cain-and-abel"] = {"add": ["family", "legends"]}
 OVERRIDES["jps-1917--jacob-wrestles-with-the-angel"] = {"add": ["family", "legends"]}
 

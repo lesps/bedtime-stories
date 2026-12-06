@@ -1,0 +1,76 @@
+{
+ "id": "myths-sikh--lalos-bread-and-malik-bhagos-feast",
+ "collectionId": "myths-sikh",
+ "order": 2,
+ "title": "Lalo's Bread and Malik Bhago's Feast",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Guru Nanak and his friend Mardana came to the town of Saiyidpur, and stayed in the house of a carpenter called Lalo. When dinner was ready, Lalo asked the Guru to eat inside a holy square marked out on the ground, as Hindus did, to keep their food pure."
+  },
+  {
+   "type": "p",
+   "text": "\"The whole earth is my holy square,\" said the Guru, \"and whoever loves the truth is pure. So put your doubts out of your mind.\" So Lalo served the dinner, and the Guru ate it just where he was sitting."
+  },
+  {
+   "type": "p",
+   "text": "After two days the Guru wanted to move on, but Lalo begged him to stay longer, and he agreed. But soon people began to talk about him. \"Nanak is the son of a Khatri, a high caste,\" they said. \"How can he stay in the house of a low-caste man?\""
+  },
+  {
+   "type": "p",
+   "text": "When two weeks had passed, Malik Bhago, who ran the town for its Pathan lord, gave a great feast, and he invited Hindus of all four castes. A Brahmin came and told the Guru about it. \"All four castes are invited,\" he said, \"so you should come too.\""
+  },
+  {
+   "type": "p",
+   "text": "\"I don't belong to any of the four castes,\" said the Guru. \"So why should I be invited?\""
+  },
+  {
+   "type": "p",
+   "text": "\"That is why people say you are against our religion,\" said the Brahmin. \"Malik Bhago will be angry if you refuse.\" And he went away. Malik Bhago fed all his guests, but the Guru did not come."
+  },
+  {
+   "type": "p",
+   "text": "When Malik Bhago heard that the Guru had not come to his feast, he sent for him. \"Why didn't you come when I invited you?\" he asked."
+  },
+  {
+   "type": "p",
+   "text": "\"I am a holy man who owns nothing,\" said the Guru, \"and I have no wish for fancy food. But if it would please you for me to eat your food, I will.\""
+  },
+  {
+   "type": "p",
+   "text": "But Malik Bhago was still not satisfied. \"You are the son of a Khatri,\" he said, \"and you would not come to my feast. But you eat with that low-caste Lalo!\""
+  },
+  {
+   "type": "p",
+   "text": "Then the Guru asked Malik Bhago for his share of the feast, and he asked Lalo to bring him some bread from his house. When both kinds of bread had come, the Guru took Lalo's rough, plain bread in his right hand, and Malik Bhago's rich, fancy bread in his left. And he squeezed them both."
+  },
+  {
+   "type": "p",
+   "text": "And it is said that out of Lalo's bread came milk, and out of Malik Bhago's bread came blood."
+  },
+  {
+   "type": "p",
+   "text": "This meant that Lalo had earned his bread by honest work, and it was pure. But Malik Bhago had got his by taking bribes and being cruel to people, and it was not pure. And the Guru did not hesitate. He took Lalo's bread."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Max Arthur Macauliffe's “Lalo's Bread and Malik Bhago's Feast” in The Sikh Religion (1909). The original is listed under Other versions. In those days Hindus were divided into four castes, and people of a high caste would not eat with people of a low one. Guru Nanak was a Khatri, of a high caste, and Lalo the carpenter was of the lowest. A Brahmin is a Hindu priest. Saiyidpur is the town now called Eminabad, in Pakistan."
+  }
+ ],
+ "workId": "sikh-nanak-lalo",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "macauliffe-sikh-religion--lalos-bread-and-malik-bhagos-feast",
+ "livingTradition": "Sikhs",
+ "wordCount": 533,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 4.0,
+  "avgSentenceWords": 13.4,
+  "band": "middle"
+ }
+}

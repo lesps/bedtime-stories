@@ -1,0 +1,56 @@
+{
+ "id": "myths-sikh--the-hand-on-the-rock",
+ "collectionId": "myths-sikh",
+ "order": 3,
+ "title": "The Hand on the Rock",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Guru Nanak had been visiting holy men in the mountains. Now he came back down to the plains of the Punjab, and travelled north-west until he came to the town of Hasan Abdal. In those days it was a great centre of the Muslim faith."
+  },
+  {
+   "type": "p",
+   "text": "There, on top of a small hill, lived a proud and selfish holy man called Bawa Wali of Kandhar. He wanted everyone to think that he alone was holy."
+  },
+  {
+   "type": "p",
+   "text": "The Guru and his friend Mardana needed water for their evening meal, and the only water was up on the hill, at Bawa Wali's well. So Mardana went up and told Bawa Wali that Guru Nanak had come, and said that he should come and meet the Guru, because he was a great holy man of God."
+  },
+  {
+   "type": "p",
+   "text": "But when Bawa Wali heard the Guru being praised, he was offended, and he would not give them any water. \"If your master is such a holy man,\" he said, \"let him find water for himself.\""
+  },
+  {
+   "type": "p",
+   "text": "Mardana told the Guru what Bawa Wali had said. So the Guru sent him back up the hill with a message: \"I am only a poor creature of God. I do not say that I am a holy man at all.\" But Bawa Wali paid no attention, and still he would not give them any water."
+  },
+  {
+   "type": "p",
+   "text": "So the Guru dug a hole in the ground near the place where he was resting, and at once a stream of water came bubbling out. But then Bawa Wali's well dried up, because there was only a little water in that place."
+  },
+  {
+   "type": "p",
+   "text": "Now Bawa Wali was angrier than ever. And it is said that he hurled the whole hill down at Guru Nanak, who had done him no harm. When the Guru saw the great mass of earth and rock falling towards him, he raised his right hand to protect himself. And it is told that at that, the hill stopped falling. The print of the Guru's hand was left on the rock. It is called Panja Sahib, and Sikhs hold it in great honour."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Max Arthur Macauliffe's “The Hand on the Rock” in The Sikh Religion (1909). The original is listed under Other versions. Hasan Abdal is a town now in Pakistan. \"Panja\" means \"hand\", and Panja Sahib is the gurdwara, the Sikh temple, built around the rock. Kandhar is the city of Kandahar, in Afghanistan."
+  }
+ ],
+ "workId": "sikh-nanak-panja-sahib",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "macauliffe-sikh-religion--the-hand-on-the-rock",
+ "livingTradition": "Sikhs",
+ "wordCount": 405,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 6.0,
+  "avgSentenceWords": 16.7,
+  "band": "middle"
+ }
+}

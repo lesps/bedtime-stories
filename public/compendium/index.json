@@ -1296,6 +1296,54 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 7
+  },
+  {
+   "id": "jacobi-jaina-sutras",
+   "title": "Jaina Sūtras",
+   "author": "The Jain Āgamas",
+   "contributor": "Translated by Hermann Jacobi",
+   "firstPublished": 1884,
+   "source": "https://sacred-texts.com/jai/sbe22/index.htm",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "pra",
+   "storyCount": 2
+  },
+  {
+   "id": "macauliffe-sikh-religion",
+   "title": "The Sikh Religion",
+   "author": "Max Arthur Macauliffe",
+   "contributor": null,
+   "firstPublished": 1909,
+   "source": "https://sacred-texts.com/skh/tsr1/index.htm",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "pa",
+   "storyCount": 3
+  },
+  {
+   "id": "myths-jain",
+   "title": "Jain Stories, Simply Told",
+   "author": "Traditional (Jain)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 2
+  },
+  {
+   "id": "myths-sikh",
+   "title": "Sikh Stories, Simply Told",
+   "author": "Traditional (Sikh)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 3
   }
  ],
  "stories": [
@@ -18961,6 +19009,186 @@
     "band": "middle"
    },
    "adaptedFrom": "cowell-jataka--the-monkey-kings-bridge"
+  },
+  {
+   "id": "jacobi-jaina-sutras--the-fourteen-dreams",
+   "collectionId": "jacobi-jaina-sutras",
+   "order": 1,
+   "title": "The Fourteen Dreams",
+   "wordCount": 5324,
+   "readingMinutes": 30,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "jain-fourteen-dreams",
+   "readingLevel": {
+    "fkGrade": 12.8,
+    "avgSentenceWords": 29.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-jain--queen-trishalas-fourteen-dreams"
+  },
+  {
+   "id": "jacobi-jaina-sutras--arishtanemis-wedding-day",
+   "collectionId": "jacobi-jaina-sutras",
+   "order": 2,
+   "title": "Arishtanemi's Wedding Day",
+   "wordCount": 757,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "jain-arishtanemi",
+   "readingLevel": {
+    "fkGrade": 10.3,
+    "avgSentenceWords": 24.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-jain--arishtanemis-wedding-day"
+  },
+  {
+   "id": "macauliffe-sikh-religion--the-call-at-the-river-bein",
+   "collectionId": "macauliffe-sikh-religion",
+   "order": 1,
+   "title": "The Call at the River Bein",
+   "wordCount": 1112,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "sikh-nanak-bein",
+   "readingLevel": {
+    "fkGrade": 7.7,
+    "avgSentenceWords": 18.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-sikh--the-call-at-the-river-bein"
+  },
+  {
+   "id": "macauliffe-sikh-religion--lalos-bread-and-malik-bhagos-feast",
+   "collectionId": "macauliffe-sikh-religion",
+   "order": 2,
+   "title": "Lalo's Bread and Malik Bhago's Feast",
+   "wordCount": 526,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "sikh-nanak-lalo",
+   "readingLevel": {
+    "fkGrade": 8.7,
+    "avgSentenceWords": 19.6,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-sikh--lalos-bread-and-malik-bhagos-feast"
+  },
+  {
+   "id": "macauliffe-sikh-religion--the-hand-on-the-rock",
+   "collectionId": "macauliffe-sikh-religion",
+   "order": 3,
+   "title": "The Hand on the Rock",
+   "wordCount": 389,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "sikh-nanak-panja-sahib",
+   "readingLevel": {
+    "fkGrade": 10.3,
+    "avgSentenceWords": 22.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-sikh--the-hand-on-the-rock"
+  },
+  {
+   "id": "myths-jain--queen-trishalas-fourteen-dreams",
+   "collectionId": "myths-jain",
+   "order": 1,
+   "title": "Queen Trishala's Fourteen Dreams",
+   "wordCount": 1272,
+   "readingMinutes": 7,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "jain-fourteen-dreams",
+   "readingLevel": {
+    "fkGrade": 5.3,
+    "avgSentenceWords": 15.3,
+    "band": "middle"
+   },
+   "adaptedFrom": "jacobi-jaina-sutras--the-fourteen-dreams"
+  },
+  {
+   "id": "myths-jain--arishtanemis-wedding-day",
+   "collectionId": "myths-jain",
+   "order": 2,
+   "title": "Arishtanemi's Wedding Day",
+   "wordCount": 586,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "jain-arishtanemi",
+   "readingLevel": {
+    "fkGrade": 6.1,
+    "avgSentenceWords": 13.8,
+    "band": "middle"
+   },
+   "adaptedFrom": "jacobi-jaina-sutras--arishtanemis-wedding-day"
+  },
+  {
+   "id": "myths-sikh--the-call-at-the-river-bein",
+   "collectionId": "myths-sikh",
+   "order": 1,
+   "title": "The Call at the River Bein",
+   "wordCount": 836,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "sikh-nanak-bein",
+   "readingLevel": {
+    "fkGrade": 4.6,
+    "avgSentenceWords": 14.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "macauliffe-sikh-religion--the-call-at-the-river-bein"
+  },
+  {
+   "id": "myths-sikh--lalos-bread-and-malik-bhagos-feast",
+   "collectionId": "myths-sikh",
+   "order": 2,
+   "title": "Lalo's Bread and Malik Bhago's Feast",
+   "wordCount": 533,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "sikh-nanak-lalo",
+   "readingLevel": {
+    "fkGrade": 4.0,
+    "avgSentenceWords": 13.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "macauliffe-sikh-religion--lalos-bread-and-malik-bhagos-feast"
+  },
+  {
+   "id": "myths-sikh--the-hand-on-the-rock",
+   "collectionId": "myths-sikh",
+   "order": 3,
+   "title": "The Hand on the Rock",
+   "wordCount": 405,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "sikh-nanak-panja-sahib",
+   "readingLevel": {
+    "fkGrade": 6.0,
+    "avgSentenceWords": 16.7,
+    "band": "middle"
+   },
+   "adaptedFrom": "macauliffe-sikh-religion--the-hand-on-the-rock"
   }
  ]
 }
