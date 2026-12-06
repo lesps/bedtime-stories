@@ -103,7 +103,10 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           Wilhelm's The Chinese Fairy Book; extract_japanese.py: Ōkuninushi's trials and
                           Ninigi's descent from Chamberlain's Kojiki, sacred-texts.com's edition;
                           extract_southeast_asian.py: four tales from Fansler's Filipino Popular Tales
-                          and four from Fleeson's Laos Folk-Lore of Farther India)
+                          and four from Fleeson's Laos Folk-Lore of Farther India; extract_african.py:
+                          Dayrell, Rattray's Hausa Folk-Lore, Ellis, Callaway, Theal, Bleek and Lloyd and
+                          Budge's Kebra Nagast from sacred-texts.com, Bleek's Reynard the Fox in South
+                          Africa and Jekyll's Jamaican Song and Story from Gutenberg)
 tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
 tools/plain_text.py       shared helpers for Gutenberg plain texts: paragraphs, make_story, report
 tools/simplified/*.md     editable source of the simplified retellings (front matter, whose values
@@ -162,7 +165,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1296 stories, 133 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1335 stories, 144 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -191,7 +194,10 @@ them.
   zodiac race and Nian), the Japanese moon god and food goddess, Princess Bari, the Korean sun and moon, Heungbu and
   Nolbu, the Vietnamese turtle's sword, Malakas and Maganda and the Bakunawa, five Indonesian
   and Malay legends (Dewi Sri, Malin Kundang, Sang Kancil, the princess of Mount Ledang, Nyai Roro
-  Kidul), Mekhala and Ramasoon, Khun Borom and Preah Thong; ‡ in the
+  Kidul), Mekhala and Ramasoon, Khun Borom and Preah Thong, fourteen African stories (Anansi and the Sky
+  God, the Golden Stool, Obatala, Eshu's hat, Mawu-Lisa, Bayajidda, Sundiata, Gikuyu and Mumbi, Enkai,
+  Kintu and Nambi, Mwindo, Liongo, the banana and the moon, Litaolane) and three of the diaspora (Brer
+  Rabbit, Bouki and Malice, Yemanjá); ‡ in the
   expansion plan) has no `adaptedFrom` and `adaptation: "retold"`; its end
   note says what it was retold from, and its front matter may set `livingTradition`. The integrity test checks that the links run both ways and
   stay within one `workId`.
@@ -200,7 +206,8 @@ A story gets a retelling when its band is `advanced` or it runs over 20 minutes.
 translation of Arany's stag legend (a long poem), Budge's Gilgamish Tablet XI (its short verse lines
 pull the score down), Jastrow's Adapa (mostly commentary around the tablet's lines) and three of
 Pickthall's Qur'an passages (the Qur'an alludes to stories its first listeners knew, so a child can't
-follow the plot from the verses alone).
+follow the plot from the verses alone), Rattray's word-for-word Hausa (its bracketed words) and
+Jekyll's Jamaican Creole.
 
 **Fields in the data that the app doesn't read yet.** zod strips unknown keys, so these are safe to
 ship ahead of the code: `readingLevel` (index + story), `{ fkGrade, avgSentenceWords, band }`, with
@@ -209,14 +216,15 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-66 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+88 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
 and Mujo in `myths-balkan` as `romanian` and `albanian`, Amirani in `myths-caucasus` as `georgian`, and Baal and the purple dye in `myths-hittite-canaanite` as `canaanite`, the lake of Nepal in `myths-tibet-nepal` as `nepalese`, and Manas, the two Mongol stories and Ülgen in
 `myths-turkic-mongol` as `kyrgyz`, `mongol` and `altai`, Sang Kancil and Mount Ledang in
 `myths-indonesian-malay` as `malay`, and Khun Borom and Preah Thong in `myths-southeast-asia` as `lao`
-and `khmer`; the Arthurian legends
+and `khmer`, and every story in `myths-african` and `myths-african-diaspora` as its own people
+(`efik`, `zulu`, `african-american` and so on); the Arthurian legends
 are their own culture, `arthurian`)
 and 18 themes (`gods-heroes` comes from the `MYTH_COLLECTIONS` rule, and from `OVERRIDES` for the
 Russian epic heroes, since the Russian collections are fairy-tale books). Regenerate with `python3 tools/tag_stories.py` after any data change.
@@ -248,7 +256,10 @@ Russian epic heroes, since the Russian collections are fairy-tale books). Regene
   Jain passages "Jains", Macauliffe's Guru Nanak stories "Sikhs", Hamilton's lake of Nepal and the
   ‡ Avalokiteshvara "Buddhists", Chamberlain's Kojiki passages and the ‡ moon god and food goddess
   "followers of Shinto", Chiri Yukie's Ainu songs "the Ainu", and Amamikyu "followers of the
-  Ryukyuan religion", and the ‡ Princess Bari "followers of Korean shamanism"; a retelling
+  Ryukyuan religion", the ‡ Princess Bari "followers of Korean shamanism", Ellis's Shango and the ‡ Obatala
+  and Eshu "followers of the Yoruba religion", the Kebra Nagast "Ethiopian Orthodox Christians and
+  Rastafarians", the ‡ Golden Stool "the Asante", Mawu-Lisa "followers of Vodun", Enkai "the Maasai"
+  and Yemanjá "followers of Candomblé and Umbanda"; a retelling
   inherits its original's (`build_simplified.py`). Their
   themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU`, `BUDDHIST`, `JAIN`
   and `SIKH` in `tag_stories.py`, among others; the integrity test checks), and the Buddhist, Jain and Sikh ones, like the Bible's and the
@@ -384,7 +395,7 @@ fine)`.
   Estonian and Sámi), `myths-baltic` (Lithuanian and Latvian), `myths-russian`, `myths-west-slavic` (Polish and Czech),
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
   and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai), `myths-chinese`, `myths-japanese`, `myths-korean`, `myths-vietnamese`, `myths-filipino`, `myths-indonesian-malay` (Indonesian
-  and Malay) or `myths-southeast-asia` (Thai, Lao and Khmer) by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  and Malay) `myths-southeast-asia` (Thai, Lao and Khmer), `myths-african` or `myths-african-diaspora` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -485,6 +496,17 @@ fine)`.
   named translator. So the Indonesian, Malay, Lao and Khmer stories are ‡, and Sangkuriang (a son who
   wants to marry his mother), Hang Tuah, Barong and Rangda and the Mahagiri nats (the sister's death in
   the fire) are left out.
+- Africa: Dayrell (d. 1917), Rattray (d. 1938), Ellis (d. 1894), Callaway (d. 1890), Theal (d. 1919),
+  Bleek (d. 1875) and Lloyd (d. 1914), Budge (d. 1934) and Jekyll (d. 1929). Every African story names
+  its people. Ellis gives one Shango myth among pages of commentary, so only that paragraph is used;
+  Hlakanyana stops after his first trick; the Kebra Nagast stops before Solomon tricks Makeda into his
+  bed; Bleek and Lloyd's sun is the |xam text without its footnotes. Rattray's Akan-Ashanti
+  Folk-Tales, Frobenius, Chatelain, Roscoe, Routledge, Tremearne, Casalis and Werner's Liongo could not
+  be reached, and Hollis's The Masai (d. 1961) and Ogumefu's Yoruba Legends (death date unknown) aren't
+  usable, hence the ‡ stories. Left out: the San girl who made the stars (the text is about a girl's
+  first seclusion) and the Moon and the hare as the |xam tell it (the hare's human flesh), Dogon
+  cosmology, Mbaba Mwana Waresa, Wagadu's snake and the Mbundu Sudika-mbambi. Brer Rabbit is retold,
+  not taken from Harris, whose plantation frame and minstrel dialect the plan ruled out.
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 

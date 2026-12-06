@@ -81,6 +81,28 @@ CULTURES = [
     ("thai", "Thai"),
     ("lao", "Lao"),
     ("khmer", "Khmer"),
+    ("efik", "Efik and Ibibio"),
+    ("hausa", "Hausa"),
+    ("yoruba", "Yoruba"),
+    ("akan", "Akan"),
+    ("fon", "Fon"),
+    ("mande", "Mande"),
+    ("kikuyu", "Kikuyu"),
+    ("maasai", "Maasai"),
+    ("ganda", "Ganda"),
+    ("nyanga", "Nyanga"),
+    ("swahili", "Swahili"),
+    ("ethiopian", "Ethiopian"),
+    ("malagasy", "Malagasy"),
+    ("zulu", "Zulu"),
+    ("xhosa", "Xhosa"),
+    ("sotho", "Sotho"),
+    ("san", "San"),
+    ("khoekhoe", "Khoekhoe"),
+    ("jamaican", "Jamaican"),
+    ("african-american", "African American"),
+    ("haitian", "Haitian"),
+    ("afro-brazilian", "Afro-Brazilian"),
 ]
 
 THEMES = [
@@ -238,6 +260,17 @@ COLLECTION_CULTURE = {
     "fleeson-laos": "thai",
     "myths-southeast-asia": "thai",
     "myths-indonesian-malay": "indonesian",
+    "dayrell-nigeria": "efik",
+    "rattray-hausa": "hausa",
+    "ellis-yoruba": "yoruba",
+    "callaway-amazulu": "zulu",
+    "theal-xhosa": "xhosa",
+    "bleek-lloyd-bushman": "san",
+    "bleek-reynard": "khoekhoe",
+    "budge-kebra-nagast": "ethiopian",
+    "jekyll-jamaica": "jamaican",
+    "myths-african": "akan",
+    "myths-african-diaspora": "jamaican",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -277,6 +310,30 @@ STORY_CULTURE = {
     "myths-southeast-asia--preah-thong-and-the-naga-princess": "khmer",
     "myths-indonesian-malay--sang-kancil-and-the-crocodiles": "malay",
     "myths-indonesian-malay--the-princess-of-mount-ledang": "malay",
+    "myths-african--why-the-sun-and-moon-live-in-the-sky": "efik",
+    "myths-african--the-lightning-and-the-thunder": "efik",
+    "myths-african--why-the-moon-grows-and-shrinks": "efik",
+    "myths-african--a-man-among-men": "hausa",
+    "myths-african--shango-and-the-fire-charm": "yoruba",
+    "myths-african--the-children-who-threw-the-sun-into-the-sky": "san",
+    "myths-african--the-moon-and-the-hare": "khoekhoe",
+    "myths-african--why-the-jackal-has-a-black-back": "khoekhoe",
+    "myths-african--makeda-queen-of-sheba": "ethiopian",
+    "myths-african--obatala-makes-the-earth": "yoruba",
+    "myths-african--eshus-hat": "yoruba",
+    "myths-african--mawu-lisa-and-the-rainbow-serpent": "fon",
+    "myths-african--bayajidda-and-the-snake-of-daura": "hausa",
+    "myths-african--sundiata-the-lion-king": "mande",
+    "myths-african--gikuyu-and-mumbi": "kikuyu",
+    "myths-african--enkai-and-the-cattle": "maasai",
+    "myths-african--kintu-and-nambi": "ganda",
+    "myths-african--mwindo": "nyanga",
+    "myths-african--liongo-the-poet-warrior": "swahili",
+    "myths-african--the-banana-and-the-moon": "malagasy",
+    "myths-african--litaolane-and-the-monster": "sotho",
+    "myths-african-diaspora--brer-rabbit-and-the-tar-baby": "african-american",
+    "myths-african-diaspora--bouki-and-malice": "haitian",
+    "myths-african-diaspora--yemanja-mother-of-the-sea": "afro-brazilian",
 }
 
 # Myth collections: every story gets the gods-heroes theme.
@@ -1158,6 +1215,55 @@ for _sid, _o in {
     "myths-southeast-asia--mekhala-and-ramasoon": {"add": ["how-things-began", "gods-heroes", "magic"], "remove": ["kindness"]},
     "myths-southeast-asia--khun-borom-and-the-great-gourd": {"add": ["how-things-began", "royalty", "gods-heroes"]},
     "myths-southeast-asia--preah-thong-and-the-naga-princess": {"add": ["how-things-began", "magic", "legends"]},
+}.items():
+    OVERRIDES[_sid] = _o
+# Africa and the diaspora. Originals share their retellings' themes. Stories sacred to living
+# traditions (Shango, Makeda, the Golden Stool, Obatala, Eshu, Mawu-Lisa, Enkai, Yemanja) never get
+# "magic" or "ghosts", and Makeda, like the Bible's stories, not "gods-heroes".
+AFRICA = {
+    ("dayrell-nigeria--why-the-sun-and-the-moon-live-in-the-sky", "myths-african--why-the-sun-and-moon-live-in-the-sky"):
+        {"add": ["legends", "gods-heroes"], "remove": ["wishes"]},
+    ("dayrell-nigeria--the-story-of-the-lightning-and-the-thunder", "myths-african--the-lightning-and-the-thunder"):
+        {"add": ["animals", "how-things-began", "legends"], "remove": ["quests"]},
+    ("dayrell-nigeria--why-the-moon-waxes-and-wanes", "myths-african--why-the-moon-grows-and-shrinks"):
+        {"add": ["kindness", "legends"]},
+    ("rattray-hausa--the-giant-of-the-forest-and-the-cause-of-thunder", "myths-african--a-man-among-men"):
+        {"add": ["greed-pride", "how-things-began", "legends"], "remove": ["tricksters"]},
+    ("ellis-yoruba--shango-and-the-fire-charm", "myths-african--shango-and-the-fire-charm"):
+        {"add": ["gods-heroes", "family"], "remove": ["magic", "gentle"]},
+    ("bleek-lloyd-bushman--the-children-throw-the-sleeping-sun-into-the-sky", "myths-african--the-children-who-threw-the-sun-into-the-sky"):
+        {"add": ["how-things-began", "family", "legends"], "remove": ["tricksters"]},
+    ("bleek-reynard--the-origin-of-death", "myths-african--the-moon-and-the-hare"):
+        {"add": ["tricksters", "how-things-began", "legends"], "remove": ["quests", "gentle"]},
+    ("bleek-reynard--why-the-jackal-has-a-black-stripe-on-his-back", "myths-african--why-the-jackal-has-a-black-back"):
+        {"add": ["fables", "gentle"]},
+    ("budge-kebra-nagast--makeda-queen-of-sheba-visits-solomon", "myths-african--makeda-queen-of-sheba"):
+        {"add": ["kindness", "quests"], "remove": ["underdogs"]},
+    ("jekyll-jamaica--annancy-and-brother-tiger", "myths-african-diaspora--anansi-and-brother-tiger"):
+        {"add": ["tricksters", "how-things-began", "fables"], "remove": ["family"]},
+}
+for (_orig, _retold), _o in AFRICA.items():
+    OVERRIDES[_orig] = OVERRIDES[_retold] = _o
+for _sid, _o in {
+    "callaway-amazulu--unkulunkulu-the-chameleon-and-the-lizard": {"add": ["animals", "how-things-began", "legends", "gods-heroes"], "remove": ["quests"]},
+    "theal-xhosa--the-birth-of-hlakanyana": {"add": ["tricksters", "magic"], "remove": ["animals"]},
+    "myths-african--anansi-and-the-sky-gods-stories": {"add": ["tricksters", "gods-heroes"], "remove": ["magic", "legends"]},
+    "myths-african--the-golden-stool": {"add": ["how-things-began", "legends"]},
+    "myths-african--obatala-makes-the-earth": {"add": ["how-things-began", "animals", "legends", "gods-heroes"]},
+    "myths-african--eshus-hat": {"add": ["tricksters", "gods-heroes"], "remove": ["royalty"]},
+    "myths-african--mawu-lisa-and-the-rainbow-serpent": {"add": ["how-things-began", "monsters", "gods-heroes", "legends"], "remove": ["magic", "kindness", "quests", "gentle"]},
+    "myths-african--bayajidda-and-the-snake-of-daura": {"add": ["monsters", "legends", "gods-heroes"], "remove": ["animals"]},
+    "myths-african--sundiata-the-lion-king": {"add": ["underdogs", "legends", "gods-heroes"], "remove": ["animals"]},
+    "myths-african--gikuyu-and-mumbi": {"add": ["family", "how-things-began", "legends"]},
+    "myths-african--enkai-and-the-cattle": {"add": ["animals", "how-things-began", "legends", "gods-heroes"], "remove": ["quests"]},
+    "myths-african--kintu-and-nambi": {"add": ["family", "how-things-began", "quests", "gods-heroes"]},
+    "myths-african--mwindo": {"add": ["quests", "legends", "gods-heroes"], "remove": ["kindness"]},
+    "myths-african--liongo-the-poet-warrior": {"add": ["legends", "gods-heroes"]},
+    "myths-african--the-banana-and-the-moon": {"add": ["how-things-began", "family", "legends"]},
+    "myths-african--litaolane-and-the-monster": {"add": ["magic", "legends", "gods-heroes"], "remove": ["quests"]},
+    "myths-african-diaspora--bouki-and-malice": {"add": ["animals", "tricksters", "greed-pride", "fables"]},
+    "myths-african-diaspora--brer-rabbit-and-the-tar-baby": {"add": ["fables"]},
+    "myths-african-diaspora--yemanja-mother-of-the-sea": {"add": ["gods-heroes", "legends"], "remove": ["quests", "wishes"]},
 }.items():
     OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---

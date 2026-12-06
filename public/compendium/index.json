@@ -1596,6 +1596,138 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 6
+  },
+  {
+   "id": "dayrell-nigeria",
+   "title": "Folk Stories from Southern Nigeria",
+   "author": "Elphinstone Dayrell",
+   "contributor": null,
+   "firstPublished": 1910,
+   "source": "https://sacred-texts.com/afr/fssn/index.htm",
+   "originalLanguage": "efi",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 3
+  },
+  {
+   "id": "rattray-hausa",
+   "title": "Hausa Folk-Lore",
+   "author": "Maalam Shaihua",
+   "contributor": "Translated by R. Sutherland Rattray",
+   "firstPublished": 1913,
+   "source": "https://sacred-texts.com/afr/hausa/index.htm",
+   "originalLanguage": "ha",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "ellis-yoruba",
+   "title": "The Yoruba-Speaking Peoples of the Slave Coast of West Africa",
+   "author": "A. B. Ellis",
+   "contributor": null,
+   "firstPublished": 1894,
+   "source": "https://sacred-texts.com/afr/yor/index.htm",
+   "originalLanguage": "yo",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "callaway-amazulu",
+   "title": "The Religious System of the Amazulu",
+   "author": "Henry Callaway",
+   "contributor": null,
+   "firstPublished": 1868,
+   "source": "https://sacred-texts.com/afr/rsa/index.htm",
+   "originalLanguage": "zu",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "theal-xhosa",
+   "title": "Kaffir Folk-Lore",
+   "author": "George McCall Theal",
+   "contributor": null,
+   "firstPublished": 1886,
+   "source": "https://sacred-texts.com/afr/xft/index.htm",
+   "originalLanguage": "xh",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "bleek-lloyd-bushman",
+   "title": "Specimens of Bushman Folklore",
+   "author": "W. H. I. Bleek and L. C. Lloyd",
+   "contributor": null,
+   "firstPublished": 1911,
+   "source": "https://sacred-texts.com/afr/sbf/index.htm",
+   "originalLanguage": "xam",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "bleek-reynard",
+   "title": "Reynard the Fox in South Africa",
+   "author": "W. H. I. Bleek",
+   "contributor": null,
+   "firstPublished": 1864,
+   "source": "https://www.gutenberg.org/ebooks/73413",
+   "originalLanguage": "naq",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 2
+  },
+  {
+   "id": "budge-kebra-nagast",
+   "title": "The Kebra Nagast",
+   "author": "The Kebra Nagast",
+   "contributor": "Translated by E. A. Wallis Budge",
+   "firstPublished": 1922,
+   "source": "https://sacred-texts.com/chr/kn/index.htm",
+   "originalLanguage": "gez",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "jekyll-jamaica",
+   "title": "Jamaican Song and Story",
+   "author": "Walter Jekyll",
+   "contributor": null,
+   "firstPublished": 1907,
+   "source": "https://www.gutenberg.org/ebooks/35410",
+   "originalLanguage": "jam",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "myths-african",
+   "title": "African Myths, Simply Told",
+   "author": "Traditional (African)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 23
+  },
+  {
+   "id": "myths-african-diaspora",
+   "title": "African Diaspora Tales, Simply Told",
+   "author": "Traditional (African diaspora)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 4
   }
  ],
  "stories": [
@@ -21041,6 +21173,689 @@
    "readingLevel": {
     "fkGrade": 6.2,
     "avgSentenceWords": 18.5,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "dayrell-nigeria--why-the-sun-and-the-moon-live-in-the-sky",
+   "collectionId": "dayrell-nigeria",
+   "order": 1,
+   "title": "Why the Sun and the Moon Live in the Sky",
+   "wordCount": 403,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "efik-sun-moon-water",
+   "readingLevel": {
+    "fkGrade": 10.4,
+    "avgSentenceWords": 28.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-african--why-the-sun-and-moon-live-in-the-sky"
+  },
+  {
+   "id": "dayrell-nigeria--the-story-of-the-lightning-and-the-thunder",
+   "collectionId": "dayrell-nigeria",
+   "order": 2,
+   "title": "The Story of the Lightning and the Thunder",
+   "wordCount": 331,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "efik-lightning-thunder",
+   "readingLevel": {
+    "fkGrade": 11.3,
+    "avgSentenceWords": 30.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-african--the-lightning-and-the-thunder"
+  },
+  {
+   "id": "dayrell-nigeria--why-the-moon-waxes-and-wanes",
+   "collectionId": "dayrell-nigeria",
+   "order": 3,
+   "title": "Why the Moon Waxes and Wanes",
+   "wordCount": 441,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "efik-moon-waxes",
+   "readingLevel": {
+    "fkGrade": 10.3,
+    "avgSentenceWords": 29.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-african--why-the-moon-grows-and-shrinks"
+  },
+  {
+   "id": "rattray-hausa--the-giant-of-the-forest-and-the-cause-of-thunder",
+   "collectionId": "rattray-hausa",
+   "order": 1,
+   "title": "The Giant of the Forest and the Cause of Thunder",
+   "wordCount": 1756,
+   "readingMinutes": 10,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hausa-giant-thunder",
+   "readingLevel": {
+    "fkGrade": 3.2,
+    "avgSentenceWords": 13.6,
+    "band": "early"
+   },
+   "simplifiedId": "myths-african--a-man-among-men"
+  },
+  {
+   "id": "ellis-yoruba--shango-and-the-fire-charm",
+   "collectionId": "ellis-yoruba",
+   "order": 1,
+   "title": "Shango and the Fire Charm",
+   "wordCount": 272,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yoruba-shango",
+   "readingLevel": {
+    "fkGrade": 12.4,
+    "avgSentenceWords": 31.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-african--shango-and-the-fire-charm"
+  },
+  {
+   "id": "callaway-amazulu--unkulunkulu-the-chameleon-and-the-lizard",
+   "collectionId": "callaway-amazulu",
+   "order": 1,
+   "title": "Unkulunkulu, the Chameleon and the Lizard",
+   "wordCount": 281,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "zulu-chameleon",
+   "readingLevel": {
+    "fkGrade": 5.7,
+    "avgSentenceWords": 15.9,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "theal-xhosa--the-birth-of-hlakanyana",
+   "collectionId": "theal-xhosa",
+   "order": 1,
+   "title": "The Birth of Hlakanyana",
+   "wordCount": 869,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "xhosa-hlakanyana",
+   "readingLevel": {
+    "fkGrade": 3.7,
+    "avgSentenceWords": 12.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "bleek-lloyd-bushman--the-children-throw-the-sleeping-sun-into-the-sky",
+   "collectionId": "bleek-lloyd-bushman",
+   "order": 1,
+   "title": "The Children Throw the Sleeping Sun into the Sky",
+   "wordCount": 1532,
+   "readingMinutes": 9,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "san-sun-thrown-up",
+   "readingLevel": {
+    "fkGrade": 10.3,
+    "avgSentenceWords": 27.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-african--the-children-who-threw-the-sun-into-the-sky"
+  },
+  {
+   "id": "bleek-reynard--the-origin-of-death",
+   "collectionId": "bleek-reynard",
+   "order": 1,
+   "title": "The Origin of Death",
+   "wordCount": 228,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "khoekhoe-moon-hare",
+   "readingLevel": {
+    "fkGrade": 6.4,
+    "avgSentenceWords": 22.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-african--the-moon-and-the-hare"
+  },
+  {
+   "id": "bleek-reynard--why-the-jackal-has-a-black-stripe-on-his-back",
+   "collectionId": "bleek-reynard",
+   "order": 2,
+   "title": "Why the Jackal Has a Black Stripe on His Back",
+   "wordCount": 121,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "khoekhoe-jackal-stripe",
+   "readingLevel": {
+    "fkGrade": 8.0,
+    "avgSentenceWords": 24.8,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-african--why-the-jackal-has-a-black-back"
+  },
+  {
+   "id": "budge-kebra-nagast--makeda-queen-of-sheba-visits-solomon",
+   "collectionId": "budge-kebra-nagast",
+   "order": 1,
+   "title": "Makeda, Queen of Sheba, Visits Solomon",
+   "wordCount": 4435,
+   "readingMinutes": 25,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ethiopian-makeda",
+   "readingLevel": {
+    "fkGrade": 13.2,
+    "avgSentenceWords": 34.2,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-african--makeda-queen-of-sheba"
+  },
+  {
+   "id": "jekyll-jamaica--annancy-and-brother-tiger",
+   "collectionId": "jekyll-jamaica",
+   "order": 1,
+   "title": "Annancy and Brother Tiger",
+   "wordCount": 591,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "jamaican-annancy-tiger",
+   "readingLevel": {
+    "fkGrade": 5.2,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   },
+   "simplifiedId": "myths-african-diaspora--anansi-and-brother-tiger"
+  },
+  {
+   "id": "myths-african--why-the-sun-and-moon-live-in-the-sky",
+   "collectionId": "myths-african",
+   "order": 1,
+   "title": "Why the Sun and the Moon Live in the Sky",
+   "wordCount": 360,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "efik-sun-moon-water",
+   "readingLevel": {
+    "fkGrade": 3.2,
+    "avgSentenceWords": 12.5,
+    "band": "early"
+   },
+   "adaptedFrom": "dayrell-nigeria--why-the-sun-and-the-moon-live-in-the-sky"
+  },
+  {
+   "id": "myths-african--the-lightning-and-the-thunder",
+   "collectionId": "myths-african",
+   "order": 2,
+   "title": "The Lightning and the Thunder",
+   "wordCount": 318,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "efik-lightning-thunder",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 14.8,
+    "band": "middle"
+   },
+   "adaptedFrom": "dayrell-nigeria--the-story-of-the-lightning-and-the-thunder"
+  },
+  {
+   "id": "myths-african--why-the-moon-grows-and-shrinks",
+   "collectionId": "myths-african",
+   "order": 3,
+   "title": "Why the Moon Grows and Shrinks",
+   "wordCount": 356,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "efik-moon-waxes",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 15.3,
+    "band": "middle"
+   },
+   "adaptedFrom": "dayrell-nigeria--why-the-moon-waxes-and-wanes"
+  },
+  {
+   "id": "myths-african--a-man-among-men",
+   "collectionId": "myths-african",
+   "order": 4,
+   "title": "A-Man-among-Men and the Giant of the Forest",
+   "wordCount": 700,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hausa-giant-thunder",
+   "readingLevel": {
+    "fkGrade": 2.8,
+    "avgSentenceWords": 10.8,
+    "band": "early"
+   },
+   "adaptedFrom": "rattray-hausa--the-giant-of-the-forest-and-the-cause-of-thunder"
+  },
+  {
+   "id": "myths-african--shango-and-the-fire-charm",
+   "collectionId": "myths-african",
+   "order": 5,
+   "title": "Shango and the Fire Charm",
+   "wordCount": 299,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yoruba-shango",
+   "readingLevel": {
+    "fkGrade": 4.6,
+    "avgSentenceWords": 13.8,
+    "band": "middle"
+   },
+   "adaptedFrom": "ellis-yoruba--shango-and-the-fire-charm"
+  },
+  {
+   "id": "myths-african--the-children-who-threw-the-sun-into-the-sky",
+   "collectionId": "myths-african",
+   "order": 6,
+   "title": "The Children Who Threw the Sun into the Sky",
+   "wordCount": 461,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "san-sun-thrown-up",
+   "readingLevel": {
+    "fkGrade": 3.1,
+    "avgSentenceWords": 12.2,
+    "band": "early"
+   },
+   "adaptedFrom": "bleek-lloyd-bushman--the-children-throw-the-sleeping-sun-into-the-sky"
+  },
+  {
+   "id": "myths-african--the-moon-and-the-hare",
+   "collectionId": "myths-african",
+   "order": 7,
+   "title": "The Moon and the Hare",
+   "wordCount": 264,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "khoekhoe-moon-hare",
+   "readingLevel": {
+    "fkGrade": 2.8,
+    "avgSentenceWords": 11.6,
+    "band": "early"
+   },
+   "adaptedFrom": "bleek-reynard--the-origin-of-death"
+  },
+  {
+   "id": "myths-african--why-the-jackal-has-a-black-back",
+   "collectionId": "myths-african",
+   "order": 8,
+   "title": "Why the Jackal Has a Black Back",
+   "wordCount": 193,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "khoekhoe-jackal-stripe",
+   "readingLevel": {
+    "fkGrade": 2.6,
+    "avgSentenceWords": 10.9,
+    "band": "early"
+   },
+   "adaptedFrom": "bleek-reynard--why-the-jackal-has-a-black-stripe-on-his-back"
+  },
+  {
+   "id": "myths-african--makeda-queen-of-sheba",
+   "collectionId": "myths-african",
+   "order": 9,
+   "title": "Makeda, Queen of Sheba",
+   "wordCount": 700,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ethiopian-makeda",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "budge-kebra-nagast--makeda-queen-of-sheba-visits-solomon"
+  },
+  {
+   "id": "myths-african--anansi-and-the-sky-gods-stories",
+   "collectionId": "myths-african",
+   "order": 10,
+   "title": "How Anansi Got the Sky God's Stories",
+   "wordCount": 518,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "akan-anansi-sky-god",
+   "readingLevel": {
+    "fkGrade": 3.7,
+    "avgSentenceWords": 12.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--the-golden-stool",
+   "collectionId": "myths-african",
+   "order": 11,
+   "title": "The Golden Stool",
+   "wordCount": 345,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "asante-golden-stool",
+   "readingLevel": {
+    "fkGrade": 5.5,
+    "avgSentenceWords": 15.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--obatala-makes-the-earth",
+   "collectionId": "myths-african",
+   "order": 12,
+   "title": "Obatala Makes the Earth",
+   "wordCount": 365,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yoruba-obatala-creation",
+   "readingLevel": {
+    "fkGrade": 5.8,
+    "avgSentenceWords": 15.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--eshus-hat",
+   "collectionId": "myths-african",
+   "order": 13,
+   "title": "Eshu's Hat",
+   "wordCount": 306,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yoruba-eshu-hat",
+   "readingLevel": {
+    "fkGrade": 2.0,
+    "avgSentenceWords": 9.2,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-african--mawu-lisa-and-the-rainbow-serpent",
+   "collectionId": "myths-african",
+   "order": 14,
+   "title": "Mawu-Lisa and the Rainbow Serpent",
+   "wordCount": 298,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "fon-mawu-lisa",
+   "readingLevel": {
+    "fkGrade": 5.8,
+    "avgSentenceWords": 14.8,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--bayajidda-and-the-snake-of-daura",
+   "collectionId": "myths-african",
+   "order": 15,
+   "title": "Bayajidda and the Snake of Daura",
+   "wordCount": 394,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hausa-bayajidda",
+   "readingLevel": {
+    "fkGrade": 3.7,
+    "avgSentenceWords": 12.2,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--sundiata-the-lion-king",
+   "collectionId": "myths-african",
+   "order": 16,
+   "title": "Sundiata, the Lion King of Mali",
+   "wordCount": 531,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mande-sundiata",
+   "readingLevel": {
+    "fkGrade": 4.3,
+    "avgSentenceWords": 12.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--gikuyu-and-mumbi",
+   "collectionId": "myths-african",
+   "order": 17,
+   "title": "Gikuyu and Mumbi",
+   "wordCount": 273,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kikuyu-gikuyu-mumbi",
+   "readingLevel": {
+    "fkGrade": 4.2,
+    "avgSentenceWords": 13.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--enkai-and-the-cattle",
+   "collectionId": "myths-african",
+   "order": 18,
+   "title": "Enkai and the Cattle",
+   "wordCount": 279,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maasai-enkai-cattle",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 14.4,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--kintu-and-nambi",
+   "collectionId": "myths-african",
+   "order": 19,
+   "title": "Kintu and Nambi",
+   "wordCount": 588,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ganda-kintu-nambi",
+   "readingLevel": {
+    "fkGrade": 3.6,
+    "avgSentenceWords": 11.9,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--mwindo",
+   "collectionId": "myths-african",
+   "order": 20,
+   "title": "Mwindo, the Little One Just Born",
+   "wordCount": 405,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "nyanga-mwindo",
+   "readingLevel": {
+    "fkGrade": 4.3,
+    "avgSentenceWords": 12.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--liongo-the-poet-warrior",
+   "collectionId": "myths-african",
+   "order": 21,
+   "title": "Liongo the Poet-Warrior",
+   "wordCount": 413,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "swahili-liongo",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 14.4,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--the-banana-and-the-moon",
+   "collectionId": "myths-african",
+   "order": 22,
+   "title": "The Banana and the Moon",
+   "wordCount": 290,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "malagasy-banana-moon",
+   "readingLevel": {
+    "fkGrade": 3.7,
+    "avgSentenceWords": 12.3,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--litaolane-and-the-monster",
+   "collectionId": "myths-african",
+   "order": 23,
+   "title": "Litaolane and the Monster Kammapa",
+   "wordCount": 455,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "sotho-litaolane",
+   "readingLevel": {
+    "fkGrade": 5.3,
+    "avgSentenceWords": 14.5,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african-diaspora--anansi-and-brother-tiger",
+   "collectionId": "myths-african-diaspora",
+   "order": 1,
+   "title": "Anansi and Brother Tiger",
+   "wordCount": 554,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "jamaican-annancy-tiger",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 12.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "jekyll-jamaica--annancy-and-brother-tiger"
+  },
+  {
+   "id": "myths-african-diaspora--brer-rabbit-and-the-tar-baby",
+   "collectionId": "myths-african-diaspora",
+   "order": 2,
+   "title": "Brer Rabbit and the Tar Baby",
+   "wordCount": 490,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "african-american-tar-baby",
+   "readingLevel": {
+    "fkGrade": 1.7,
+    "avgSentenceWords": 8.7,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-african-diaspora--bouki-and-malice",
+   "collectionId": "myths-african-diaspora",
+   "order": 3,
+   "title": "Bouki, Malice and the Pot of Butter",
+   "wordCount": 339,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "haitian-bouki-malice",
+   "readingLevel": {
+    "fkGrade": 2.3,
+    "avgSentenceWords": 7.1,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-african-diaspora--yemanja-mother-of-the-sea",
+   "collectionId": "myths-african-diaspora",
+   "order": 4,
+   "title": "Yemanjá, Mother of the Sea",
+   "wordCount": 308,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "afro-brazilian-yemanja",
+   "readingLevel": {
+    "fkGrade": 5.4,
+    "avgSentenceWords": 14.4,
     "band": "middle"
    }
   }

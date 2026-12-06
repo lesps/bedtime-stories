@@ -1,0 +1,94 @@
+{
+ "id": "myths-african-diaspora--brer-rabbit-and-the-tar-baby",
+ "collectionId": "myths-african-diaspora",
+ "order": 2,
+ "title": "Brer Rabbit and the Tar Baby",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "One day Brer Fox thought up a trick to catch Brer Rabbit. He took some tar and some turpentine, and he made a little figure out of it, the shape of a baby. He put a hat on its head and set it by the side of the road. Then he hid in the bushes to watch."
+  },
+  {
+   "type": "p",
+   "text": "Soon Brer Rabbit came hopping along the road, as cheerful as you like. He saw the Tar Baby sitting there."
+  },
+  {
+   "type": "p",
+   "text": "\"Good morning!\" said Brer Rabbit. \"Nice weather we're having.\""
+  },
+  {
+   "type": "p",
+   "text": "The Tar Baby said nothing. Brer Fox lay low in the bushes."
+  },
+  {
+   "type": "p",
+   "text": "\"How are you feeling this morning?\" said Brer Rabbit."
+  },
+  {
+   "type": "p",
+   "text": "The Tar Baby said nothing."
+  },
+  {
+   "type": "p",
+   "text": "\"Are you deaf?\" said Brer Rabbit. \"Because if you are, I can shout louder.\""
+  },
+  {
+   "type": "p",
+   "text": "The Tar Baby said nothing."
+  },
+  {
+   "type": "p",
+   "text": "\"You're very rude,\" said Brer Rabbit. \"I'm going to teach you some manners. If you don't take off your hat and say hello, I'm going to hit you.\""
+  },
+  {
+   "type": "p",
+   "text": "The Tar Baby said nothing. So Brer Rabbit hit it, and his paw stuck fast in the tar. \"Let me go, or I'll hit you again!\" he said. The Tar Baby said nothing, so he hit it with the other paw, and that stuck too. Then he kicked it, and his feet stuck. Then he butted it with his head, and his head stuck too."
+  },
+  {
+   "type": "p",
+   "text": "Out came Brer Fox, laughing. \"Well, well, Brer Rabbit,\" he said. \"I've got you this time. I'm going to roast you for my dinner.\""
+  },
+  {
+   "type": "p",
+   "text": "Brer Rabbit thought fast. \"Do whatever you like with me, Brer Fox,\" he said. \"Roast me, or hang me, or drown me. Only please, please, whatever you do, don't throw me into that briar patch!\""
+  },
+  {
+   "type": "p",
+   "text": "\"Roasting's too much trouble,\" said Brer Fox. \"I think I'll drown you.\""
+  },
+  {
+   "type": "p",
+   "text": "\"Drown me as much as you like,\" said Brer Rabbit, \"but please don't throw me into that briar patch!\""
+  },
+  {
+   "type": "p",
+   "text": "Brer Fox wanted to hurt Brer Rabbit as much as he could. So he pulled him off the Tar Baby, and swung him round by his hind legs, and threw him right into the middle of the briar patch."
+  },
+  {
+   "type": "p",
+   "text": "There was a great crashing in the briars. Then everything was quiet. Then, a little way up the hill, Brer Fox saw Brer Rabbit sitting on a log, combing the tar out of his fur with a splinter."
+  },
+  {
+   "type": "p",
+   "text": "\"Born and bred in a briar patch, Brer Fox!\" called Brer Rabbit. \"Born and bred in a briar patch!\" And off he skipped, as happy as a cricket."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the African American folk tale of the rabbit and the tar baby, as it has been told across the American South since the days of slavery, and written down by Joel Chandler Harris (1880) and many others; it has roots in West African tales of Anansi and the gum doll. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "african-american-tar-baby",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 490,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 1.7,
+  "avgSentenceWords": 8.7,
+  "band": "early"
+ }
+}

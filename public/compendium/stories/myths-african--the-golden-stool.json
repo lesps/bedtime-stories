@@ -1,0 +1,51 @@
+{
+ "id": "myths-african--the-golden-stool",
+ "collectionId": "myths-african",
+ "order": 11,
+ "title": "The Golden Stool",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, the Asante were many small kingdoms, each with its own chief, and they often quarrelled among themselves. Their enemies were strong, and the Asante were weak, because they were not one people."
+  },
+  {
+   "type": "p",
+   "text": "Then there came a great priest called Okomfo Anokye. He was a friend of Osei Tutu, the chief of Kumasi. \"I will bring the Asante together,\" said Okomfo Anokye, \"so that they will be one nation, and strong.\""
+  },
+  {
+   "type": "p",
+   "text": "So on a Friday, he called all the chiefs and all the people to a great gathering in Kumasi. There, in front of everyone, he called out to the sky. The sky grew dark, and there was a rumbling of thunder. And out of the dark clouds a stool came floating down, a stool made of gold. It came down slowly, slowly, and it did not touch the ground. It landed gently on Osei Tutu's knees."
+  },
+  {
+   "type": "p",
+   "text": "\"This is the Golden Stool,\" said Okomfo Anokye. \"It holds the soul of the Asante people: their strength, their courage and their life. As long as the Golden Stool is safe, the Asante nation will be safe. Osei Tutu shall be the king of all the Asante, the Asantehene, and he and the kings after him shall look after it.\""
+  },
+  {
+   "type": "p",
+   "text": "Then each of the chiefs gave a little of his hair and his nails, and they were mixed together and rubbed on the stool, so that every part of the nation would be in it."
+  },
+  {
+   "type": "p",
+   "text": "And from that day on, the Asante were one people, with one king. No one ever sits on the Golden Stool, not even the king. It has its own throne, and its own umbrella to shade it, and it never touches the bare ground. And the Asante still keep it safe, and honour it, to this day."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Asante account of the Golden Stool, as it is told in Ghana and was written down by R. S. Rattray in Ashanti (1923). There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "asante-golden-stool",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "livingTradition": "the Asante",
+ "wordCount": 345,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.5,
+  "avgSentenceWords": 15.0,
+  "band": "middle"
+ }
+}

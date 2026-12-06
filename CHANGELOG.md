@@ -50,6 +50,15 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 38: Africa and the African diaspora. Efik and Ibibio tales of the sun, moon and
+  water, the lightning and the thunder, and why the moon waxes and wanes (Dayrell, 1910); the Hausa
+  giant and the cause of thunder (Maalam Shaihua, tr. Rattray, 1913); Shango and the fire charm (Ellis,
+  1894); Unkulunkulu, the chameleon and the lizard (Callaway, 1868); the birth of Hlakanyana (Theal,
+  1886); the |xam children who threw the sun into the sky (Bleek and Lloyd, 1911); the Nama origin of
+  death and the jackal's black back (Bleek, 1864); Makeda's visit to Solomon from the Kebra Nagast
+  (Budge, 1922); and Annancy and Brother Tiger (Jekyll, 1907). Retellings in `myths-african` and
+  `myths-african-diaspora`, with fourteen ‡ African stories and three of the diaspora. Twenty-two new
+  cultures, one for each people.
 - Mythology, part 37: Southeast Asia. From Dean S. Fansler's Filipino Popular Tales (1921,
   `fansler-filipino`): why the sky is high, why the sun shines more brightly than the moon, why the
   ocean is salty, and the monkey and the turtle; from Katherine Neville Fleeson's Laos Folk-Lore of

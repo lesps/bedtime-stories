@@ -1,0 +1,47 @@
+{
+ "id": "myths-african-diaspora--yemanja-mother-of-the-sea",
+ "collectionId": "myths-african-diaspora",
+ "order": 4,
+ "title": "Yemanjá, Mother of the Sea",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Yemanjá is the mother of the sea, and the mother of many of the orixás. She wears blue and white, the colours of the sea and its foam. She carries a fan and a mirror, for she is beautiful, and she loves beautiful things."
+  },
+  {
+   "type": "p",
+   "text": "Long ago, in Africa, she was the goddess of a river, and her people loved her and brought her gifts. Then many of her children were carried away in ships, across the great ocean, to Brazil. Yemanjá followed them across the sea, to watch over them in their new home. And so, in Brazil, she became the queen of the whole ocean. Her people there honour her as their mother."
+  },
+  {
+   "type": "p",
+   "text": "Yemanjá looks after everyone who goes out on the sea. Fishermen pray to her before they set out in their boats. When they come home safe with their nets full of fish, they thank her. She looks after mothers and children and families, as a mother looks after her own."
+  },
+  {
+   "type": "p",
+   "text": "Every year, on the second of February, people in the city of Salvador go down to the shore with gifts for Yemanjá: flowers, and perfume, and combs, and mirrors. And on New Year's Eve, on the beaches of Rio de Janeiro, millions of people in white clothes wade into the waves at midnight. They throw white flowers into the sea, and make a wish. Some jump seven waves, one for each wish."
+  },
+  {
+   "type": "p",
+   "text": "If the waves carry the flowers out to sea, people say, Yemanjá has accepted the gift. If the sea brings them back to the shore, she has said no. Then they will try again next year."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Afro-Brazilian tradition of Yemanjá, as it is kept in Candomblé and Umbanda in Brazil. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "afro-brazilian-yemanja",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "livingTradition": "followers of Candomblé and Umbanda",
+ "wordCount": 308,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.4,
+  "avgSentenceWords": 14.4,
+  "band": "middle"
+ }
+}

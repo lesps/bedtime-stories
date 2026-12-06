@@ -1,0 +1,51 @@
+{
+ "id": "myths-african--enkai-and-the-cattle",
+ "collectionId": "myths-african",
+ "order": 18,
+ "title": "Enkai and the Cattle",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "In the beginning, when the earth and the sky were still close together, Enkai, God, came to the first Maasai man, Naiteru-kop. \"I have a gift for you,\" said Enkai. \"Tomorrow morning, build a big enclosure of thorn branches, and then wait inside your house. You will hear a great noise, but you must not come out.\""
+  },
+  {
+   "type": "p",
+   "text": "Naiteru-kop built the enclosure. The next morning, Enkai let down a long strip of leather, from the sky to the earth, and down it came cattle, one after another: cows and bulls and calves, more and more of them, filling the enclosure."
+  },
+  {
+   "type": "p",
+   "text": "Naiteru-kop sat in his house, listening to the lowing and the thudding of hooves. He did not come out."
+  },
+  {
+   "type": "p",
+   "text": "But the Dorobo man, who lived nearby and hunted in the forest, heard the noise. \"What is that?\" he wondered, and he came out of his house to look. He was so astonished that he cried out, and in his surprise he cut the leather strip with his arrow."
+  },
+  {
+   "type": "p",
+   "text": "At once the cattle stopped coming down. The strip of leather fell, and the sky moved far away from the earth, and no more cattle came."
+  },
+  {
+   "type": "p",
+   "text": "But the cattle that had come down were Naiteru-kop's. And so the Maasai say that Enkai gave all the cattle in the world to the Maasai, to look after. And they love their cattle more than anything, and take care of them, for they are Enkai's gift."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Maasai story of how cattle came to the earth, as it is told in Kenya and Tanzania. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "maasai-enkai-cattle",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "livingTradition": "the Maasai",
+ "wordCount": 279,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.1,
+  "avgSentenceWords": 14.4,
+  "band": "middle"
+ }
+}

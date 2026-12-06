@@ -1,0 +1,86 @@
+{
+ "id": "myths-african-diaspora--bouki-and-malice",
+ "collectionId": "myths-african-diaspora",
+ "order": 3,
+ "title": "Bouki, Malice and the Pot of Butter",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Krik? Krak!"
+  },
+  {
+   "type": "p",
+   "text": "Once upon a time, Bouki and Ti Malice were neighbours, and they decided to keep a pot of butter together, for the hard times. They hid it in the attic, and agreed that neither of them would touch it until there was no other food left."
+  },
+  {
+   "type": "p",
+   "text": "But Ti Malice loved butter. A few days later, as they sat together, Ti Malice suddenly said, \"Excuse me, Bouki. I have to go out. My cousin has had a baby, and they want me to be the godfather at the christening.\""
+  },
+  {
+   "type": "p",
+   "text": "\"What will they name the baby?\" asked Bouki."
+  },
+  {
+   "type": "p",
+   "text": "\"Oh... Just-Started,\" said Malice. And off he went. But he did not go to any christening. He climbed up to the attic and ate some of the butter."
+  },
+  {
+   "type": "p",
+   "text": "A few days later, Malice said, \"Bouki, I have to go out again. Another christening.\""
+  },
+  {
+   "type": "p",
+   "text": "\"What's this baby called?\" asked Bouki."
+  },
+  {
+   "type": "p",
+   "text": "\"Half-Gone,\" said Malice. And he went up to the attic and ate half the butter."
+  },
+  {
+   "type": "p",
+   "text": "A few days later, it happened again. \"Another christening!\" said Malice."
+  },
+  {
+   "type": "p",
+   "text": "\"You have a lot of cousins,\" said Bouki. \"What's this one called?\""
+  },
+  {
+   "type": "p",
+   "text": "\"All-Gone,\" said Malice. And he went up and ate the rest of the butter, and licked the pot clean."
+  },
+  {
+   "type": "p",
+   "text": "When the hard times came, Bouki said, \"Let's go and get our butter.\" They climbed up to the attic, and the pot was empty."
+  },
+  {
+   "type": "p",
+   "text": "\"Malice!\" cried Bouki. \"Just-Started, Half-Gone, All-Gone! There never were any christenings! You ate it all!\""
+  },
+  {
+   "type": "p",
+   "text": "\"Me?\" said Malice. \"I never touched it. You must have eaten it in your sleep. Look, there's butter on your lips.\""
+  },
+  {
+   "type": "p",
+   "text": "And while Bouki was rubbing his mouth, wondering if it could be true, Ti Malice slipped away out of the door. And Bouki is still trying to catch him."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Haitian folk tales of Bouki and Ti Malice, as Haitian storytellers tell them, in Haitian Creole, at the evening gatherings where stories are told. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "haitian-bouki-malice",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 339,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 2.3,
+  "avgSentenceWords": 7.1,
+  "band": "early"
+ }
+}

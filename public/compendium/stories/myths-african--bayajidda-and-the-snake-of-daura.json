@@ -1,0 +1,62 @@
+{
+ "id": "myths-african--bayajidda-and-the-snake-of-daura",
+ "collectionId": "myths-african",
+ "order": 15,
+ "title": "Bayajidda and the Snake of Daura",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, the town of Daura was ruled by a queen. In the middle of the town there was a well, the only well, and in the well lived a great snake called Sarki. The people could only draw water from the well on Fridays. On every other day the snake would not let them near it, and the people were often thirsty."
+  },
+  {
+   "type": "p",
+   "text": "One evening, a stranger rode into Daura on his horse. His name was Bayajidda, and he had come from far away in the east. He was tired and thirsty, and he stopped at an old woman's house and asked for water."
+  },
+  {
+   "type": "p",
+   "text": "\"I'm sorry,\" said the old woman. \"I have no water. We can only draw water once a week, because of the snake in the well.\""
+  },
+  {
+   "type": "p",
+   "text": "\"Then I will draw it myself,\" said Bayajidda. He went to the well, and let down the bucket. At once the great snake rose up out of the water, hissing, and lunged at him. But Bayajidda drew his sword and struck off the snake's head with one blow. Then he drew up the water and drank, and he gave water to his horse, and he took the snake's head with him and went to sleep."
+  },
+  {
+   "type": "p",
+   "text": "In the morning, the people found the snake's body lying by the well. The queen asked, \"Who has done this? Whoever killed the snake shall have half of my town.\""
+  },
+  {
+   "type": "p",
+   "text": "Many men came forward and claimed that they had done it. But none of them could show the snake's head. Then Bayajidda came and showed it. \"I killed the snake,\" he said."
+  },
+  {
+   "type": "p",
+   "text": "\"I promised you half my town,\" said the queen."
+  },
+  {
+   "type": "p",
+   "text": "\"I would rather marry you,\" said Bayajidda. So the queen married him, and the people of Daura could draw water from their well whenever they liked."
+  },
+  {
+   "type": "p",
+   "text": "Bayajidda and the queen had a son called Bawo. And Bawo had six sons, and they became the kings of the Hausa cities. And so, the Hausa say, all their kingdoms come from the man who killed the snake in the well."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Hausa legend of Bayajidda, as it is told in Daura in northern Nigeria and written down in the Daura chronicle (nineteenth century) and by A. J. N. Tremearne (1913). There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "hausa-bayajidda",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 394,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 3.7,
+  "avgSentenceWords": 12.2,
+  "band": "middle"
+ }
+}

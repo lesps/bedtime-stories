@@ -1,0 +1,44 @@
+{
+ "id": "callaway-amazulu--unkulunkulu-the-chameleon-and-the-lizard",
+ "collectionId": "callaway-amazulu",
+ "order": 1,
+ "title": "Unkulunkulu, the Chameleon and the Lizard",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Told to Callaway, a missionary in Natal, by a Zulu man, in Zulu; Callaway translated it. Unkulunkulu, \"the Very Old One\", is the first being, who came out of uthlanga, the bed of reeds, and brought the peoples out of it after him."
+  },
+  {
+   "type": "p",
+   "text": "Unkulunkulu is no longer known. It is he who was the first man; he broke off in the beginning. We do not know his wife; and the ancients do not tell us that he had a wife."
+  },
+  {
+   "type": "p",
+   "text": "We hear it said, that Unkulunkulu broke off the nations from Uthlanga."
+  },
+  {
+   "type": "p",
+   "text": "It is said he sent a chameleon; he said to it, \"Go, Chameleon, go and say, Let not men die.\" The chameleon set out; it went slowly; it loitered in the way; and as it went, it ate of the fruit of a tree, which is called Ubukwebezane."
+  },
+  {
+   "type": "p",
+   "text": "At length Unkulunkulu sent a lizard after the chameleon, when it had already set out for some time. The lizard went; it ran and made great haste, for Unkulunkulu had said, \"Lizard, when you have arrived, say, Let men die.\" So the lizard went, and said, \"I tell you, It is said, Let men die.\" The lizard came back again to Unkulunkulu, before the chameleon had reached his destination, the chameleon which was sent first; which was sent, and told to go and say, \"Let not men die.\""
+  },
+  {
+   "type": "p",
+   "text": "At length it arrived and shouted, saying, \"It is said, Let not men die!\" But men answered, \"O! we have heard the word of Abantu the lizard; it has told us the word, 'It is said, Let men die.' We cannot hear your word. Through the word of the lizard, men will die.\""
+  }
+ ],
+ "workId": "zulu-chameleon",
+ "wordCount": 281,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.7,
+  "avgSentenceWords": 15.9,
+  "band": "middle"
+ }
+}

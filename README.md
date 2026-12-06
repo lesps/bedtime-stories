@@ -1,6 +1,6 @@
 # Storybook
 
-A calm, offline-capable reader for 1296 public-domain children's stories in 133 collections — Aesop
+A calm, offline-capable reader for 1335 public-domain children's stories in 144 collections — Aesop
 (with Milo Winter's illustrations), Grimm (Taylor's selection and Hunt's complete translation),
 Andersen, Beatrix Potter's 21 illustrated tales, Lang's Blue Fairy Book, Jacobs' English Fairy
 Tales, Kipling's Just So Stories, two collections of Japanese fairy tales (Ozaki; James with Warwick
@@ -96,7 +96,13 @@ Fansler's Filipino Popular Tales (1921); northern Thai: the man in the moon, the
 the legend of the rice and the mountain spirits' mortars, from Katherine Neville Fleeson's Laos
 Folk-Lore of Farther India (1899); and, retold by Claude without a public-domain source, Malakas and
 Maganda, the Bakunawa, Dewi Sri, Malin Kundang, Sang Kancil, the princess of Mount Ledang, Nyai Roro
-Kidul, Mekhala and Ramasoon, Khun Borom and Preah Thong.
+Kidul, Mekhala and Ramasoon, Khun Borom and Preah Thong. African and diaspora, each story named by
+its people: Efik and Ibibio tales from Elphinstone Dayrell (1910), a Hausa tale from Maalam Shaihua and
+R. S. Rattray (1913), Yoruba Shango from A. B. Ellis (1894), the Zulu chameleon from Henry Callaway
+(1868), the Xhosa Hlakanyana from George McCall Theal (1886), the |xam sun from Bleek and Lloyd (1911),
+Nama fables from W. H. I. Bleek (1864), Makeda and Solomon from the Kebra Nagast (Budge, 1922) and a
+Jamaican Anansi story from Walter Jekyll (1907); and, retold by Claude without a public-domain source,
+fourteen more African stories and Brer Rabbit, Bouki and Malice and Yemanjá.
 Where no
 free English version exists, Claude's
 own translations from Homer, Pindar, Apollodorus, Pausanias, Cicero, Ovid, Snorri, the Golden
@@ -107,7 +113,7 @@ the Ryukyuan chronicles, the Korean founders Dangun, Bak Hyeokgeose and Jumong f
 Samguk sagi, and five Vietnamese legends from the Lĩnh Nam chích quái.
 Simplified retellings for young readers in Greek, Roman, Norse, German, English, Irish, Welsh,
 Scottish, Manx and Breton, Arthurian, Finnish, Estonian and Sámi, Lithuanian and Latvian, Russian,
-Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, Egyptian, Mesopotamian, Hittite and Canaanite, Hebrew Bible, Jewish legend, Christian, Qur'an, Persian, Armenian, Hindu, Tamil, Buddhist, Jain, Sikh, Sri Lankan, Tibetan and Nepalese, Turkic and Mongol, Chinese, Japanese, Korean, Vietnamese, Filipino, Indonesian and Malay, and Thai, Lao and Khmer collections "Simply Told".
+Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, Egyptian, Mesopotamian, Hittite and Canaanite, Hebrew Bible, Jewish legend, Christian, Qur'an, Persian, Armenian, Hindu, Tamil, Buddhist, Jain, Sikh, Sri Lankan, Tibetan and Nepalese, Turkic and Mongol, Chinese, Japanese, Korean, Vietnamese, Filipino, Indonesian and Malay, Thai, Lao and Khmer, African, and African diaspora collections "Simply Told".
 
 **Live:** https://lesps.github.io/bedtime-stories/
 
@@ -176,7 +182,7 @@ trademarks on Peter Rabbit and other Potter characters, so don't use them in the
 or marketing. Check translator dates before distributing outside
 the US. To regenerate the data, see "Regenerating the compendium" in `SPEC.md`.
 
-The simplified retellings (the forty-one "Simply Told" collections, `myths-*`, `hebrew-bible`, `jewish-legends`, `christian-stories` and `quran-stories`) were written by Claude
+The simplified retellings (the forty-three "Simply Told" collections, `myths-*`, `hebrew-bible`, `jewish-legends`, `christian-stories` and `quran-stories`) were written by Claude
 (Anthropic) from public-domain originals; their editable source is `tools/simplified/*.md`, rebuilt
 into story JSON by `tools/build_simplified.py`. Each one links to its original, except the few
 legends with no public-domain text available, whose end note says what they were retold from.
