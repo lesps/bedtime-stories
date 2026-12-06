@@ -1,0 +1,30 @@
+{
+ "id": "ellis-yoruba--shango-and-the-fire-charm",
+ "collectionId": "ellis-yoruba",
+ "order": 1,
+ "title": "Shango and the Fire Charm",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "One of the myths of Shango, the Yoruba god of thunder and lightning, from Ellis's account of the Yoruba gods. Obatala is the chief of the gods, and Oya, Oshun and Oba are goddesses of rivers. Oyo was the capital of the old Yoruba kingdom, in what is now Nigeria."
+  },
+  {
+   "type": "p",
+   "text": "Another myth makes Shango the son of Obatala, and married to the three river goddesses Oya, Oshun, and Oba, but reigning as an earthly king at Oyo. The story relates that one day Shango obtained from his father Obatala a powerful charm, which, when eaten, would enable him to vanquish all who opposed him. Shango ate most of the medicament, and then gave the rest to Oya to keep for him; but she, as soon as his back was turned, ate the rest herself. Next morning the chiefs and elders assembled at the palace as usual, to judge the affairs of the people, and each spoke in his turn; but when it came to Shango's turn to speak, flames burst forth from his mouth, and all fled in terror. Oya, too, when she began to scold her women in the palace, similarly belched forth flames, so that everybody ran away, and the palace was deserted. Shango now saw that he was, as a god, inferior to none; so calling his three wives to him, and taking in his hand a long iron-chain, he stamped on the earth till it opened under him, and descended into it with his wives. The earth closed again over them, after they had gone down, but the end of the chain was left protruding from the ground."
+  }
+ ],
+ "workId": "yoruba-shango",
+ "livingTradition": "followers of the Yoruba religion",
+ "wordCount": 272,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 12.4,
+  "avgSentenceWords": 31.9,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-african--shango-and-the-fire-charm"
+}

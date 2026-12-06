@@ -1,0 +1,59 @@
+{
+ "id": "myths-african--the-moon-and-the-hare",
+ "collectionId": "myths-african",
+ "order": 7,
+ "title": "The Moon and the Hare",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, the Moon wanted to send a message to the people of the earth. She called a little insect and said, \"Go to the people and tell them this: 'As I die, and dying live again, so you shall also die, and dying live again.'\""
+  },
+  {
+   "type": "p",
+   "text": "The insect set off with the message. But it was very slow, and on the way the Hare overtook it."
+  },
+  {
+   "type": "p",
+   "text": "\"Where are you going?\" asked the Hare."
+  },
+  {
+   "type": "p",
+   "text": "\"The Moon has sent me to tell the people that as she dies and lives again, so they shall also die and live again,\" said the insect."
+  },
+  {
+   "type": "p",
+   "text": "\"You're far too slow,\" said the Hare. \"Let me take the message.\" And off he ran."
+  },
+  {
+   "type": "p",
+   "text": "But when the Hare reached the people, he got the message all wrong. \"The Moon has sent me to tell you,\" he said, \"'As I die, and dying perish, so you shall also die and come to an end.'\""
+  },
+  {
+   "type": "p",
+   "text": "Then the Hare went back to the Moon and told her what he had said. The Moon was very angry. \"How dare you tell the people something I never said!\" she cried. And she picked up a stick and hit him on the nose."
+  },
+  {
+   "type": "p",
+   "text": "And since that day, the hare's nose has been split."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of W. H. I. Bleek's “The Origin of Death” in Reynard the Fox in South Africa (1864). The original is listed under Other versions. A story of the Nama, one of the Khoekhoe peoples of Namibia and South Africa. The Moon seems to die every month and come back to life again."
+  }
+ ],
+ "workId": "khoekhoe-moon-hare",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "bleek-reynard--the-origin-of-death",
+ "wordCount": 264,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 2.8,
+  "avgSentenceWords": 11.6,
+  "band": "early"
+ }
+}

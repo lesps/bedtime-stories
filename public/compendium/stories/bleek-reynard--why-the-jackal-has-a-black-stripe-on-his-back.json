@@ -1,0 +1,29 @@
+{
+ "id": "bleek-reynard--why-the-jackal-has-a-black-stripe-on-his-back",
+ "collectionId": "bleek-reynard",
+ "order": 2,
+ "title": "Why the Jackal Has a Black Stripe on His Back",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "A Nama (Khoekhoe) fable, from the Rev. G. Krönlein's manuscript, translated by Bleek. An awa-skin is a skin bag carried on the back."
+  },
+  {
+   "type": "p",
+   "text": "The Sun, it is said, was one day on earth, and the men who were travelling saw him sitting by the wayside, but passed him without notice. The Jackal, however, who came after them, and saw him also sitting, went to him and said, “Such a fine little child is left behind by the men.” He then took the Sun up, and put it into his awa-skin (on his back). When it burnt him, he said, “Get down,” and shook himself; but the Sun stuck fast to his back, and burnt the Jackal’s back black from that day."
+  }
+ ],
+ "workId": "khoekhoe-jackal-stripe",
+ "wordCount": 121,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 8.0,
+  "avgSentenceWords": 24.8,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-african--why-the-jackal-has-a-black-back"
+}

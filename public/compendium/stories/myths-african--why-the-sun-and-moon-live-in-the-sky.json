@@ -1,0 +1,75 @@
+{
+ "id": "myths-african--why-the-sun-and-moon-live-in-the-sky",
+ "collectionId": "myths-african",
+ "order": 1,
+ "title": "Why the Sun and the Moon Live in the Sky",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Many years ago, the Sun and the Water were great friends, and they both lived on the earth. The Sun often went to visit the Water, but the Water never came to visit the Sun."
+  },
+  {
+   "type": "p",
+   "text": "At last the Sun asked, \"Why do you never come to see me at my house?\""
+  },
+  {
+   "type": "p",
+   "text": "\"Your house isn't big enough,\" said the Water. \"If I came with all my people, I would push you out. If you want me to visit you, you must build a very big compound. My people are very many, and they take up a lot of room.\""
+  },
+  {
+   "type": "p",
+   "text": "So the Sun went home to his wife, the Moon, who greeted him with a big smile, and he told her what the Water had said. The next day he began to build an enormous compound. When it was finished, he invited the Water to come and visit."
+  },
+  {
+   "type": "p",
+   "text": "The Water arrived and called out, \"Is it safe for me to come in?\""
+  },
+  {
+   "type": "p",
+   "text": "\"Yes, come in, my friend,\" said the Sun."
+  },
+  {
+   "type": "p",
+   "text": "So the Water began to flow in, with all the fish and all the water animals. Soon the water was knee-deep."
+  },
+  {
+   "type": "p",
+   "text": "\"Is it still safe?\" asked the Water."
+  },
+  {
+   "type": "p",
+   "text": "\"Yes,\" said the Sun. So more water came in."
+  },
+  {
+   "type": "p",
+   "text": "When the water was as high as a man's head, the Water asked, \"Do you want more of my people to come in?\""
+  },
+  {
+   "type": "p",
+   "text": "\"Yes,\" said the Sun and the Moon, for they did not know any better. So the water flowed on and on, until the Sun and the Moon had to climb up and sit on the roof."
+  },
+  {
+   "type": "p",
+   "text": "Once more the Water asked, and once more they said yes. More and more water came rushing in, until it flowed right over the top of the roof. And the Sun and the Moon had to go up into the sky. And there they have stayed ever since."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Elphinstone Dayrell's “Why the Sun and the Moon Live in the Sky” in Folk Stories from Southern Nigeria (1910). The original is listed under Other versions. An Efik and Ibibio story from southern Nigeria. A compound is a group of houses inside one fence."
+  }
+ ],
+ "workId": "efik-sun-moon-water",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "dayrell-nigeria--why-the-sun-and-the-moon-live-in-the-sky",
+ "wordCount": 360,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 3.2,
+  "avgSentenceWords": 12.5,
+  "band": "early"
+ }
+}

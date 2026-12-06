@@ -1,0 +1,50 @@
+{
+ "id": "myths-african--gikuyu-and-mumbi",
+ "collectionId": "myths-african",
+ "order": 17,
+ "title": "Gikuyu and Mumbi",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "In the beginning, Ngai, the creator, took a man called Gikuyu up to the top of the great mountain, Kirinyaga. From there he showed him all the land around: the forests and the rivers, the valleys and the hills."
+  },
+  {
+   "type": "p",
+   "text": "\"All this land is yours,\" said Ngai, \"for you and your children. Go down and make your home where the fig trees grow, in the middle of the land.\" And Ngai gave Gikuyu a wife, called Mumbi, and they made their home there, under the fig trees."
+  },
+  {
+   "type": "p",
+   "text": "Gikuyu and Mumbi had nine daughters, but no sons. Gikuyu was worried. \"Who will marry my daughters?\" he asked. So he went to the fig tree and made an offering to Ngai, and prayed."
+  },
+  {
+   "type": "p",
+   "text": "\"Go home,\" said Ngai. \"Make a sacrifice of a lamb and a young goat under the big fig tree, and you will see.\""
+  },
+  {
+   "type": "p",
+   "text": "Gikuyu did as he was told. And when he came back to the fig tree, there were nine young men waiting there. They married the nine daughters, and each daughter became the mother of a great family."
+  },
+  {
+   "type": "p",
+   "text": "And so the Kikuyu people are divided into nine clans, each named after one of the daughters of Gikuyu and Mumbi. And to this day, when they pray to Ngai, the Kikuyu turn to face Kirinyaga, the mountain where he lives."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Kikuyu story of their first parents, as it is told in Kenya and was written down by W. Scoresby and Katherine Routledge in With a Prehistoric People (1910) and others. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "kikuyu-gikuyu-mumbi",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 273,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.2,
+  "avgSentenceWords": 13.0,
+  "band": "middle"
+ }
+}

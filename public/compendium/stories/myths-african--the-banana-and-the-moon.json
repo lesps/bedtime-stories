@@ -1,0 +1,62 @@
+{
+ "id": "myths-african--the-banana-and-the-moon",
+ "collectionId": "myths-african",
+ "order": 22,
+ "title": "The Banana and the Moon",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, when the first man and the first woman lived on the earth, Zanahary, God, came to them with a question."
+  },
+  {
+   "type": "p",
+   "text": "\"How would you like to die?\" he asked. \"Would you like to die like the moon, or like the banana tree?\""
+  },
+  {
+   "type": "p",
+   "text": "The man and the woman did not understand, so Zanahary explained."
+  },
+  {
+   "type": "p",
+   "text": "\"The moon grows thin and seems to die every month,\" he said. \"But then it comes back again, round and bright, and it lives for ever. That is one way."
+  },
+  {
+   "type": "p",
+   "text": "\"The banana tree is different. When it grows old, it dies, and it does not come back. But before it dies, it puts up young shoots all around it, and they grow into new banana trees, so that the banana tree lives on in its children. That is the other way."
+  },
+  {
+   "type": "p",
+   "text": "\"So choose. Will you be like the moon, and live for ever, but have no children? Or will you be like the banana tree, and die, but leave children behind you?\""
+  },
+  {
+   "type": "p",
+   "text": "The man and the woman thought about it for a long time. They thought about how lonely it would be, never to have children, to play with and to love, and to look after them when they were old."
+  },
+  {
+   "type": "p",
+   "text": "At last they said, \"We will be like the banana tree.\""
+  },
+  {
+   "type": "p",
+   "text": "And so, the Malagasy say, that is why people die. But they leave their children behind them, to live on after them, like the young shoots of the banana tree."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Malagasy story of why people die, as it is told in Madagascar and was written down by missionaries in the nineteenth century. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "malagasy-banana-moon",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 290,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 3.7,
+  "avgSentenceWords": 12.3,
+  "band": "middle"
+ }
+}

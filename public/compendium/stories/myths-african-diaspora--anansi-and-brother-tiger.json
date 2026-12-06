@@ -1,0 +1,123 @@
+{
+ "id": "myths-african-diaspora--anansi-and-brother-tiger",
+ "collectionId": "myths-african-diaspora",
+ "order": 1,
+ "title": "Anansi and Brother Tiger",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "One day Anansi and Brother Tiger went down to the river to wash."
+  },
+  {
+   "type": "p",
+   "text": "\"Brother Tiger,\" said Anansi, \"you're such a big, heavy man. If you go into the deep blue pool with all your fat on, you'll sink and drown. You'd better take your fat off and leave it here on the bank.\""
+  },
+  {
+   "type": "p",
+   "text": "\"You must take yours off too,\" said Tiger."
+  },
+  {
+   "type": "p",
+   "text": "\"You take yours off first,\" said Anansi, \"and I'll take mine off after.\""
+  },
+  {
+   "type": "p",
+   "text": "So Tiger took off his fat first."
+  },
+  {
+   "type": "p",
+   "text": "\"Now go in the pool, Brother Tiger,\" said Anansi, \"and let me see how light you swim.\""
+  },
+  {
+   "type": "p",
+   "text": "But Anansi never went in at all. While Tiger was busy swimming, Anansi picked up his fat and ate it."
+  },
+  {
+   "type": "p",
+   "text": "Then Anansi was so frightened of Tiger that he ran away from the river, all the way to Big Monkey Town. \"Brother Monkey,\" he said, \"I heard a song down by the river. It goes like this:"
+  },
+  {
+   "type": "verse",
+   "text": "\"Yesterday this time I was eating Tiger's fat,\nYesterday this time I was eating Tiger's fat!\""
+  },
+  {
+   "type": "p",
+   "text": "But the Big Monkeys chased him away. They didn't want to hear any songs."
+  },
+  {
+   "type": "p",
+   "text": "So Anansi went on to Little Monkey Town. \"Brother Monkey,\" he said, \"I heard a sweet song down by the river:"
+  },
+  {
+   "type": "verse",
+   "text": "\"Yesterday this time I was eating Tiger's fat,\nYesterday this time I was eating Tiger's fat!\""
+  },
+  {
+   "type": "p",
+   "text": "\"Sing it for us!\" said the Little Monkeys. So Anansi sang it, and the Little Monkeys loved the song so much that they held a dance that night, and played the same song over and over."
+  },
+  {
+   "type": "p",
+   "text": "When Anansi heard them playing it, he was glad, and he went back to Brother Tiger. Tiger was by the river, still looking for his fat."
+  },
+  {
+   "type": "p",
+   "text": "\"Brother Anansi,\" said Tiger, \"I can't find my fat anywhere.\""
+  },
+  {
+   "type": "p",
+   "text": "\"Ha!\" said Anansi. \"Just now I heard them singing about it in Little Monkey Town. If you think I'm lying, Brother Tiger, come with me and hear for yourself.\""
+  },
+  {
+   "type": "p",
+   "text": "So Anansi and Tiger went to Little Monkey Town, and hid in a bush. And there were the Little Monkeys, dancing and singing:"
+  },
+  {
+   "type": "verse",
+   "text": "\"Yesterday this time I was eating Tiger's fat,\nYesterday this time I was eating Tiger's fat!\""
+  },
+  {
+   "type": "p",
+   "text": "\"What did I tell you, Brother Tiger?\" said Anansi. \"Can't you hear them singing your name?\""
+  },
+  {
+   "type": "p",
+   "text": "So Tiger jumped into the middle of the dance and asked the Little Monkeys for his fat."
+  },
+  {
+   "type": "p",
+   "text": "\"We don't know anything about your fat,\" said the Little Monkeys. \"It was Mr. Anansi who taught us the song.\""
+  },
+  {
+   "type": "p",
+   "text": "But Tiger wanted to fight them, for he could beat the Little Monkeys easily. So the Little Monkeys sent a messenger to Big Monkey Town, and the Big Monkeys came down like an army, and gave Brother Tiger and Anansi a good beating."
+  },
+  {
+   "type": "p",
+   "text": "Brother Tiger had to run away into the bush, and Anansi ran up to the top of a house. And from that day, Tiger has lived in the woods, and Anansi up in the roof of the house."
+  },
+  {
+   "type": "p",
+   "text": "Jack Mantora me no choose any."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Walter Jekyll's “Annancy and Brother Tiger” in Jamaican Song and Story (1907). The original is listed under Other versions. A Jamaican story. Anansi (Annancy) the spider came to Jamaica from the Akan stories of Ghana. \"Jack Mantora me no choose any\" is how Jamaican storytellers end a tale."
+  }
+ ],
+ "workId": "jamaican-annancy-tiger",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "jekyll-jamaica--annancy-and-brother-tiger",
+ "wordCount": 554,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 4.9,
+  "avgSentenceWords": 12.2,
+  "band": "middle"
+ }
+}

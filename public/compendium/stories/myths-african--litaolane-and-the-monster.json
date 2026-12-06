@@ -1,0 +1,62 @@
+{
+ "id": "myths-african--litaolane-and-the-monster",
+ "collectionId": "myths-african",
+ "order": 23,
+ "title": "Litaolane and the Monster Kammapa",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, a terrible monster called Kammapa came to the land of the Basotho. It was so huge that no one could see from one end of it to the other. It swallowed everything in its path: the cattle and the goats, the huts and the fields, and all the people. Soon there was no one left in the whole world, except for one old woman, who had hidden herself away in a hut."
+  },
+  {
+   "type": "p",
+   "text": "The old woman was going to have a baby. And when her baby was born, it was a boy, with a string of divining bones around his neck. She called him Litaolane. And he was no ordinary baby. She went outside for a moment to fetch some straw for his bed, and when she came back, there was a grown man sitting in the hut, talking wisely."
+  },
+  {
+   "type": "p",
+   "text": "\"Where are all the people?\" asked Litaolane."
+  },
+  {
+   "type": "p",
+   "text": "\"My son,\" said his mother, \"the monster Kammapa has swallowed them all. There is no one left but you and me.\""
+  },
+  {
+   "type": "p",
+   "text": "\"Then I will go and find it,\" said Litaolane. And he took his spear and his knife and went out."
+  },
+  {
+   "type": "p",
+   "text": "He found the monster lying across the land, as big as a mountain. Kammapa opened its huge mouth and swallowed Litaolane whole. But Litaolane was not afraid. Down in the monster's stomach, he took out his knife and began to cut, and cut, and cut, until he had cut his way out through the monster's side. And Kammapa died."
+  },
+  {
+   "type": "p",
+   "text": "As soon as the monster was split open, out came all the people it had swallowed: men and women and children, and all the cattle and goats, blinking in the sunlight. They were so happy to be free, and so grateful to Litaolane, that they made him their chief."
+  },
+  {
+   "type": "p",
+   "text": "But some people were jealous of Litaolane, and afraid of his strange powers, and they tried to kill him. They dug a pit for him to fall into, and lit a fire to burn him, and threw him over a cliff. But each time he escaped. Once, as they chased him, he turned himself into a stone by the path. One of his enemies picked up the stone and threw it across the river, and on the other side Litaolane turned back into a man, and laughed, and went on his way."
+  },
+  {
+   "type": "p",
+   "text": "And so the Basotho remember Litaolane, who saved everyone from the monster that swallowed the world."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Sotho legend of Litaolane, as it is told in Lesotho and was written down by the missionary Eugène Casalis in Les Bassoutos (1859; in English, The Basutos, 1861). There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "sotho-litaolane",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 455,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 5.3,
+  "avgSentenceWords": 14.5,
+  "band": "middle"
+ }
+}
