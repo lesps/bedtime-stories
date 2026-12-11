@@ -1,0 +1,46 @@
+{
+ "id": "myths-north-american--the-seven-sisters-and-the-rock-tower",
+ "collectionId": "myths-north-american",
+ "order": 17,
+ "title": "The Seven Sisters and the Rock Tower",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, eight children were playing together: seven sisters and their brother. Suddenly the boy fell silent. He began to tremble, and to run about on his hands and feet. His fingers turned into claws, and his body was covered with fur. He had turned into a bear!"
+  },
+  {
+   "type": "p",
+   "text": "The sisters were terrified, and they ran, and the bear ran after them. They came to the stump of a great tree, and the tree spoke to them. \"Climb up on me,\" it said. So the sisters climbed onto the tree stump."
+  },
+  {
+   "type": "p",
+   "text": "As soon as they were on it, the tree began to rise up into the air, higher and higher. The bear came up to the tree and reared up on his back legs, reaching for the sisters with his claws. But he was too late. He scratched and clawed at the tree, all the way around, and left deep scratches in its sides. But the tree kept growing, higher and higher, and carried the sisters out of his reach."
+  },
+  {
+   "type": "p",
+   "text": "The tree carried the seven sisters right up into the sky, and there they became the seven stars of the Big Dipper."
+  },
+  {
+   "type": "p",
+   "text": "And the tree turned to stone. It is still standing there today, a great tower of rock, with the marks of the bear's claws all the way down its sides."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Kiowa story of Tsoai, the rock tree (Devils Tower in Wyoming), as Kiowa storytellers tell it. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "kiowa-tsoai",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 259,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 3.7,
+  "avgSentenceWords": 13.0,
+  "band": "middle"
+ }
+}

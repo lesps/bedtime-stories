@@ -1,0 +1,39 @@
+{
+ "id": "myths-north-american--where-the-dog-ran",
+ "collectionId": "myths-north-american",
+ "order": 3,
+ "title": "Where the Dog Ran",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Once, some people in the south had a corn mill, where they pounded their corn into meal. Several mornings in a row, when they came to fill it, they found that some of the meal had been stolen in the night."
+  },
+  {
+   "type": "p",
+   "text": "They looked at the ground, and saw a dog's tracks. So the next night they kept watch. When the dog came from the north and began to eat the meal out of the bowl, they jumped out and chased him away."
+  },
+  {
+   "type": "p",
+   "text": "The dog ran off howling to his home in the north, with the meal falling from his mouth as he ran. And he left behind a white trail across the sky. That is the Milky Way, which the Cherokee still call \"Where the dog ran.\""
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of James Mooney's “The Milky Way” in Myths of the Cherokee (1900). The original is listed under Other versions. A Cherokee story. Corn was pounded into meal in a wooden mortar."
+  }
+ ],
+ "workId": "cherokee-milky-way",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "mooney-cherokee--the-milky-way",
+ "wordCount": 161,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 3.9,
+  "avgSentenceWords": 15.9,
+  "band": "middle"
+ }
+}

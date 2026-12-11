@@ -1,0 +1,50 @@
+{
+ "id": "myths-north-american--thunderbird-and-whale",
+ "collectionId": "myths-north-american",
+ "order": 15,
+ "title": "Thunderbird and Whale",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, there was a time when the weather was terrible. It rained and hailed and snowed for days and days without stopping. The sea was so rough that the people could not go out in their canoes to fish. The hail flattened the berry bushes, and the rivers flooded. The people grew hungrier and hungrier, and many of them were close to starving."
+  },
+  {
+   "type": "p",
+   "text": "At last the chief called the people together. \"We have done everything we can,\" he said. \"Now we must pray to the Great Spirit for help.\" So they prayed."
+  },
+  {
+   "type": "p",
+   "text": "Then, far out at sea, they saw a dark shape in the sky, coming closer and closer. It was a bird, bigger than anything they had ever seen. Its wings were so wide that they blotted out the sky. When it flapped them, there was a sound of thunder, and when it opened and closed its eyes, lightning flashed. It was Thunderbird."
+  },
+  {
+   "type": "p",
+   "text": "Thunderbird flew down over the stormy sea. With its great claws, it reached down into the waves, and it pulled out an enormous whale. Then it flew to the shore and set the whale down at the people's feet."
+  },
+  {
+   "type": "p",
+   "text": "The people knew that Thunderbird had heard their prayer. They thanked it, and they cut up the whale. There was enough meat and oil for everyone, enough to last until the storms were over and they could go fishing again. They were saved."
+  },
+  {
+   "type": "p",
+   "text": "And the Quileute have never forgotten that Thunderbird saved them. They still remember it in their songs and dances, and carve Thunderbird on their poles."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Quileute story of Thunderbird and the whale, as it is told at La Push, on the coast of Washington State. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "quileute-thunderbird-whale",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 304,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.0,
+  "avgSentenceWords": 11.4,
+  "band": "middle"
+ }
+}

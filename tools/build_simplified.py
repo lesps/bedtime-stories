@@ -449,6 +449,17 @@ COLLECTIONS = {
         "language": "en",
         "originalLanguage": "en",
     },
+    "myths-north-american": {
+        "id": "myths-north-american",
+        "title": "North American Myths, Simply Told",
+        "author": "Traditional (Native North American)",
+        "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+        "firstPublished": None,
+        "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+        "license": "Public domain in the USA",
+        "language": "en",
+        "originalLanguage": "en",
+    },
     "myths-armenian": {
         "id": "myths-armenian",
         "title": "Armenian Myths, Simply Told",

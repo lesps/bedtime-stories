@@ -1,0 +1,51 @@
+{
+ "id": "myths-north-american--morning-star-and-evening-star",
+ "collectionId": "myths-north-american",
+ "order": 16,
+ "title": "Morning Star and Evening Star",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "In the beginning, Tirawahat, the great power above, decided to make the world. He placed the stars in the sky to help him, each in its own place. In the east he set Morning Star, the strong warrior of light. In the west he set Evening Star, the beautiful woman, mother of all things. She had a garden in the west, where the corn and the buffalo were always new."
+  },
+  {
+   "type": "p",
+   "text": "Tirawahat said, \"Morning Star and Evening Star will be the father and the mother of the people.\""
+  },
+  {
+   "type": "p",
+   "text": "So Morning Star set out from the east to go to Evening Star. But it was not easy. Evening Star did not want to be won. She put many dangers in his way: monsters and great beasts, and a terrible serpent with its mouth wide open. One by one, Morning Star overcame them all, with his fire and his strength."
+  },
+  {
+   "type": "p",
+   "text": "At last he came to Evening Star's house in the west. Still she would not open her door. So Morning Star sang to her, and he showed her all the gifts he had brought, and at last she let him in, and they were married."
+  },
+  {
+   "type": "p",
+   "text": "Their child was a girl, the first person. Then the Sun and the Moon had a child too, a boy. The girl and the boy grew up and married, and from them came the people. And Evening Star gave them the gifts from her garden: the corn and the buffalo, so that they would always have food."
+  },
+  {
+   "type": "p",
+   "text": "And to this day, when the Pawnee see Morning Star rising in the east before the dawn, they remember how he travelled across the sky to bring life into the world."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Skidi Pawnee story of the beginning of the world, as Pawnee priests told it and as George A. Dorsey and James R. Murie wrote it down (1904). There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "pawnee-morning-star",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "livingTradition": "the Pawnee",
+ "wordCount": 329,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.0,
+  "avgSentenceWords": 14.7,
+  "band": "middle"
+ }
+}

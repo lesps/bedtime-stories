@@ -103,6 +103,20 @@ CULTURES = [
     ("african-american", "African American"),
     ("haitian", "Haitian"),
     ("afro-brazilian", "Afro-Brazilian"),
+    ("cherokee", "Cherokee"),
+    ("dakota", "Dakota"),
+    ("blackfoot", "Blackfoot"),
+    ("wabanaki", "Wabanaki"),
+    ("ojibwe", "Ojibwe"),
+    ("dine", "Diné (Navajo)"),
+    ("inuit", "Inuit"),
+    ("haudenosaunee", "Haudenosaunee"),
+    ("hopi", "Hopi"),
+    ("haida", "Haida"),
+    ("karuk", "Karuk"),
+    ("quileute", "Quileute"),
+    ("pawnee", "Pawnee"),
+    ("kiowa", "Kiowa"),
 ]
 
 THEMES = [
@@ -271,6 +285,17 @@ COLLECTION_CULTURE = {
     "jekyll-jamaica": "jamaican",
     "myths-african": "akan",
     "myths-african-diaspora": "jamaican",
+    "mooney-cherokee": "cherokee",
+    "zitkala-sa-legends": "dakota",
+    "eastman-wigwam": "dakota",
+    "grinnell-blackfoot": "blackfoot",
+    "leland-algonquin": "wabanaki",
+    "schoolcraft-hiawatha": "ojibwe",
+    "matthews-navaho": "dine",
+    "boas-central-eskimo": "inuit",
+    "hewitt-iroquoian": "haudenosaunee",
+    "voth-hopi": "hopi",
+    "myths-north-american": "cherokee",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -334,6 +359,18 @@ STORY_CULTURE = {
     "myths-african-diaspora--brer-rabbit-and-the-tar-baby": "african-american",
     "myths-african-diaspora--bouki-and-malice": "haitian",
     "myths-african-diaspora--yemanja-mother-of-the-sea": "afro-brazilian",
+    "myths-north-american--glooskap-and-the-great-bull-frog": "wabanaki",
+    "myths-north-american--mondawmin": "ojibwe",
+    "myths-north-american--the-boy-who-snared-the-sun": "ojibwe",
+    "myths-north-american--sedna-mother-of-the-sea": "inuit",
+    "myths-north-american--spider-woman-and-the-first-people": "hopi",
+    "myths-north-american--sky-woman": "haudenosaunee",
+    "myths-north-american--the-peacemaker": "haudenosaunee",
+    "myths-north-american--raven-steals-the-light": "haida",
+    "myths-north-american--coyote-steals-fire": "karuk",
+    "myths-north-american--thunderbird-and-whale": "quileute",
+    "myths-north-american--morning-star-and-evening-star": "pawnee",
+    "myths-north-american--the-seven-sisters-and-the-rock-tower": "kiowa",
 }
 
 # Myth collections: every story gets the gods-heroes theme.
@@ -1264,6 +1301,51 @@ for _sid, _o in {
     "myths-african-diaspora--bouki-and-malice": {"add": ["animals", "tricksters", "greed-pride", "fables"]},
     "myths-african-diaspora--brer-rabbit-and-the-tar-baby": {"add": ["fables"]},
     "myths-african-diaspora--yemanja-mother-of-the-sea": {"add": ["gods-heroes", "legends"], "remove": ["quests", "wishes"]},
+}.items():
+    OVERRIDES[_sid] = _o
+# North America. Originals share their retellings' themes. Stories sacred to living traditions
+# (Scarface, the Twins, Sedna, Sky Woman, the Hopi origin, the Peacemaker, Morning Star) never get
+# "magic" or "ghosts".
+NORTH_AMERICA = {
+    ("mooney-cherokee--how-the-world-was-made", "how-the-world-was-made"):
+        {"add": ["animals", "legends", "gods-heroes"], "remove": ["quests"]},
+    ("mooney-cherokee--the-first-fire", "the-first-fire"):
+        {"add": ["how-things-began", "underdogs", "legends"], "remove": ["quests"]},
+    ("mooney-cherokee--the-milky-way", "where-the-dog-ran"): {"add": ["how-things-began", "legends"]},
+    ("mooney-cherokee--why-the-possums-tail-is-bare", "why-the-possums-tail-is-bare"):
+        {"add": ["animals", "fables"], "remove": ["wishes"]},
+    ("mooney-cherokee--the-rabbit-and-the-tar-wolf", "the-rabbit-and-the-tar-wolf"):
+        {"add": ["tricksters", "fables"], "remove": ["gentle"]},
+    ("leland-algonquin--glooskap-and-the-great-bull-frog", "glooskap-and-the-great-bull-frog"):
+        {"add": ["how-things-began", "wishes", "legends", "gods-heroes"], "remove": ["quests"]},
+    ("schoolcraft-hiawatha--mondawmin-or-the-origin-of-corn", "mondawmin"):
+        {"add": ["how-things-began", "family", "legends", "magic"], "remove": ["ghosts"]},
+    ("schoolcraft-hiawatha--the-boy-who-snared-the-sun", "the-boy-who-snared-the-sun"):
+        {"add": ["animals", "underdogs", "how-things-began", "magic", "legends"]},
+    ("boas-central-eskimo--sedna-and-the-fulmar", "sedna-mother-of-the-sea"):
+        {"add": ["animals", "how-things-began", "gods-heroes", "legends"], "remove": ["tricksters", "greed-pride"]},
+    ("voth-hopi--the-origin-myth-of-the-hopi", "spider-woman-and-the-first-people"):
+        {"add": ["how-things-began", "gods-heroes", "legends"], "remove": ["quests"]},
+    ("hewitt-iroquoian--the-woman-who-fell-from-the-sky", "sky-woman"):
+        {"add": ["animals", "family", "how-things-began", "gods-heroes", "legends"], "remove": ["quests"]},
+}
+for (_orig, _retold), _o in NORTH_AMERICA.items():
+    OVERRIDES[_orig] = OVERRIDES[f"myths-north-american--{_retold}"] = _o
+for _sid, _o in {
+    "zitkala-sa-legends--iktomi-and-the-ducks": {"add": ["tricksters", "fables"], "remove": ["magic"]},
+    "zitkala-sa-legends--iktomis-blanket": {"add": ["tricksters", "greed-pride", "gods-heroes"], "remove": ["family", "ghosts"]},
+    "zitkala-sa-legends--iktomi-and-the-muskrat": {"add": ["animals", "tricksters", "greed-pride", "fables"], "remove": ["gentle"]},
+    "eastman-wigwam--the-buffalo-and-the-field-mouse": {"add": ["fables", "tricksters"]},
+    "grinnell-blackfoot--old-man-makes-the-world": {"add": ["how-things-began", "animals", "tricksters", "gods-heroes", "legends"], "remove": ["quests"]},
+    "grinnell-blackfoot--scarface": {"add": ["underdogs", "gods-heroes", "legends"]},
+    "leland-algonquin--glooskap-and-the-baby": {"add": ["family", "how-things-began", "gods-heroes", "gentle"], "remove": ["magic", "monsters", "ghosts"]},
+    "matthews-navaho--the-twins-go-to-the-house-of-the-sun": {"add": ["gods-heroes", "monsters", "legends"], "remove": ["tricksters"]},
+    "myths-north-american--the-peacemaker": {"add": ["kindness", "gods-heroes", "legends"]},
+    "myths-north-american--raven-steals-the-light": {"add": ["how-things-began", "magic", "gods-heroes"], "remove": ["quests"]},
+    "myths-north-american--coyote-steals-fire": {"add": ["tricksters", "how-things-began", "legends"]},
+    "myths-north-american--thunderbird-and-whale": {"add": ["gods-heroes"], "remove": ["ghosts"]},
+    "myths-north-american--morning-star-and-evening-star": {"add": ["how-things-began", "gods-heroes", "legends"], "remove": ["family"]},
+    "myths-north-american--the-seven-sisters-and-the-rock-tower": {"add": ["how-things-began", "magic", "legends"], "remove": ["monsters"]},
 }.items():
     OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---
