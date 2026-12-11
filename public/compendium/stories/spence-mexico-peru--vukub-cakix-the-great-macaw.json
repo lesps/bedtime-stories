@@ -1,0 +1,85 @@
+{
+ "id": "spence-mexico-peru--vukub-cakix-the-great-macaw",
+ "collectionId": "spence-mexico-peru",
+ "order": 2,
+ "title": "Vukub-Cakix, the Great Macaw",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Popol Vuh, the Council Book of the K'iche' Maya of Guatemala, was written down in the K'iche' language in the 1550s; this is Spence's retelling of it. Vukub-Cakix means Seven Macaw; Hun-Apu and Xbalanque are the Hero Twins."
+  },
+  {
+   "type": "p",
+   "text": "Ere the earth was quite recovered from the wrathful flood which had descended upon it there lived a being orgulous and full of pride, called Vukub-Cakix (Seven-times-the-colour-of-fire--the Kiche name for the great macaw bird). His teeth were of emerald, and other parts of him shone with the brilliance of gold and silver. In short, it is evident that he was a sun-and-moon god of prehistoric times. He boasted dreadfully, and his conduct so irritated the other gods that they resolved upon his destruction. His two sons, Zipacna and Cabrakan (Cockspur or Earth-heaper, and Earthquake), were earthquake-gods of the type of the Jötuns of Scandinavian myth or the Titans of Greek legend. These also were prideful and arrogant, and to cause their downfall the gods despatched the heavenly twins Hun-Apu and Xbalanque to earth, with instructions to chastise the trio."
+  },
+  {
+   "type": "p",
+   "text": "Vukub-Cakix prided himself upon his possession of the wonderful nanze-tree, the tapal, bearing a fruit round, yellow, and aromatic, upon which he breakfasted every morning. One morning he mounted to its summit, whence he could best espy the choicest fruits, when he was surprised and infuriated to observe that two strangers had arrived there before him, and had almost denuded the tree of its produce. On seeing Vukub, Hun-Apu raised a blow-pipe to his mouth and blew a dart at the giant. It struck him on the mouth, and he fell from the top of the tree to the ground. Hun-Apu leapt down upon Vukub and grappled with him, but the giant in terrible anger seized the god by the arm and wrenched it from the body. He then returned to his house, where he was met by his wife, Chimalmat, who inquired for what reason he roared with pain. In reply he pointed to his mouth, and so full of anger was he against Hun-Apu that he took the arm he had wrenched from him and hung it over a blazing fire. He then threw himself down to bemoan his injuries, consoling himself, however, with the idea that he had avenged himself upon the disturbers of his peace."
+  },
+  {
+   "type": "p",
+   "text": "Whilst Vukub-Cakix moaned and howled with the dreadful pain which he felt in his jaw and teeth (for the dart which had pierced him was probably poisoned) the arm of Hun-Apu hung over the fire, and was turned round and round and basted by Vukub's spouse, Chimalmat. The sun-god rained bitter imprecations upon the interlopers who had penetrated to his paradise and had caused him such woe, and he gave vent to dire threats of what would happen if he succeeded in getting them into his power."
+  },
+  {
+   "type": "p",
+   "text": "But Hun-Apu and Xbalanque were not minded that Vukub-Cakix should escape so easily, and the recovery of Hun-Apu's arm must be made at all hazards. So they went to consult two great and wise magicians, Xpiyacoc and Xmucane, in whom we see two of the original Kiche creative deities, who advised them to proceed with them in disguise to the dwelling of Vukub, if they wished to recover the lost arm. The old magicians resolved to disguise themselves as doctors, and dressed Hun-Apu and Xbalanque in other garments to represent their sons."
+  },
+  {
+   "type": "p",
+   "text": "Shortly they arrived at the mansion of Vukub, and while still some way off they could hear his groans and cries. Presenting themselves at the door, they accosted him. They told him that they had heard some one crying out in pain, and that as famous doctors they considered it their duty to ask who was suffering."
+  },
+  {
+   "type": "p",
+   "text": "Vukub appeared quite satisfied, but closely questioned the old wizards concerning the two young men who accompanied them."
+  },
+  {
+   "type": "p",
+   "text": "\"They are our sons,\" they replied."
+  },
+  {
+   "type": "p",
+   "text": "\"Good,\" said Vukub. \"Do you think you will be able to cure me?\""
+  },
+  {
+   "type": "p",
+   "text": "\"We have no doubt whatever upon that head,\" answered Xpiyacoc. \"You have sustained very bad injuries to your mouth and eyes.\""
+  },
+  {
+   "type": "p",
+   "text": "\"The demons who shot me with an arrow from their blow-pipe are the cause of my sufferings,\" said Vukub. \"If you are able to cure me I shall reward you richly.\""
+  },
+  {
+   "type": "p",
+   "text": "\"Your Highness has many bad teeth, which must be removed,\" said the wily old magician. \"Also the balls of your eyes appear to me to be diseased.\""
+  },
+  {
+   "type": "p",
+   "text": "Vukub appeared highly alarmed, but the magicians speedily reassured him."
+  },
+  {
+   "type": "p",
+   "text": "\"It is necessary,\" said Xpiyacoc, \"that we remove your teeth, but we will take care to replace them with grains of maize, which you will find much more agreeable in every way.\""
+  },
+  {
+   "type": "p",
+   "text": "The unsuspicious giant agreed to the operation, and very quickly Xpiyacoc, with the help of Xmucane, removed his teeth of emerald, and replaced them by grains of white maize. A change quickly came over the Titan. His brilliancy speedily vanished, and when they removed the balls of his eyes he sank into insensibility and died."
+  },
+  {
+   "type": "p",
+   "text": "All this time the wife of Vukub was turning Hun-Apu's arm over the fire, but Hun-Apu snatched the limb from above the brazier, and with the help of the magicians replaced it upon his shoulder. The discomfiture of Vukub was then complete. The party left his dwelling feeling that their mission had been accomplished."
+  }
+ ],
+ "workId": "kiche-seven-macaw",
+ "wordCount": 890,
+ "readingMinutes": 5,
+ "readingLevel": {
+  "fkGrade": 9.2,
+  "avgSentenceWords": 22.0,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-mesoamerican--vukub-cakix-the-proud-macaw"
+}

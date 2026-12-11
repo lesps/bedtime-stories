@@ -1,0 +1,62 @@
+{
+ "id": "myths-south-american--the-guarana-eyes",
+ "collectionId": "myths-south-american",
+ "order": 6,
+ "title": "The Eyes of the Guaraná",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, among the Sateré-Mawé, there lived a husband and wife who wanted a child very much. They asked Tupana, the good creator, to send them one. Tupana heard them, and gave them a son."
+  },
+  {
+   "type": "p",
+   "text": "The boy grew up kind, strong and happy, and everyone in the village loved him. Whenever he was near, things went well. The fruit trees gave plenty of fruit, and no one was ever sad for long."
+  },
+  {
+   "type": "p",
+   "text": "But Jurupari, the spirit of darkness, was jealous of the boy, and of how happy he made everyone."
+  },
+  {
+   "type": "p",
+   "text": "One day the boy went alone into the forest to pick fruit. Jurupari was waiting for him, in the shape of a snake. And the boy never came home."
+  },
+  {
+   "type": "p",
+   "text": "When the people found him, they cried and cried. The whole village was full of sorrow."
+  },
+  {
+   "type": "p",
+   "text": "Then there was a flash of lightning, and a roll of thunder, and Tupana spoke to the boy's mother. \"Do not cry,\" he said. \"Take the boy's eyes, and plant them in the earth. From them will grow a plant that will give strength and health to your people, and you will always remember your son.\""
+  },
+  {
+   "type": "p",
+   "text": "So his mother did as Tupana told her. She planted his eyes in the ground, and watered them with her tears."
+  },
+  {
+   "type": "p",
+   "text": "And from that place grew a new plant that no one had ever seen before: the guaraná. Its round red fruits split open to show a black seed in a white skin, and every one of them looks like a shining eye."
+  },
+  {
+   "type": "p",
+   "text": "That is how the boy's eyes still look out at his people from the guaraná vines. And when the Sateré-Mawé grow the guaraná and make a drink from its seeds, it gives them strength, and they remember the boy whom everyone loved."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Sateré-Mawé story of how the guaraná plant came to be, as it is told along the Amazon. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "satere-mawe-guarana",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 335,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.2,
+  "avgSentenceWords": 13.5,
+  "band": "middle"
+ }
+}

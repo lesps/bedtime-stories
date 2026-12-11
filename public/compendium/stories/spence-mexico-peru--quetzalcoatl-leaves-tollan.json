@@ -1,0 +1,77 @@
+{
+ "id": "spence-mexico-peru--quetzalcoatl-leaves-tollan",
+ "collectionId": "spence-mexico-peru",
+ "order": 7,
+ "title": "Quetzalcoatl Leaves Tollan",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Quetzalcoatl, the feathered serpent, was the god-king of the Toltecs in their city of Tollan (Tula), long before the Mexica came, and Tezcatlipoca, the smoking mirror, was his rival. Spence follows the Spanish friar Bernardino de Sahagún, who wrote down what the Mexica told him; the other tricks Tezcatlipoca played on the Toltecs, which come in between, are left out. Pulque is a drink made from the maguey plant."
+  },
+  {
+   "type": "p",
+   "text": "In the days of Quetzalcoatl there was abundance of everything necessary for subsistence. The maize was plentiful, the calabashes were as thick as one's arm, and cotton grew in all colours without having to be dyed. A variety of birds of rich plumage filled the air with their songs, and gold, silver, and precious stones were abundant. In the reign of Quetzalcoatl there was peace and plenty for all men."
+  },
+  {
+   "type": "p",
+   "text": "But this blissful state was too fortunate, too happy to endure. Envious of the calm enjoyment of the god and his people the Toltecs, three wicked \"necromancers\" plotted their downfall. The reference is of course to the gods of the invading Nahua tribes, the deities Huitzilopochtli, Titlacahuan or Tezcatlipoca, and Tlacahuepan. These laid evil enchantments upon the city of Tollan, and Tezcatlipoca in particular took the lead in these envious conspiracies. Disguised as an aged man with white hair, he presented himself at the palace of Quetzalcoatl, where he said to the pages-in-waiting: \"Pray present me to your master the king. I desire to speak with him.\""
+  },
+  {
+   "type": "p",
+   "text": "The pages advised him to retire, as Quetzalcoatl was indisposed and could see no one. He requested them, however, to tell the god that he was waiting outside. They did so, and procured his admittance."
+  },
+  {
+   "type": "p",
+   "text": "On entering the chamber of Quetzalcoatl the wily Tezcatlipoca simulated much sympathy with the suffering god-king. \"How are you, my son?\" he asked. \"I have brought you a drug which you should drink, and which will put an end to the course of your malady.\""
+  },
+  {
+   "type": "p",
+   "text": "\"You are welcome, old man,\" replied Quetzalcoatl. \"I have known for many days that you would come. I am exceedingly indisposed. The malady affects my entire system, and I can use neither my hands nor feet.\""
+  },
+  {
+   "type": "p",
+   "text": "Tezcatlipoca assured him that if he partook of the medicine which he had brought him he would immediately experience a great improvement in health. Quetzalcoatl drank the potion, and at once felt much revived. The cunning Tezcatlipoca pressed another and still another cup of the potion upon him, and as it was nothing but pulque, the wine of the country, he speedily became intoxicated, and was as wax in the hands of his adversary."
+  },
+  {
+   "type": "p",
+   "text": "The Toltecs were so tormented by the enchantments of Tezcatlipoca that it was soon apparent to them that their fortunes were on the wane and that the end of their empire was at hand. Quetzalcoatl, chagrined at the turn things had taken, resolved to quit Tollan and go to the country of Tlapallan, whence he had come on his civilising mission to Mexico. He burned all the houses which he had built, and buried his treasure of gold and precious stones in the deep valleys between the mountains. He changed the cacao-trees into mezquites, and he ordered all the birds of rich plumage and song to quit the valley of Anahuac and to follow him to a distance of more than a hundred leagues. On the road from Tollan he discovered a great tree at a point called Quauhtitlan. There he rested, and requested his pages to hand him a mirror. Regarding himself in the polished surface, he exclaimed, \"I am old,\" and from that circumstance the spot was named Huehuequauhtitlan (Old Quauhtitlan). Proceeding on his way accompanied by musicians who played the flute, he walked until fatigue arrested his steps, and he seated himself upon a stone, on which he left the imprint of his hands. This place is called Temacpalco (The Impress of the Hands). At Coaapan he was met by the Nahua gods, who were inimical to him and to the Toltecs."
+  },
+  {
+   "type": "p",
+   "text": "\"Where do you go?\" they asked him. \"Why do you leave your capital?\""
+  },
+  {
+   "type": "p",
+   "text": "\"I go to Tlapallan,\" replied Quetzalcoatl, \"whence I came.\""
+  },
+  {
+   "type": "p",
+   "text": "\"For what reason?\" persisted the enchanters."
+  },
+  {
+   "type": "p",
+   "text": "\"My father the Sun has called me thence,\" replied Quetzalcoatl."
+  },
+  {
+   "type": "p",
+   "text": "\"Go, then, happily,\" they said, \"but leave us the secret of your art, the secret of founding in silver, of working in precious stones and woods, of painting, and of feather-working, and other matters.\""
+  },
+  {
+   "type": "p",
+   "text": "But Quetzalcoatl refused, and cast all his treasures into the fountain of Cozcaapa (Water of Precious Stones). At Cochtan he was met by another enchanter, who asked him whither he was bound, and on learning his destination proffered him a draught of wine. On tasting the vintage Quetzalcoatl was overcome with sleep. Continuing his journey in the morning, the god passed between a volcano and the Sierra Nevada (Mountain of Snow), where all the pages who accompanied him died of cold. He regretted this misfortune exceedingly, and wept, lamenting their fate with most bitter tears and mournful songs. On reaching the summit of Mount Poyauhtecatl he slid to the base. Arriving at the sea-shore, he embarked upon a raft of serpents, and was wafted away toward the land of Tlapallan."
+  }
+ ],
+ "workId": "mexica-quetzalcoatl-tollan",
+ "wordCount": 873,
+ "readingMinutes": 5,
+ "readingLevel": {
+  "fkGrade": 8.0,
+  "avgSentenceWords": 16.5,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-mesoamerican--quetzalcoatl-leaves-tollan"
+}

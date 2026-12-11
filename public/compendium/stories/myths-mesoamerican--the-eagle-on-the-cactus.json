@@ -1,0 +1,51 @@
+{
+ "id": "myths-mesoamerican--the-eagle-on-the-cactus",
+ "collectionId": "myths-mesoamerican",
+ "order": 11,
+ "title": "The Eagle on the Cactus",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "The Mexica were once wanderers, with no city of their own. They had traveled a long way, led by Huitzilopochtli, who was their chief and who later became their god. There are several stories of how they chose the place where they built their great city."
+  },
+  {
+   "type": "p",
+   "text": "The best-loved story tells how one morning they saw a huge, splendid eagle perched on a cactus. It held a great snake in its claws, and it was spreading its wings to catch the rays of the rising sun."
+  },
+  {
+   "type": "p",
+   "text": "The wise men of the people said that this was a good sign. They told the leaders to settle right there. So the people did as the gods seemed to be telling them. They drove wooden posts into the marshy ground, and began to build the great city of Mexico."
+  },
+  {
+   "type": "p",
+   "text": "Another telling of the story adds more. In the year 1325, it says, the Mexica took shelter on an island among the marshes of Lake Texcoco. On the island was a stone, and a nopal cactus had grown out of a crack in the stone, where earth had gathered. It was on this cactus that the eagle landed, holding the snake in its claws."
+  },
+  {
+   "type": "p",
+   "text": "The people saw that this was a good sign. Then a high priest felt a strange urge that he could not explain, and he dived into a pool nearby. At the bottom he found himself face to face with Tlaloc, the god of the waters. Tlaloc spoke with him, and gave him permission to build a city there."
+  },
+  {
+   "type": "p",
+   "text": "And from those small beginnings grew the great city of Mexico-Tenochtitlan."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Lewis Spence's “The Founding of Mexico” in The Myths of Mexico and Peru (1913). The original is listed under Other versions. A Mexica (Aztec) story of how their city, Tenochtitlan, was founded, where Mexico City is now. Huitzilopochtli was their god of the sun and of war, and Tlaloc was the god of rain and water. A nopal is a prickly pear cactus. The eagle on the cactus is on the flag of Mexico today."
+  }
+ ],
+ "workId": "mexica-tenochtitlan",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "spence-mexico-peru--the-founding-of-mexico",
+ "wordCount": 347,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.5,
+  "avgSentenceWords": 14.9,
+  "band": "middle"
+ }
+}

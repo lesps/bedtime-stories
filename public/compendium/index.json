@@ -1860,6 +1860,90 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 17
+  },
+  {
+   "id": "spence-mexico-peru",
+   "title": "The Myths of Mexico and Peru",
+   "author": "Lewis Spence",
+   "contributor": null,
+   "firstPublished": 1913,
+   "source": "https://www.gutenberg.org/ebooks/53080",
+   "originalLanguage": "nah",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 10
+  },
+  {
+   "id": "alexander-latin-american",
+   "title": "Latin-American Mythology",
+   "author": "Hartley Burr Alexander",
+   "contributor": null,
+   "firstPublished": 1920,
+   "source": "https://www.gutenberg.org/ebooks/58359",
+   "originalLanguage": "es",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 6
+  },
+  {
+   "id": "avila-huarochiri",
+   "title": "The Errors, False Gods and Superstitions of the Indians of Huarochirí",
+   "author": "Francisco de Ávila",
+   "contributor": "Translated by Clements R. Markham",
+   "firstPublished": 1873,
+   "source": "https://sacred-texts.com/nam/inca/rly/rly3.htm",
+   "originalLanguage": "es",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 2
+  },
+  {
+   "id": "sarmiento-incas",
+   "title": "History of the Incas",
+   "author": "Pedro Sarmiento de Gamboa",
+   "contributor": "Translated by Clements R. Markham",
+   "firstPublished": 1907,
+   "source": "https://sacred-texts.com/nam/inca/inca01.htm",
+   "originalLanguage": "es",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "myths-mesoamerican",
+   "title": "Mesoamerican Myths, Simply Told",
+   "author": "Traditional (Maya and Mexica)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 12
+  },
+  {
+   "id": "myths-andean",
+   "title": "Andean Myths, Simply Told",
+   "author": "Traditional (Inca and Andean)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 5
+  },
+  {
+   "id": "myths-south-american",
+   "title": "Caribbean and South American Myths, Simply Told",
+   "author": "Traditional (Taíno and South American)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 9
   }
  ],
  "stories": [
@@ -22628,6 +22712,813 @@
    "readingLevel": {
     "fkGrade": 3.7,
     "avgSentenceWords": 13.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "spence-mexico-peru--the-people-of-wood",
+   "collectionId": "spence-mexico-peru",
+   "order": 1,
+   "title": "The People of Wood",
+   "wordCount": 489,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-wooden-people",
+   "readingLevel": {
+    "fkGrade": 7.6,
+    "avgSentenceWords": 18.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--the-people-of-wood"
+  },
+  {
+   "id": "spence-mexico-peru--vukub-cakix-the-great-macaw",
+   "collectionId": "spence-mexico-peru",
+   "order": 2,
+   "title": "Vukub-Cakix, the Great Macaw",
+   "wordCount": 890,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-seven-macaw",
+   "readingLevel": {
+    "fkGrade": 9.2,
+    "avgSentenceWords": 22.0,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--vukub-cakix-the-proud-macaw"
+  },
+  {
+   "id": "spence-mexico-peru--the-earth-giants",
+   "collectionId": "spence-mexico-peru",
+   "order": 3,
+   "title": "The Earth-Giants",
+   "wordCount": 1776,
+   "readingMinutes": 10,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-earth-giants",
+   "readingLevel": {
+    "fkGrade": 5.7,
+    "avgSentenceWords": 14.9,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "spence-mexico-peru--the-ball-game-and-the-princess-of-xibalba",
+   "collectionId": "spence-mexico-peru",
+   "order": 4,
+   "title": "The Ball Game and the Princess of Xibalba",
+   "wordCount": 701,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-xquiq",
+   "readingLevel": {
+    "fkGrade": 12.9,
+    "avgSentenceWords": 30.2,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--the-princess-of-xibalba"
+  },
+  {
+   "id": "spence-mexico-peru--the-hero-twins-in-xibalba",
+   "collectionId": "spence-mexico-peru",
+   "order": 5,
+   "title": "The Hero Twins in Xibalba",
+   "wordCount": 1417,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-xibalba",
+   "readingLevel": {
+    "fkGrade": 11.2,
+    "avgSentenceWords": 26.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--the-hero-twins-in-xibalba"
+  },
+  {
+   "id": "spence-mexico-peru--the-people-of-maize-and-the-first-sunrise",
+   "collectionId": "spence-mexico-peru",
+   "order": 6,
+   "title": "The People of Maize and the First Sunrise",
+   "wordCount": 712,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-maize-people",
+   "readingLevel": {
+    "fkGrade": 9.7,
+    "avgSentenceWords": 22.8,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--the-people-of-maize"
+  },
+  {
+   "id": "spence-mexico-peru--quetzalcoatl-leaves-tollan",
+   "collectionId": "spence-mexico-peru",
+   "order": 7,
+   "title": "Quetzalcoatl Leaves Tollan",
+   "wordCount": 873,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-quetzalcoatl-tollan",
+   "readingLevel": {
+    "fkGrade": 8.0,
+    "avgSentenceWords": 16.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--quetzalcoatl-leaves-tollan"
+  },
+  {
+   "id": "spence-mexico-peru--the-founding-of-mexico",
+   "collectionId": "spence-mexico-peru",
+   "order": 8,
+   "title": "The Founding of Mexico",
+   "wordCount": 345,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-tenochtitlan",
+   "readingLevel": {
+    "fkGrade": 17.0,
+    "avgSentenceWords": 39.1,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--the-eagle-on-the-cactus"
+  },
+  {
+   "id": "spence-mexico-peru--the-birth-of-huitzilopochtli",
+   "collectionId": "spence-mexico-peru",
+   "order": 9,
+   "title": "The Birth of Huitzilopochtli",
+   "wordCount": 582,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "mexica-huitzilopochtli",
+   "readingLevel": {
+    "fkGrade": 9.2,
+    "avgSentenceWords": 18.2,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--the-birth-of-huitzilopochtli"
+  },
+  {
+   "id": "spence-mexico-peru--the-coming-of-manco-ccapac",
+   "collectionId": "spence-mexico-peru",
+   "order": 10,
+   "title": "The Coming of Manco Ccapac",
+   "wordCount": 241,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "inca-manco-capac",
+   "readingLevel": {
+    "fkGrade": 11.8,
+    "avgSentenceWords": 23.7,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-andean--manco-capac-and-the-golden-wedge"
+  },
+  {
+   "id": "alexander-latin-american--the-caves-the-gourd-and-the-sea",
+   "collectionId": "alexander-latin-american",
+   "order": 1,
+   "title": "The Caves, the Gourd and the Sea",
+   "wordCount": 484,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "taino-origins",
+   "readingLevel": {
+    "fkGrade": 14.8,
+    "avgSentenceWords": 36.1,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-south-american--the-caves-the-gourd-and-the-sea"
+  },
+  {
+   "id": "alexander-latin-american--the-fifth-sun",
+   "collectionId": "alexander-latin-american",
+   "order": 2,
+   "title": "The Fifth Sun",
+   "wordCount": 319,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-fifth-sun",
+   "readingLevel": {
+    "fkGrade": 11.1,
+    "avgSentenceWords": 24.0,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--the-fifth-sun"
+  },
+  {
+   "id": "alexander-latin-american--the-bones-from-the-underworld",
+   "collectionId": "alexander-latin-american",
+   "order": 3,
+   "title": "The Bones from the Underworld",
+   "wordCount": 293,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-bones",
+   "readingLevel": {
+    "fkGrade": 12.9,
+    "avgSentenceWords": 31.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-mesoamerican--the-bones-from-the-underworld"
+  },
+  {
+   "id": "alexander-latin-american--sigu-and-the-tree-of-all-fruits",
+   "collectionId": "alexander-latin-american",
+   "order": 4,
+   "title": "Sigu and the Tree of All Fruits",
+   "wordCount": 507,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "akawaio-tree",
+   "readingLevel": {
+    "fkGrade": 15.3,
+    "avgSentenceWords": 35.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-south-american--sigu-and-the-tree-of-all-fruits"
+  },
+  {
+   "id": "alexander-latin-american--mani-and-the-manioc",
+   "collectionId": "alexander-latin-american",
+   "order": 5,
+   "title": "Mani and the Manioc",
+   "wordCount": 150,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tupi-mani",
+   "readingLevel": {
+    "fkGrade": 15.1,
+    "avgSentenceWords": 39.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-south-american--mani-and-the-manioc"
+  },
+  {
+   "id": "alexander-latin-american--the-sun-the-moon-and-the-amazon",
+   "collectionId": "alexander-latin-american",
+   "order": 6,
+   "title": "The Sun, the Moon and the Amazon",
+   "wordCount": 143,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tupi-sun-moon-amazon",
+   "readingLevel": {
+    "fkGrade": 10.5,
+    "avgSentenceWords": 29.8,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-south-american--the-sun-the-moon-and-the-amazon"
+  },
+  {
+   "id": "avila-huarochiri--coniraya-and-cavillaca",
+   "collectionId": "avila-huarochiri",
+   "order": 1,
+   "title": "Coniraya and Cavillaca",
+   "wordCount": 2079,
+   "readingMinutes": 12,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "huarochiri-coniraya",
+   "readingLevel": {
+    "fkGrade": 13.1,
+    "avgSentenceWords": 33.7,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-andean--coniraya-and-cavillaca"
+  },
+  {
+   "id": "avila-huarochiri--the-llama-who-warned-of-the-flood",
+   "collectionId": "avila-huarochiri",
+   "order": 2,
+   "title": "The Llama Who Warned of the Flood",
+   "wordCount": 381,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "huarochiri-flood",
+   "readingLevel": {
+    "fkGrade": 11.5,
+    "avgSentenceWords": 29.7,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-andean--the-llama-who-warned-of-the-flood"
+  },
+  {
+   "id": "sarmiento-incas--viracocha-makes-the-world",
+   "collectionId": "sarmiento-incas",
+   "order": 1,
+   "title": "Viracocha Makes the World",
+   "wordCount": 1407,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "inca-viracocha",
+   "readingLevel": {
+    "fkGrade": 9.8,
+    "avgSentenceWords": 24.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-andean--viracocha-makes-the-world"
+  },
+  {
+   "id": "myths-mesoamerican--the-people-of-wood",
+   "collectionId": "myths-mesoamerican",
+   "order": 1,
+   "title": "The People of Wood",
+   "wordCount": 425,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-wooden-people",
+   "readingLevel": {
+    "fkGrade": 4.2,
+    "avgSentenceWords": 12.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "spence-mexico-peru--the-people-of-wood"
+  },
+  {
+   "id": "myths-mesoamerican--the-people-of-maize",
+   "collectionId": "myths-mesoamerican",
+   "order": 2,
+   "title": "The People of Maize and the First Sunrise",
+   "wordCount": 605,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-maize-people",
+   "readingLevel": {
+    "fkGrade": 5.4,
+    "avgSentenceWords": 15.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "spence-mexico-peru--the-people-of-maize-and-the-first-sunrise"
+  },
+  {
+   "id": "myths-mesoamerican--vukub-cakix-the-proud-macaw",
+   "collectionId": "myths-mesoamerican",
+   "order": 3,
+   "title": "Vukub-Cakix, the Proud Macaw",
+   "wordCount": 715,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-seven-macaw",
+   "readingLevel": {
+    "fkGrade": 3.5,
+    "avgSentenceWords": 13.2,
+    "band": "early"
+   },
+   "adaptedFrom": "spence-mexico-peru--vukub-cakix-the-great-macaw"
+  },
+  {
+   "id": "myths-mesoamerican--the-princess-of-xibalba",
+   "collectionId": "myths-mesoamerican",
+   "order": 4,
+   "title": "The Ball Game and the Princess of Xibalba",
+   "wordCount": 622,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-xquiq",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 15.5,
+    "band": "middle"
+   },
+   "adaptedFrom": "spence-mexico-peru--the-ball-game-and-the-princess-of-xibalba"
+  },
+  {
+   "id": "myths-mesoamerican--the-hero-twins-in-xibalba",
+   "collectionId": "myths-mesoamerican",
+   "order": 5,
+   "title": "The Hero Twins in Xibalba",
+   "wordCount": 1289,
+   "readingMinutes": 7,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiche-xibalba",
+   "readingLevel": {
+    "fkGrade": 4.6,
+    "avgSentenceWords": 14.9,
+    "band": "middle"
+   },
+   "adaptedFrom": "spence-mexico-peru--the-hero-twins-in-xibalba"
+  },
+  {
+   "id": "myths-mesoamerican--the-fifth-sun",
+   "collectionId": "myths-mesoamerican",
+   "order": 6,
+   "title": "The Fifth Sun",
+   "wordCount": 445,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-fifth-sun",
+   "readingLevel": {
+    "fkGrade": 3.5,
+    "avgSentenceWords": 12.7,
+    "band": "early"
+   },
+   "adaptedFrom": "alexander-latin-american--the-fifth-sun"
+  },
+  {
+   "id": "myths-mesoamerican--the-bones-from-the-underworld",
+   "collectionId": "myths-mesoamerican",
+   "order": 7,
+   "title": "The Bones from the Underworld",
+   "wordCount": 359,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-bones",
+   "readingLevel": {
+    "fkGrade": 4.4,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "alexander-latin-american--the-bones-from-the-underworld"
+  },
+  {
+   "id": "myths-mesoamerican--quetzalcoatl-and-the-mountain-of-food",
+   "collectionId": "myths-mesoamerican",
+   "order": 8,
+   "title": "Quetzalcoatl and the Mountain of Food",
+   "wordCount": 407,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-mountain-of-food",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 13.3,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-mesoamerican--quetzalcoatl-leaves-tollan",
+   "collectionId": "myths-mesoamerican",
+   "order": 9,
+   "title": "Quetzalcoatl Leaves Tollan",
+   "wordCount": 842,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-quetzalcoatl-tollan",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 13.0,
+    "band": "middle"
+   },
+   "adaptedFrom": "spence-mexico-peru--quetzalcoatl-leaves-tollan"
+  },
+  {
+   "id": "myths-mesoamerican--the-birth-of-huitzilopochtli",
+   "collectionId": "myths-mesoamerican",
+   "order": 10,
+   "title": "The Birth of Huitzilopochtli",
+   "wordCount": 521,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-huitzilopochtli",
+   "readingLevel": {
+    "fkGrade": 5.6,
+    "avgSentenceWords": 12.7,
+    "band": "middle"
+   },
+   "adaptedFrom": "spence-mexico-peru--the-birth-of-huitzilopochtli"
+  },
+  {
+   "id": "myths-mesoamerican--the-eagle-on-the-cactus",
+   "collectionId": "myths-mesoamerican",
+   "order": 11,
+   "title": "The Eagle on the Cactus",
+   "wordCount": 347,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexica-tenochtitlan",
+   "readingLevel": {
+    "fkGrade": 5.5,
+    "avgSentenceWords": 14.9,
+    "band": "middle"
+   },
+   "adaptedFrom": "spence-mexico-peru--the-founding-of-mexico"
+  },
+  {
+   "id": "myths-mesoamerican--the-volcanoes",
+   "collectionId": "myths-mesoamerican",
+   "order": 12,
+   "title": "The Smoking Mountain and the Sleeping Woman",
+   "wordCount": 378,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mexican-popocatepetl",
+   "readingLevel": {
+    "fkGrade": 4.8,
+    "avgSentenceWords": 13.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-andean--viracocha-makes-the-world",
+   "collectionId": "myths-andean",
+   "order": 1,
+   "title": "Viracocha Makes the World",
+   "wordCount": 1172,
+   "readingMinutes": 7,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "inca-viracocha",
+   "readingLevel": {
+    "fkGrade": 5.2,
+    "avgSentenceWords": 14.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "sarmiento-incas--viracocha-makes-the-world"
+  },
+  {
+   "id": "myths-andean--manco-capac-and-the-golden-wedge",
+   "collectionId": "myths-andean",
+   "order": 2,
+   "title": "Manco Cápac and the Golden Wedge",
+   "wordCount": 289,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "inca-manco-capac",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "spence-mexico-peru--the-coming-of-manco-ccapac"
+  },
+  {
+   "id": "myths-andean--coniraya-and-cavillaca",
+   "collectionId": "myths-andean",
+   "order": 3,
+   "title": "Coniraya and Cavillaca",
+   "wordCount": 1497,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "huarochiri-coniraya",
+   "readingLevel": {
+    "fkGrade": 4.5,
+    "avgSentenceWords": 13.0,
+    "band": "middle"
+   },
+   "adaptedFrom": "avila-huarochiri--coniraya-and-cavillaca"
+  },
+  {
+   "id": "myths-andean--the-llama-who-warned-of-the-flood",
+   "collectionId": "myths-andean",
+   "order": 4,
+   "title": "The Llama Who Warned of the Flood",
+   "wordCount": 409,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "huarochiri-flood",
+   "readingLevel": {
+    "fkGrade": 3.3,
+    "avgSentenceWords": 11.4,
+    "band": "early"
+   },
+   "adaptedFrom": "avila-huarochiri--the-llama-who-warned-of-the-flood"
+  },
+  {
+   "id": "myths-andean--pachamama",
+   "collectionId": "myths-andean",
+   "order": 5,
+   "title": "Pachamama, Mother Earth",
+   "wordCount": 327,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "andean-pachamama",
+   "readingLevel": {
+    "fkGrade": 5.0,
+    "avgSentenceWords": 13.8,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-south-american--the-caves-the-gourd-and-the-sea",
+   "collectionId": "myths-south-american",
+   "order": 1,
+   "title": "The Caves, the Gourd and the Sea",
+   "wordCount": 482,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "taino-origins",
+   "readingLevel": {
+    "fkGrade": 4.2,
+    "avgSentenceWords": 14.1,
+    "band": "middle"
+   },
+   "adaptedFrom": "alexander-latin-american--the-caves-the-gourd-and-the-sea"
+  },
+  {
+   "id": "myths-south-american--sigu-and-the-tree-of-all-fruits",
+   "collectionId": "myths-south-american",
+   "order": 2,
+   "title": "Sigu and the Tree of All Fruits",
+   "wordCount": 578,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "akawaio-tree",
+   "readingLevel": {
+    "fkGrade": 5.5,
+    "avgSentenceWords": 14.3,
+    "band": "middle"
+   },
+   "adaptedFrom": "alexander-latin-american--sigu-and-the-tree-of-all-fruits"
+  },
+  {
+   "id": "myths-south-american--mani-and-the-manioc",
+   "collectionId": "myths-south-american",
+   "order": 3,
+   "title": "Mani and the Manioc",
+   "wordCount": 264,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tupi-mani",
+   "readingLevel": {
+    "fkGrade": 3.3,
+    "avgSentenceWords": 12.1,
+    "band": "early"
+   },
+   "adaptedFrom": "alexander-latin-american--mani-and-the-manioc"
+  },
+  {
+   "id": "myths-south-american--the-sun-the-moon-and-the-amazon",
+   "collectionId": "myths-south-american",
+   "order": 4,
+   "title": "The Sun, the Moon and the Amazon",
+   "wordCount": 222,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tupi-sun-moon-amazon",
+   "readingLevel": {
+    "fkGrade": 3.5,
+    "avgSentenceWords": 14.5,
+    "band": "middle"
+   },
+   "adaptedFrom": "alexander-latin-american--the-sun-the-moon-and-the-amazon"
+  },
+  {
+   "id": "myths-south-american--how-night-came",
+   "collectionId": "myths-south-american",
+   "order": 5,
+   "title": "How Night Came Out of the Tucumã Nut",
+   "wordCount": 467,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tupi-night-tucuma",
+   "readingLevel": {
+    "fkGrade": 3.9,
+    "avgSentenceWords": 12.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-south-american--the-guarana-eyes",
+   "collectionId": "myths-south-american",
+   "order": 6,
+   "title": "The Eyes of the Guaraná",
+   "wordCount": 335,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "satere-mawe-guarana",
+   "readingLevel": {
+    "fkGrade": 4.2,
+    "avgSentenceWords": 13.5,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-south-american--the-curupira",
+   "collectionId": "myths-south-american",
+   "order": 7,
+   "title": "The Curupira, Guardian of the Forest",
+   "wordCount": 462,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tupi-curupira",
+   "readingLevel": {
+    "fkGrade": 5.6,
+    "avgSentenceWords": 13.8,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-south-american--trentren-and-caicai",
+   "collectionId": "myths-south-american",
+   "order": 8,
+   "title": "Trentren Vilu and Caicai Vilu",
+   "wordCount": 342,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "mapuche-trentren-caicai",
+   "readingLevel": {
+    "fkGrade": 5.0,
+    "avgSentenceWords": 14.4,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-south-american--the-iara",
+   "collectionId": "myths-south-american",
+   "order": 9,
+   "title": "The Iara of the River",
+   "wordCount": 411,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tupi-iara",
+   "readingLevel": {
+    "fkGrade": 5.4,
+    "avgSentenceWords": 12.7,
     "band": "middle"
    }
   }

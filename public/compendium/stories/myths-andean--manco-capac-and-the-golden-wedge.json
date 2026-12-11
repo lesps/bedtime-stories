@@ -1,0 +1,55 @@
+{
+ "id": "myths-andean--manco-capac-and-the-golden-wedge",
+ "collectionId": "myths-andean",
+ "order": 2,
+ "title": "Manco Cápac and the Golden Wedge",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, the Sun, the giver of life, looked down on the earth, and he was sad at what he saw. The people seemed to care for nothing but fighting and feasting."
+  },
+  {
+   "type": "p",
+   "text": "So the Sun sent his son, Manco Cápac, and his daughter, Mama Ocllo, down to the earth. Manco Cápac and Mama Ocllo were brother and sister, and husband and wife. Their task was to teach the people how to live well together."
+  },
+  {
+   "type": "p",
+   "text": "The two children of the Sun came down to earth near Lake Titicaca. The Sun gave them a wedge of gold. \"Wherever this golden wedge sinks into the ground,\" he told them, \"that is where you must begin your work.\""
+  },
+  {
+   "type": "p",
+   "text": "So they set off, and at last they came to Cuzco. And there the golden wedge sank into the earth, and disappeared."
+  },
+  {
+   "type": "p",
+   "text": "The name Cuzco means the Navel, the very middle of the world."
+  },
+  {
+   "type": "p",
+   "text": "There Manco Cápac and Mama Ocllo made their camp, and gathered the people of the country around them. Manco Cápac taught the men how to farm. Mama Ocllo taught the women how to spin and how to weave. Great numbers of people came to live near Cuzco, and they began to build a city."
+  },
+  {
+   "type": "p",
+   "text": "Under the kind rule of the two children of the Sun, the land of Peru had plenty of every good thing."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Lewis Spence's “The Coming of Manco Ccapac” in The Myths of Mexico and Peru (1913). The original is listed under Other versions. An Inca story. Manco Cápac (Manco Ccapac) was the first Inca, and Mama Ocllo (Mama Oullo Huaca) was his sister and his wife. Lake Titicaca is high in the Andes, between Peru and Bolivia, and Cuzco was the Inca capital."
+  }
+ ],
+ "workId": "inca-manco-capac",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "spence-mexico-peru--the-coming-of-manco-ccapac",
+ "wordCount": 289,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.1,
+  "avgSentenceWords": 14.2,
+  "band": "middle"
+ }
+}

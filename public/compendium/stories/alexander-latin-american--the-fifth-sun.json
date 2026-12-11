@@ -1,0 +1,29 @@
+{
+ "id": "alexander-latin-american--the-fifth-sun",
+ "collectionId": "alexander-latin-american",
+ "order": 2,
+ "title": "The Fifth Sun",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Mexica (Aztecs) built their capital, Tenochtitlan, where Mexico City is now. Teotihuacan, the City of the Gods, is the great ruined city of pyramids near Mexico City. Quetzalcoatl is the feathered serpent, here the god of the wind; the Mexica said that the world had had four suns before this one. Alexander follows the friar Bernardino de Sahagún."
+  },
+  {
+   "type": "p",
+   "text": "According to Sahagun's fragmentary accounts, the gods were gathered from time immemorial in a place called Teotiuacan. They asked: \"Who shall govern and direct the world? Who will be Sun?\" Tecuciztecatl (\"Cockle-Shell House\") and the pox-afflicted Nanauatzin volunteered. They were dressed in ceremonial garments and fasted for four days; and then the gods ranged themselves about a sacrificial fire, which the candidates were asked to enter. Tecuciztecatl recoiled from the intense heat until encouraged by the example of Nanauatzin, who plunged into it; and because of this Nanauatzin became the Sun, while Tecuciztecatl assumed second place as Moon. The gods now ranged themselves to await the appearance of the Sun, but not knowing where to expect it, and gazing in various directions, some of them, including Quetzalcoatl, turned their faces toward the east, where the Sun finally manifested himself, close-followed by the Moon. Their light being then equal, was so bright that none might endure it, and the deities accordingly asked one another, \"How can this be? Is it good that they should shine with equal light?\" One of them ran and threw a rabbit into the face of Tecuciztecatl, which thenceforth shone as does now the moon; but since the sun and the moon rested upon the earth, without rising, the gods saw that they must immolate themselves to give motion to the orbs of light. Xolotl fled, but was finally caught and sacrificed; yet even so the orbs did not stir until the wind blew with such violence as to compel them--first, the sun, and afterward the moon."
+  }
+ ],
+ "workId": "mexica-fifth-sun",
+ "wordCount": 319,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 11.1,
+  "avgSentenceWords": 24.0,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-mesoamerican--the-fifth-sun"
+}

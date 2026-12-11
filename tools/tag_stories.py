@@ -117,6 +117,17 @@ CULTURES = [
     ("quileute", "Quileute"),
     ("pawnee", "Pawnee"),
     ("kiowa", "Kiowa"),
+    ("kiche", "K'iche' Maya"),
+    ("mexica", "Mexica (Aztec)"),
+    ("mexican", "Mexican"),
+    ("taino", "Taíno"),
+    ("inca", "Inca"),
+    ("huarochiri", "Huarochirí"),
+    ("quechua-aymara", "Quechua and Aymara"),
+    ("akawaio", "Akawaio"),
+    ("tupi", "Tupi"),
+    ("satere-mawe", "Sateré-Mawé"),
+    ("mapuche", "Mapuche"),
 ]
 
 THEMES = [
@@ -296,6 +307,13 @@ COLLECTION_CULTURE = {
     "hewitt-iroquoian": "haudenosaunee",
     "voth-hopi": "hopi",
     "myths-north-american": "cherokee",
+    "spence-mexico-peru": "kiche",
+    "alexander-latin-american": "mexica",
+    "avila-huarochiri": "huarochiri",
+    "sarmiento-incas": "inca",
+    "myths-mesoamerican": "kiche",
+    "myths-andean": "inca",
+    "myths-south-american": "tupi",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -371,6 +389,28 @@ STORY_CULTURE = {
     "myths-north-american--thunderbird-and-whale": "quileute",
     "myths-north-american--morning-star-and-evening-star": "pawnee",
     "myths-north-american--the-seven-sisters-and-the-rock-tower": "kiowa",
+    "spence-mexico-peru--quetzalcoatl-leaves-tollan": "mexica",
+    "spence-mexico-peru--the-founding-of-mexico": "mexica",
+    "spence-mexico-peru--the-birth-of-huitzilopochtli": "mexica",
+    "spence-mexico-peru--the-coming-of-manco-ccapac": "inca",
+    "alexander-latin-american--the-caves-the-gourd-and-the-sea": "taino",
+    "alexander-latin-american--sigu-and-the-tree-of-all-fruits": "akawaio",
+    "alexander-latin-american--mani-and-the-manioc": "tupi",
+    "alexander-latin-american--the-sun-the-moon-and-the-amazon": "tupi",
+    "myths-mesoamerican--the-fifth-sun": "mexica",
+    "myths-mesoamerican--the-bones-from-the-underworld": "mexica",
+    "myths-mesoamerican--quetzalcoatl-and-the-mountain-of-food": "mexica",
+    "myths-mesoamerican--quetzalcoatl-leaves-tollan": "mexica",
+    "myths-mesoamerican--the-birth-of-huitzilopochtli": "mexica",
+    "myths-mesoamerican--the-eagle-on-the-cactus": "mexica",
+    "myths-mesoamerican--the-volcanoes": "mexican",
+    "myths-andean--coniraya-and-cavillaca": "huarochiri",
+    "myths-andean--the-llama-who-warned-of-the-flood": "huarochiri",
+    "myths-andean--pachamama": "quechua-aymara",
+    "myths-south-american--the-caves-the-gourd-and-the-sea": "taino",
+    "myths-south-american--sigu-and-the-tree-of-all-fruits": "akawaio",
+    "myths-south-american--the-guarana-eyes": "satere-mawe",
+    "myths-south-american--trentren-and-caicai": "mapuche",
 }
 
 # Myth collections: every story gets the gods-heroes theme.
@@ -452,6 +492,13 @@ MYTH_COLLECTIONS = {
     "myths-korean",
     "vietnamese-sources",
     "myths-vietnamese",
+    "spence-mexico-peru",
+    "alexander-latin-american",
+    "avila-huarochiri",
+    "sarmiento-incas",
+    "myths-mesoamerican",
+    "myths-andean",
+    "myths-south-american",
 }
 
 ORIGIN_CULTURE = [
@@ -1346,6 +1393,63 @@ for _sid, _o in {
     "myths-north-american--thunderbird-and-whale": {"add": ["gods-heroes"], "remove": ["ghosts"]},
     "myths-north-american--morning-star-and-evening-star": {"add": ["how-things-began", "gods-heroes", "legends"], "remove": ["family"]},
     "myths-north-american--the-seven-sisters-and-the-rock-tower": {"add": ["how-things-began", "magic", "legends"], "remove": ["monsters"]},
+}.items():
+    OVERRIDES[_sid] = _o
+# Latin America. Originals share their retellings' themes. Stories sacred to living traditions (the
+# K'iche' people of wood and of maize, the Hero Twins, Pachamama) never get "magic" or "ghosts".
+LATIN_AMERICA = {
+    ("spence-mexico-peru--the-people-of-wood", "myths-mesoamerican--the-people-of-wood"):
+        {"add": ["how-things-began", "animals", "legends"], "remove": ["family"]},
+    ("spence-mexico-peru--the-people-of-maize-and-the-first-sunrise", "myths-mesoamerican--the-people-of-maize"):
+        {"add": ["how-things-began", "legends"], "remove": ["gentle"]},
+    ("spence-mexico-peru--vukub-cakix-the-great-macaw", "myths-mesoamerican--vukub-cakix-the-proud-macaw"):
+        {"add": ["tricksters", "monsters", "greed-pride", "legends"], "remove": ["kindness"]},
+    ("spence-mexico-peru--the-ball-game-and-the-princess-of-xibalba", "myths-mesoamerican--the-princess-of-xibalba"):
+        {"add": ["tricksters", "royalty", "family", "magic", "legends"], "remove": ["fools"]},
+    ("spence-mexico-peru--the-hero-twins-in-xibalba", "myths-mesoamerican--the-hero-twins-in-xibalba"):
+        {"add": ["tricksters", "animals", "family", "legends", "underdogs"]},
+    ("spence-mexico-peru--quetzalcoatl-leaves-tollan", "myths-mesoamerican--quetzalcoatl-leaves-tollan"):
+        {"add": ["tricksters", "greed-pride", "legends"]},
+    ("spence-mexico-peru--the-founding-of-mexico", "myths-mesoamerican--the-eagle-on-the-cactus"):
+        {"add": ["animals", "how-things-began", "legends"]},
+    ("spence-mexico-peru--the-birth-of-huitzilopochtli", "myths-mesoamerican--the-birth-of-huitzilopochtli"):
+        {"add": ["family", "legends"], "remove": ["ghosts"]},
+    ("spence-mexico-peru--the-coming-of-manco-ccapac", "myths-andean--manco-capac-and-the-golden-wedge"):
+        {"add": ["kindness", "how-things-began", "legends"], "remove": ["family"]},
+    ("alexander-latin-american--the-caves-the-gourd-and-the-sea", "myths-south-american--the-caves-the-gourd-and-the-sea"):
+        {"add": ["how-things-began", "magic", "family", "legends"]},
+    ("alexander-latin-american--the-fifth-sun", "myths-mesoamerican--the-fifth-sun"):
+        {"add": ["how-things-began", "underdogs", "legends"], "remove": ["quests", "gentle"]},
+    ("alexander-latin-american--the-bones-from-the-underworld", "myths-mesoamerican--the-bones-from-the-underworld"):
+        {"add": ["how-things-began", "magic", "legends"]},
+    ("alexander-latin-american--sigu-and-the-tree-of-all-fruits", "myths-south-american--sigu-and-the-tree-of-all-fruits"):
+        {"add": ["how-things-began", "animals", "tricksters", "greed-pride", "legends"],
+         "remove": ["ghosts", "kindness", "quests"]},
+    ("alexander-latin-american--mani-and-the-manioc", "myths-south-american--mani-and-the-manioc"):
+        {"add": ["how-things-began", "family", "magic", "legends"]},
+    ("alexander-latin-american--the-sun-the-moon-and-the-amazon", "myths-south-american--the-sun-the-moon-and-the-amazon"):
+        {"add": ["how-things-began", "legends", "gentle"], "remove": ["quests"]},
+    ("avila-huarochiri--coniraya-and-cavillaca", "myths-andean--coniraya-and-cavillaca"):
+        {"add": ["tricksters", "animals", "how-things-began", "magic", "legends"], "remove": ["quests", "gentle"]},
+    ("avila-huarochiri--the-llama-who-warned-of-the-flood", "myths-andean--the-llama-who-warned-of-the-flood"):
+        {"add": ["animals", "how-things-began", "legends"], "remove": ["fools"]},
+    ("sarmiento-incas--viracocha-makes-the-world", "myths-andean--viracocha-makes-the-world"):
+        {"add": ["how-things-began", "magic", "legends"], "remove": ["quests"]},
+}
+for (_orig, _retold), _o in LATIN_AMERICA.items():
+    OVERRIDES[_orig] = OVERRIDES[_retold] = _o
+for _sid, _o in {
+    "spence-mexico-peru--the-earth-giants": {"add": ["tricksters", "legends"]},
+    "myths-mesoamerican--quetzalcoatl-and-the-mountain-of-food": {"add": ["how-things-began", "magic"]},
+    "myths-mesoamerican--the-volcanoes": {"add": ["how-things-began", "legends"], "remove": ["kindness"]},
+    "myths-andean--pachamama": {"add": ["how-things-began", "legends"], "remove": ["quests", "family"]},
+    "myths-south-american--how-night-came": {"add": ["magic", "legends"], "remove": ["quests"]},
+    "myths-south-american--the-guarana-eyes": {"add": ["how-things-began", "family", "magic", "legends"],
+                                               "remove": ["ghosts"]},
+    "myths-south-american--the-curupira": {"add": ["animals", "magic", "legends"]},
+    "myths-south-american--trentren-and-caicai": {"add": ["how-things-began", "monsters", "legends"],
+                                                  "remove": ["gentle"]},
+    "myths-south-american--the-iara": {"add": ["magic", "legends"], "remove": ["wishes"]},
 }.items():
     OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---

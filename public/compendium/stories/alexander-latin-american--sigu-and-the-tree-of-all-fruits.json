@@ -1,0 +1,29 @@
+{
+ "id": "alexander-latin-american--sigu-and-the-tree-of-all-fruits",
+ "collectionId": "alexander-latin-american",
+ "order": 4,
+ "title": "Sigu and the Tree of All Fruits",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Akawaio live in the forests of Guyana, Venezuela and Brazil, and Alexander quotes the missionary William Henry Brett, who heard this from them. The acouri is an agouti, a forest rodent; the arauta is the howler monkey. The Danaïdes, in Greek myth, were made to fill a jar with holes in it."
+  },
+  {
+   "type": "p",
+   "text": "The Ackawoi make their Makonaima the creator, and Sigu, his son, the hero, in a tale which, says Brett, they repeat \"while striving to maintain a very grave aspect, as befitting the general nature of the subject.\" \"In the beginning of this world the birds and beasts were created by Makonaima,--the great spirit whom no man hath seen. They, at that time, were all endowed with the gift of speech. Sigu, the son of Makonaima, was placed to rule over them. All lived in harmony together and submitted to his gentle dominion.\" Here we have the usual sequence: the generation of the world, followed by the Golden Age, with its vocal animals and universal peace; while as a surprise to his subject creatures, Makonaima caused a wonderful tree, bearing all good fruits, to spring from the earth--the tree which was the origin of all cultivated plants. The acouri first discovered this tree, selfishly trying to keep the secret to himself; and the woodpecker, set by Sigu to trace the acouri, proved a poor spy, since his tapping warned it of his presence; but when the rat solved the mystery, Sigu determined to fell the tree and plant its fruits broadcast. Only the lazy monkey refused to assist, and even mischievously hindered the others, so that Sigu, provoked, put him at the task of the Danaïdes--to fetch water in a basket-sieve. The stump of the tree proved to be filled with water, stocked with every kind of fish and from its riches Sigu proposed to supply all streams; but the waters began of themselves to flow so copiously that he was compelled hastily to cover the top with a basket which the mischievous monkey discovered; and raising it, the deluge poured forth. To save the animals, Sigu sealed in a cave those which could not climb; the others he took with him into a high cocorite tree, where they remained through a long and uncomfortable night, Sigu dropping cocorite seeds from time to time to judge by the splash if the waters were receding, until finally the sound was no longer heard, and with the return of day the animals descended to repeople the earth. But they were no longer the same. The arauta still howls his discomfort from the trees; the trumpeter-bird, too greedily descending into the food-rich mud, had his legs, till then respectable, so devoured by ants that they have ever since been bonily thin; the bush-fowl snapped up the spark of fire which Sigu laboriously kindled, and got his red wattle for his greed; while the alligator had his tongue pulled out for lying (it is a common belief that the cayman is tongueless). Thus the world became what it is."
+  }
+ ],
+ "workId": "akawaio-tree",
+ "wordCount": 507,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 15.3,
+  "avgSentenceWords": 35.5,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-south-american--sigu-and-the-tree-of-all-fruits"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "myths-south-american--the-curupira",
+ "collectionId": "myths-south-american",
+ "order": 7,
+ "title": "The Curupira, Guardian of the Forest",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Deep in the forests of Brazil lives the Curupira. He is a small fellow, no bigger than a child, with wild red hair. But you will hardly ever see him. What you might see are his footprints, and they are very strange, because the Curupira's feet point backwards."
+  },
+  {
+   "type": "p",
+   "text": "The Curupira is the guardian of the forest. He looks after the trees, and he looks after every animal that lives among them. And he does not like people who take more than they need."
+  },
+  {
+   "type": "p",
+   "text": "Once there were two hunters who went into the forest. The first hunter only ever hunted what his family needed to eat. He never hurt an animal for fun, and he never left one wounded. Before he went into the forest, he would leave a little gift of tobacco at the foot of a tree, for the Curupira."
+  },
+  {
+   "type": "p",
+   "text": "The second hunter was greedy. He shot every animal he saw, even when he had more than he could ever carry home. He shot mother animals that had babies to care for, and he left the meat to rot."
+  },
+  {
+   "type": "p",
+   "text": "The Curupira watched them both."
+  },
+  {
+   "type": "p",
+   "text": "When the first hunter came into the forest, the Curupira led him to the place where the peccaries were feeding, and the hunter took just what he needed and went home happy."
+  },
+  {
+   "type": "p",
+   "text": "But when the greedy hunter came into the forest, the Curupira decided to teach him a lesson. He walked through the soft mud in front of the hunter, leaving his backwards footprints."
+  },
+  {
+   "type": "p",
+   "text": "The hunter saw the footprints. \"Someone has been here,\" he said, \"and is walking that way.\" And he followed them. But because the Curupira's feet point backwards, the footprints were really leading the other way. The further the hunter followed them, the deeper he went into the forest."
+  },
+  {
+   "type": "p",
+   "text": "Then the Curupira began to whistle, a high, sharp whistle that seemed to come from everywhere at once. The hunter turned this way and that way. He walked in circles until he did not know where he was. All day and all night he wandered, lost and frightened and hungry."
+  },
+  {
+   "type": "p",
+   "text": "At last, when the morning came, he found his way out of the forest. He was so glad to be home that he promised never again to take more than he needed."
+  },
+  {
+   "type": "p",
+   "text": "That is why, even today, people in Brazil say that if you get lost in the forest, the Curupira may be playing tricks on you. And they say that if you want to find your way, you should leave him a little gift, and take only what you need."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Curupira of Tupi tradition, as he is still told of in Brazil. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "tupi-curupira",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 462,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 5.6,
+  "avgSentenceWords": 13.8,
+  "band": "middle"
+ }
+}

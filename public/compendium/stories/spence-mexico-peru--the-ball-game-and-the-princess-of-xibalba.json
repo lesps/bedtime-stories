@@ -1,0 +1,53 @@
+{
+ "id": "spence-mexico-peru--the-ball-game-and-the-princess-of-xibalba",
+ "collectionId": "spence-mexico-peru",
+ "order": 4,
+ "title": "The Ball Game and the Princess of Xibalba",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Popol Vuh, the Council Book of the K'iche' Maya of Guatemala, was written down in the K'iche' language in the 1550s; this is Spence's retelling of it. Xibalba is the underworld, and Hun-Came and Vukub-Came are its lords. Hunhun-Apu and Vukub-Hunapu will be the Hero Twins' father and uncle; the ball game was played with a heavy rubber ball, kept in the air with the hips."
+  },
+  {
+   "type": "p",
+   "text": "On one occasion Hunhun-Apu and Vukub-Hunapu played a game of ball which in its progress took them into the vicinity of the realm of Xibalba (the Kiche Hades). The rulers of that drear abode, imagining that they had a chance of capturing the brothers, extended a challenge to them to play them at ball, and this challenge Hun-Came and Vukub-Came, the sovereigns of the Kiche Hell, despatched by four messengers in the shape of owls. The brothers accepted the challenge, and, bidding farewell to their mother Xmucane and their respective sons and nephews, followed the feathered messengers down the long hill which led to the Underworld."
+  },
+  {
+   "type": "heading",
+   "text": "The Fooling of the Brethren"
+  },
+  {
+   "type": "p",
+   "text": "The hero-brothers had not been long in Xibalba when they discovered that it was the intention of the Lords of Hades to fool them and subject them to every species of indignity. After crossing a river of blood, they came to the palace of the Lords of Xibalba, where they espied two seated figures in front of them. Thinking that they recognised in them Hun-Came and Vukub-Came, they saluted them in a becoming manner, only to discover to their mortification that they were addressing figures of wood. This incident excited the ribald jeers of the Xibalbans, who scoffed at the brothers. Next they were invited to sit on the seat of honour, which they found to their dismay to be a red-hot stone, a circumstance which caused unbounded amusement to the inhabitants of the Underworld. Then they were imprisoned in the House of Gloom, where they were sacrificed and buried. The head of Hunhun-Apu was, however, suspended from a tree, upon the branches of which grew a crop of gourds so like the dreadful trophy as to be indistinguishable from it. The fiat went forth that no one in Xibalba must eat of the fruit of that tree. But the Lords of Xibalba had reckoned without feminine curiosity and its unconquerable love of the forbidden."
+  },
+  {
+   "type": "heading",
+   "text": "The Princess Xquiq"
+  },
+  {
+   "type": "p",
+   "text": "One day--if day ever penetrated to that gloomy and unwholesome place--a princess of Xibalba called Xquiq (Blood), daughter of Cuchumaquiq, a notability of Xibalba, passed under the tree, and, observing the desirable fruit with which it was covered, stretched out her hand to pluck one of the gourds. Into the outstretched palm the head of Hunhun-Apu spat, and told Xquiq that she would become a mother. Before she returned home, however, the hero-god assured her that no harm would come to her, and that she must not be afraid. In a few months' time the princess's father heard of her adventure, and she was doomed to be slain, the royal messengers of Xibalba, the owls, receiving commands to despatch her and to bring back her heart in a vase. But on the way she overcame the scruples of the owls by splendid promises, and they substituted for her heart the coagulated sap of the bloodwort plant."
+  },
+  {
+   "type": "heading",
+   "text": "The Birth of Hun-Apu and Xbalanque"
+  },
+  {
+   "type": "p",
+   "text": "Xmucane, left at home, looked after the welfare of the young Hunbatz and Hunchouen, and thither, at the instigation of the head of Hunhun-Apu, went Xquiq for protection. At first Xmucane would not credit her story, but upon Xquiq appealing to the gods a miracle was performed on her behalf, and she was permitted to gather a basket of maize where no maize grew to prove the authenticity of her claim. As a princess of the Underworld, it is not surprising that she should be connected with such a phenomenon, as it is from deities of that region that we usually expect the phenomena of growth to proceed. Shortly afterwards, when she had won the good graces of the aged Xmucane, her twin sons were born, the Hun-Apu and Xbalanque whom we have already met as the central figures of the first book."
+  }
+ ],
+ "workId": "kiche-xquiq",
+ "wordCount": 701,
+ "readingMinutes": 4,
+ "readingLevel": {
+  "fkGrade": 12.9,
+  "avgSentenceWords": 30.2,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-mesoamerican--the-princess-of-xibalba"
+}

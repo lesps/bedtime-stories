@@ -1,0 +1,29 @@
+{
+ "id": "alexander-latin-american--mani-and-the-manioc",
+ "collectionId": "alexander-latin-american",
+ "order": 5,
+ "title": "Mani and the Manioc",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Tupi lived along the coast and rivers of Brazil, and José Vieira Couto de Magalhães wrote this down in 1876. Manioc, or cassava, is a root that much of South America lives on."
+  },
+  {
+   "type": "p",
+   "text": "The more elaborate version of Couto de Magalhães tells how a chief who was about to kill his daughter when he found her to be with child, was warned in a dream by a white man not to do so, for his daughter was truly innocent and a virgin. A beautiful white boy was born to the maiden, and received the name Mani; but at the end of a year, with no apparent sign of ailing, he died. A strange plant grew upon his grave, whose fruit intoxicated the birds; the Indians then opened the grave, and in place of the body of Mani discovered the manioc root, which is thence called Mani-oka, \"House of Mani.\""
+  }
+ ],
+ "workId": "tupi-mani",
+ "wordCount": 150,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 15.1,
+  "avgSentenceWords": 39.3,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-south-american--mani-and-the-manioc"
+}

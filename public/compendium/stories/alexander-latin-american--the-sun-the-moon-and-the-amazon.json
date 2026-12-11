@@ -1,0 +1,29 @@
+{
+ "id": "alexander-latin-american--the-sun-the-moon-and-the-amazon",
+ "collectionId": "alexander-latin-american",
+ "order": 6,
+ "title": "The Sun, the Moon and the Amazon",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "João Barbosa Rodrigues heard this along the Amazon, in Nheengatu, the Tupi language spoken there; the Amazon's tide runs far upriver from the sea."
+  },
+  {
+   "type": "p",
+   "text": "Many years ago the Moon would become the bride of the Sun; but when they thought to wed, they found that this would destroy the earth: the burning love of the Sun would consume it, the tears of the Moon would flood it; and fire and water would mutually destroy each other, the one extinguished, the other evaporated. Hence, they separated, going on either side. The Moon wept a day and a night, so that her tears fell to earth and flowed down to the sea. But the sea rose up against them, refusing to mingle the Moon's tears with its waters; and hence it comes that the tears still flow, half a year outward, half a year inward."
+  }
+ ],
+ "workId": "tupi-sun-moon-amazon",
+ "wordCount": 143,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 10.5,
+  "avgSentenceWords": 29.8,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-south-american--the-sun-the-moon-and-the-amazon"
+}

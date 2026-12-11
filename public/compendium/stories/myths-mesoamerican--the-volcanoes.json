@@ -1,0 +1,70 @@
+{
+ "id": "myths-mesoamerican--the-volcanoes",
+ "collectionId": "myths-mesoamerican",
+ "order": 12,
+ "title": "The Smoking Mountain and the Sleeping Woman",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "This is not one of the oldest stories of Mexico. People began telling it about two hundred years ago, and they have loved it ever since."
+  },
+  {
+   "type": "p",
+   "text": "Long ago, in the kingdom of Tlaxcala, there lived a princess named Iztaccíhuatl. She was kind and lovely, and she was the daughter of the king. And she loved a brave young warrior named Popocatépetl, and he loved her too."
+  },
+  {
+   "type": "p",
+   "text": "One day the king's land was threatened by enemies, and Popocatépetl had to go to war. Before he went, he asked the king if he might marry the princess."
+  },
+  {
+   "type": "p",
+   "text": "\"If you come back victorious,\" said the king, \"you may marry her.\""
+  },
+  {
+   "type": "p",
+   "text": "So Popocatépetl went off to war, and Iztaccíhuatl waited for him. She waited and she waited."
+  },
+  {
+   "type": "p",
+   "text": "But there was another warrior who was jealous of Popocatépetl, because he wanted to marry the princess himself. He came home before the others, and he told a terrible lie. \"Popocatépetl has been killed in the battle,\" he said."
+  },
+  {
+   "type": "p",
+   "text": "When Iztaccíhuatl heard this, her heart broke. She fell into a sorrow so deep that she never woke up from it."
+  },
+  {
+   "type": "p",
+   "text": "Not long afterwards, Popocatépetl came home. He had won the war, and he hurried to the palace to claim his bride. But instead he found that his princess had died of grief."
+  },
+  {
+   "type": "p",
+   "text": "Popocatépetl lifted Iztaccíhuatl gently in his arms. He carried her far away, up into the mountains, and he laid her down on a bed of flowers. Then he lit a great torch, and he knelt down beside her, to watch over her while she slept. And he never left her side."
+  },
+  {
+   "type": "p",
+   "text": "As the years went by, the snow came down and covered them both, and they turned into mountains. Iztaccíhuatl is the long white mountain that looks like a woman lying asleep. And Popocatépetl is the tall mountain beside her, still holding his torch."
+  },
+  {
+   "type": "p",
+   "text": "Sometimes, even today, Popocatépetl rumbles, and smoke rises from his top. People say that is his torch, still burning, as he keeps watch over the sleeping princess."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Mexican legend of Popocatépetl and Iztaccíhuatl, told since the 19th century; it is a romantic legend, not an ancient myth. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "mexican-popocatepetl",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 378,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.8,
+  "avgSentenceWords": 13.0,
+  "band": "middle"
+ }
+}

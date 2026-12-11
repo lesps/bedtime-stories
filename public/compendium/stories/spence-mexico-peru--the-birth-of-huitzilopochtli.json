@@ -1,0 +1,67 @@
+{
+ "id": "spence-mexico-peru--the-birth-of-huitzilopochtli",
+ "collectionId": "spence-mexico-peru",
+ "order": 9,
+ "title": "The Birth of Huitzilopochtli",
+ "origin": null,
+ "excluded": false,
+ "flags": [
+  "mature-themes"
+ ],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Mexica (Aztecs) built their capital, Tenochtitlan, where Mexico City is now. Coatepec, the Serpent Mountain, is where the Mexica said their god was born; the Centzonuitznaua, the Four Hundred Southerners, are his brothers, and Coyolxauhqui is his sister."
+  },
+  {
+   "type": "p",
+   "text": "Huitzilopochtli occupied in the Aztec pantheon a place similar to that of Mars in the Roman. His origin is obscure, but the myth relating to it is distinctly original in character. It recounts how, under the shadow of the mountain of Coatepec, near the Toltec city of Tollan, there dwelt a pious widow called Coatlicue, the mother of a tribe of Indians called Centzonuitznaua, who had a daughter called Coyolxauhqui, and who daily repaired to a small hill with the intention of offering up prayers to the gods in a penitent spirit of piety. Whilst occupied in her devotions one day she was surprised by a small ball of brilliantly coloured feathers falling upon her from on high. She was pleased by the bright variety of its hues, and placed it in her bosom, intending to offer it up to the sun-god. Some time afterwards she learnt that she was to become the mother of another child. Her sons, hearing of this, rained abuse upon her, being incited to humiliate her in every possible way by their sister Coyolxauhqui."
+  },
+  {
+   "type": "p",
+   "text": "Coatlicue went about in fear and anxiety; but the spirit of her unborn infant came and spoke to her and gave her words of encouragement, soothing her troubled heart. Her sons, however, were resolved to wipe out what they considered an insult to their race by the death of their mother, and took counsel with one another to slay her. They attired themselves in their war-gear, and arranged their hair after the manner of warriors going to battle. But one of their number, Quauitlicac, relented, and confessed the perfidy of his brothers to the still unborn Huitzilopochtli, who replied to him: \"O brother, hearken attentively to what I have to say to you. I am fully informed of what is about to happen.\" With the intention of slaying their mother, the Indians went in search of her. At their head marched their sister, Coyolxauhqui. They were armed to the teeth, and carried bundles of darts with which they intended to kill the luckless Coatlicue."
+  },
+  {
+   "type": "p",
+   "text": "Quauitlicac climbed the mountain to acquaint Huitzilopochtli with the news that his brothers were approaching to kill their mother."
+  },
+  {
+   "type": "p",
+   "text": "\"Mark well where they are at,\" replied the infant god. \"To what place have they advanced?\""
+  },
+  {
+   "type": "p",
+   "text": "\"To Tzompantitlan,\" responded Quauitlicac."
+  },
+  {
+   "type": "p",
+   "text": "Later on Huitzilopochtli asked: \"Where may they be now?\""
+  },
+  {
+   "type": "p",
+   "text": "\"At Coaxalco,\" was the reply."
+  },
+  {
+   "type": "p",
+   "text": "Once more Huitzilopochtli asked to what point his enemies had advanced."
+  },
+  {
+   "type": "p",
+   "text": "\"They are now at Petlac,\" Quauitlicac replied."
+  },
+  {
+   "type": "p",
+   "text": "After a little while Quauitlicac informed Huitzilopochtli that the Centzonuitznaua were at hand under the leadership of Coyolxauhqui. At the moment of the enemy's arrival Huitzilopochtli was born, flourishing a shield and spear of a blue colour. He was painted, his head was surmounted by a panache, and his left leg was covered with feathers. He shattered Coyolxauhqui with a flash of serpentine lightning, and then gave chase to the Centzonuitznaua, whom he pursued four times round the mountain. They did not attempt to defend themselves, but fled incontinently. Many perished in the waters of the adjoining lake, to which they had rushed in their despair. All were slain save a few who escaped to a place called Uitzlampa, where they surrendered to Huitzilopochtli and gave up their arms."
+  }
+ ],
+ "workId": "mexica-huitzilopochtli",
+ "wordCount": 582,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 9.2,
+  "avgSentenceWords": 18.2,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-mesoamerican--the-birth-of-huitzilopochtli"
+}
