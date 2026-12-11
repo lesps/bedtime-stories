@@ -1,0 +1,66 @@
+{
+ "id": "myths-polynesian--kupe-and-the-octopus",
+ "collectionId": "myths-polynesian",
+ "order": 17,
+ "title": "Kupe and the Great Octopus",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, in Hawaiki, there lived a great fisherman and navigator named Kupe. Every day the fishermen of his village went out to fish. But every day, when they pulled up their lines, their bait was gone, and no fish were on their hooks."
+  },
+  {
+   "type": "p",
+   "text": "At last they found out why. A giant octopus, Te Wheke a Muturangi, lived in the deep water, and it was stealing their bait. It belonged to a man named Muturangi, and he would not stop it."
+  },
+  {
+   "type": "p",
+   "text": "\"Then I will stop it myself,\" said Kupe."
+  },
+  {
+   "type": "p",
+   "text": "So Kupe and his wife, Kuramarotini, and their family set out in their great canoe, Matahourua, to hunt the octopus. As soon as they came near, the octopus fled. It swam away across the open ocean, and Kupe followed it."
+  },
+  {
+   "type": "p",
+   "text": "On and on they sailed, chasing the octopus, day after day and night after night, further than anyone had ever sailed before. Kupe steered by the stars and the swell of the waves and the flight of the birds."
+  },
+  {
+   "type": "p",
+   "text": "Then one day Kuramarotini looked out across the sea and saw something on the far horizon. \"He ao! He ao!\" she cried. \"A cloud! A cloud!\" It was a long white cloud lying over the sea. And under the cloud was land, a great land that no one had ever seen before. That is why it is called Aotearoa, the Land of the Long White Cloud."
+  },
+  {
+   "type": "p",
+   "text": "The octopus fled along the coast of the new land, and Kupe chased it. At last it swam into the strait between the two great islands. There Kupe caught up with it, and they fought."
+  },
+  {
+   "type": "p",
+   "text": "The octopus wrapped its huge arms around the canoe, and tried to drag it under the waves. Kupe hacked at its arms with his weapon, but they kept on coming. Then Kupe had an idea. He threw some gourds into the sea. The octopus thought they were people, and let go of the canoe to grab them. And while it was busy, Kupe struck it a mighty blow on the head. And the great octopus sank down and died."
+  },
+  {
+   "type": "p",
+   "text": "Then Kupe explored the coasts of Aotearoa, and gave names to its places. And at last he sailed all the way home to Hawaiki, and told the people about the great land under the long white cloud. And he told them how to find it: sail a little to the left of the setting sun."
+  },
+  {
+   "type": "p",
+   "text": "And many years later, the Māori followed Kupe's directions, and came in their canoes to make their home in Aotearoa."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Māori story of Kupe, the great navigator, and the octopus of Muturangi, as it is told in New Zealand. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "maori-kupe",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 464,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 4.3,
+  "avgSentenceWords": 12.1,
+  "band": "middle"
+ }
+}

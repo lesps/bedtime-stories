@@ -1,0 +1,76 @@
+{
+ "id": "myths-polynesian--the-kumulipo",
+ "collectionId": "myths-polynesian",
+ "order": 10,
+ "title": "The Kumulipo: The World Born from the Night",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "verse",
+   "text": "At the time when the earth became hot,\nAt the time when the heavens turned about,\nAt the time when the sun was darkened\nTo make the light break forth,\nAt the time of the night of winter,\nThen the slime began, that made the earth,\nThe source of the deepest darkness.\nOf the depth of darkness, of the depth of darkness,\nOf the darkness of the sun, in the depth of night,\nIt is night,\nSo night was born."
+  },
+  {
+   "type": "p",
+   "text": "Out of the night, Kumulipo was born, a male. Po'ele was born in the night, a female."
+  },
+  {
+   "type": "p",
+   "text": "Then the tiny coral creature was born, and from it came the coral, full of holes."
+  },
+  {
+   "type": "p",
+   "text": "The earthworm was born, which piles the earth into mounds, and from it came the worms."
+  },
+  {
+   "type": "p",
+   "text": "The starfish was born, and its children were born starry."
+  },
+  {
+   "type": "p",
+   "text": "The glowing creatures of the sea were born, and their children shone."
+  },
+  {
+   "type": "p",
+   "text": "The sea egg was born, and the sea urchin. Then came the shellfish: clams and oysters, pearl oysters and mussels, cowries and conch shells and limpets, each one giving birth to the next."
+  },
+  {
+   "type": "p",
+   "text": "Then a man was born of Waiololi, and a woman of Waiolola. And one after another, the creatures of the sea were born, and each one was guarded by a plant that grew in the forest. The seaweed was born and lived in the sea, and the grass that grew in the forest guarded it. And so it went, seaweed by seaweed and plant by plant, the sea and the forest side by side."
+  },
+  {
+   "type": "p",
+   "text": "And after each one, the chant says:"
+  },
+  {
+   "type": "verse",
+   "text": "A night of flight by noises\nThrough a channel; water is life to trees;\nSo the gods may enter, but not man."
+  },
+  {
+   "type": "p",
+   "text": "At the end of the first age, a gourd vine grew, and it was a god. Its tendril was strengthened by water, and it grew, and spread over the earth, and filled, and kept on filling, until it was full. And it held up the earth, and the earth held up the sky."
+  },
+  {
+   "type": "verse",
+   "text": "On the wing of time, the night is for Kumulipo,\nIt is night."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of “The Kumulipo: The First Era” in The Kumulipo, translated by Liliuokalani (1897). The original is listed under Other versions. The Kumulipo is the great Hawaiian chant of creation. Kumulipo means the Source of Deepest Darkness, and Po'ele means the Dark Night. Queen Liliuokalani, the last queen of Hawaii, translated it into English. This is its first part, about the night and the creatures of the sea. The chant names many sea creatures and seaweeds in Hawaiian, and only some of them are given here."
+  }
+ ],
+ "workId": "hawaiian-kumulipo",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "liliuokalani-kumulipo--the-kumulipo-the-first-era",
+ "livingTradition": "Native Hawaiians",
+ "wordCount": 441,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.8,
+  "avgSentenceWords": 18.6,
+  "band": "middle"
+ }
+}

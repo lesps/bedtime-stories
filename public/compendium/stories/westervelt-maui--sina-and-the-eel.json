@@ -1,0 +1,32 @@
+{
+ "id": "westervelt-maui--sina-and-the-eel",
+ "collectionId": "westervelt-maui",
+ "order": 3,
+ "title": "Sina and the Eel",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "A Samoan story, which Westervelt gives after George Turner's Samoa (1884). Sina is the Samoan name of Hina. Awa (kava) is a drink made from a root."
+  },
+  {
+   "type": "p",
+   "text": "The Samoans say that among their ancient ones dwelt a woman named Sina. Sina among the Polynesians is the same as Hina--the \"h\" is softened into \"s\". She captured a small eel and kept it as a pet. It grew large and strong and finally attacked and bit her. She fled, but the eel followed her everywhere. Her father came to her assistance and raised high mountains between the eel and herself."
+  },
+  {
+   "type": "p",
+   "text": "But the eel passed over the barrier and pursued her. Her mother raised a new series of mountains. But again the eel surmounted the difficulties and attempted to seize Sina. She broke away from him and ran on and on. Finally she wearily passed through a village. The people asked her to stay and eat with them, but she said they could only help her by delivering her from the pursuing eel. The inhabitants of that village were afraid of the eel and refused to fight for her. So she ran on to another place. Here the chief offered her a drink of water and promised to kill the eel for her. He prepared awa, a stupefying drink, and put poison in it. When the eel came along the chief asked him to drink. He took the awa and prepared to follow Sina. When he came to the place where she was the pains of death had already seized him. While dying he begged her to bury his head by her home. This she did, and in time a plant new to the islands sprang up. It became a tree, and finally produced a cocoanut, whose two eyes could continually look into the face of Sina."
+  }
+ ],
+ "workId": "samoan-sina-eel",
+ "wordCount": 305,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.9,
+  "avgSentenceWords": 12.7,
+  "band": "middle"
+ }
+}

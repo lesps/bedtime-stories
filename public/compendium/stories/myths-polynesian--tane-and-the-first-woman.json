@@ -1,0 +1,67 @@
+{
+ "id": "myths-polynesian--tane-and-the-first-woman",
+ "collectionId": "myths-polynesian",
+ "order": 16,
+ "title": "Tane Makes the First Woman",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "When Tane had pushed his father, the Sky, and his mother, the Earth, apart, the world was full of light. Tane clothed his mother in forests. He set the birds singing in the trees and the insects humming among the leaves. He hung the stars on the body of his father, the Sky, to make him beautiful."
+  },
+  {
+   "type": "p",
+   "text": "But Tane was lonely. All the gods were male, and there was no woman anywhere in the world for him to marry. He searched everywhere, but he could not find one."
+  },
+  {
+   "type": "p",
+   "text": "\"Where can I find a wife?\" he asked his mother, the Earth."
+  },
+  {
+   "type": "p",
+   "text": "\"Go to Kurawaka,\" she told him. \"There is red earth there. Make a woman from it.\""
+  },
+  {
+   "type": "p",
+   "text": "So Tane went to the beach at Kurawaka. There he gathered the soft red earth, and with great care he shaped it into the form of a woman. He gave her a head and arms, a body and legs, as beautiful as he could make them."
+  },
+  {
+   "type": "p",
+   "text": "But she lay there without moving. She had no breath, and no life."
+  },
+  {
+   "type": "p",
+   "text": "So Tane knelt down beside her. He pressed his nose to her nose, and he breathed his own breath into her."
+  },
+  {
+   "type": "p",
+   "text": "And the woman sneezed. \"Tihei mauri ora!\" she said, which means \"I sneeze, and there is life!\" And she opened her eyes, and sat up, and lived."
+  },
+  {
+   "type": "p",
+   "text": "Tane called her Hine-ahu-one, the Woman Shaped from Earth. She was the first woman, and she became his wife. And their daughter was Hine-titama, the Dawn Maiden."
+  },
+  {
+   "type": "p",
+   "text": "That is why, even today, when Māori people greet each other, they press their noses together and share a breath, in the hongi. They remember Tane, and the breath of life he gave to the first woman."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Māori story of Tane and Hine-ahu-one, as it is told in New Zealand. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "maori-hine-ahu-one",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "livingTradition": "the Māori",
+ "wordCount": 322,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 2.9,
+  "avgSentenceWords": 10.4,
+  "band": "early"
+ }
+}

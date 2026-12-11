@@ -1,0 +1,33 @@
+{
+ "id": "thomson-easter-island--hotu-matua-comes-to-rapa-nui",
+ "collectionId": "thomson-easter-island",
+ "order": 1,
+ "title": "Hotu Matu'a Comes to Rapa Nui",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Rapa Nui, or Easter Island, is the easternmost island of Polynesia, far out in the Pacific. Thomson, an American naval paymaster, heard this there in 1886. He goes on to tell of the wars that drove Hotu Matu'a from his homeland, which are left out."
+  },
+  {
+   "type": "p",
+   "text": "The island was discovered by King Hotu-Matua, who came from the land in the direction of the rising Sun, with two large double canoes and three hundred chosen followers. They brought with them potatoes, yams, bananas, tobacco, sugar-cane, and the seeds of various plants, including the paper mulberry and the toromiro trees. The first landing was made on the islet of Motu Nui, on the north coast, and there the first food was cooked that had been tasted for one hundred and twenty days. The next day the queen started in one of the canoes to explore the coast to the northwest, while the other canoe, in charge of the king, rounded the island to the southeast. At Anekena Bay the two canoes met and, attracted by the smooth sand-beach, Hotu-Matua landed and named the island \"Te-pito te-henua\" or \"the navel of the deep.\" The queen landed, and immediately afterwards, gave birth to a boy. The landing place was named Anekena in honor of the month of August, in which the island was discovered. All the plants landed from the canoes were appropriated for seed, and the people immediately began the cultivation of the ground. For the first three months they subsisted entirely upon fish, turtle, and the nuts of a creeping-plant found growing along the ground, which was named \"moki-oo-ne.\" After the lapse of a number of unrecorded years, during which the island had been made to produce an abundance of food, and the people had increased and multiplied in numbers, Hotu-Matua at an advanced age was stricken with a mortal illness. Before his end drew near, the chief men were summoned to meet in council. The king nominated his eldest son as his successor (Tuumae-Heke), and it was ordained that the descent of the kings should always be through the eldest son. This important matter having been settled, the island was divided up into districts and portioned out to the children of the king as follows: To Tuumae-Heke, the eldest, were given the royal establishment and lands extending from Anekena to the northwest as far as Mounga Tea-tea. To Meru, the second son, were given the lands between Anekena and Hanga-roa. To Marama, the third son, were given the lands between Akahanga and Vinapu. The land lying to the northward and westward of Mounga Tea-tea was the portion of the fourth son, Raa, and was called Hanga-Toe. To the fifth son, Korona-ronga, were allotted the lands between Anekena and the crater of Rana-Roraku. To the sixth and the last son were given the lands on the east side of the island. His name was Hotu-iti."
+  },
+  {
+   "type": "p",
+   "text": "The tradition here goes back before the advent of the people on the island, and states that Hotu-Matua and his followers came from a group of islands lying towards the rising sun, and the name of the land was Marae-toe-hau, the literal meaning of which is \"the burial place.\" In this land, the climate was so intensely hot that the people sometimes died from the effects of the heat, and at certain seasons plants and growing things were scorched and shriveled up by the burning sun."
+  }
+ ],
+ "workId": "rapanui-hotu-matua",
+ "wordCount": 568,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 11.2,
+  "avgSentenceWords": 26.0,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-polynesian--hotu-matua"
+}

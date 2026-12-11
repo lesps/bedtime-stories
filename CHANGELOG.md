@@ -50,6 +50,15 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 41: Polynesia. From Sir George Grey's Polynesian Mythology (1855): Rangi and Papa,
+  Tawhiri-ma-tea's war, Maui finding his parents, catching the sun, fishing up the land and bringing
+  fire, the death of Maui (`mature-themes`) and Hinemoa. The first era of the Kumulipo (Liliuokalani,
+  1897). From W. D. Westervelt: the Hawaiian Maui snaring the sun (sharing Grey's workId), Hina in the
+  moon, the Samoan Sina and the eel (1910), how Pele came to Hawaii and Pele and the snow-goddess
+  (1916). Pi and the Menehunes (Thrum, 1907); the Samoan story of creation (Pratt, 1891); Hotu Matu'a
+  (Thomson, 1891). Retellings in the new `myths-polynesian` for all but the two middle-band Westervelt
+  stories, with five ‡: Tane and the first woman, Kupe and the octopus, Pania of the reef, Ta'aroa and
+  the birdman race. Five new cultures.
 - Mythology, part 40: Mesoamerica, the Caribbean and South America. From Lewis Spence's The Myths of
   Mexico and Peru (1913): the K'iche' Popol Vuh in six stories (the people of wood, Vukub-Cakix, the
   earth-giants, the ball game and the princess of Xibalba, the Hero Twins in Xibalba, the people of

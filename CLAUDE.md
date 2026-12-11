@@ -113,7 +113,11 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           Spence's Myths of Mexico and Peru (his Popol Vuh, Quetzalcoatl, the founding of
                           Mexico, Huitzilopochtli, Manco Ccapac) and Alexander's Latin-American Mythology
                           (Taíno, Mexica, Akawaio and Tupi) from Gutenberg, and Markham's Ávila
-                          (Huarochirí) and Sarmiento (Viracocha) from sacred-texts.com)
+                          (Huarochirí) and Sarmiento (Viracocha) from sacred-texts.com;
+                          extract_polynesian.py: Grey's Polynesian Mythology, Liliuokalani's Kumulipo,
+                          Westervelt's Legends of Maui and Hawaiian Legends of Volcanoes, Thrum's
+                          Hawaiian Folk Tales, Pratt's Samoan creation and Thomson's Easter Island,
+                          all sacred-texts.com's editions)
 tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
 tools/plain_text.py       shared helpers for Gutenberg plain texts: paragraphs, make_story, report
 tools/simplified/*.md     editable source of the simplified retellings (front matter, whose values
@@ -172,7 +176,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1416 stories, 162 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1453 stories, 170 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -209,7 +213,8 @@ them.
   the rock tower), two Mesoamerican (Quetzalcoatl and the mountain of food, and Popocatépetl and
   Iztaccíhuatl, a 19th-century legend and labelled as one), Pachamama, and five South American (how
   night came out of the tucumã nut, the guaraná eyes, the Curupira, Trentren Vilu and Caicai Vilu, the
-  Iara); ‡ in the
+  Iara), and five Polynesian (Tane and the first woman, Kupe and the octopus, Pania of the reef, Ta'aroa,
+  the birdman race); ‡ in the
   expansion plan) has no `adaptedFrom` and `adaptation: "retold"`; its end
   note says what it was retold from, and its front matter may set `livingTradition`. The integrity test checks that the links run both ways and
   stay within one `workId`.
@@ -228,7 +233,7 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-113 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+118 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
@@ -236,8 +241,8 @@ and Mujo in `myths-balkan` as `romanian` and `albanian`, Amirani in `myths-cauca
 `myths-turkic-mongol` as `kyrgyz`, `mongol` and `altai`, Sang Kancil and Mount Ledang in
 `myths-indonesian-malay` as `malay`, and Khun Borom and Preah Thong in `myths-southeast-asia` as `lao`
 and `khmer`, and every story in `myths-african`, `myths-african-diaspora`, `myths-north-american`,
-`myths-mesoamerican`, `myths-andean` and `myths-south-american`, and in Spence's and Alexander's
-books, as its own people (`efik`, `zulu`, `african-american`, `cherokee`, `kiche`, `mexica` and so on;
+`myths-mesoamerican`, `myths-andean`, `myths-south-american` and `myths-polynesian`, and in
+Spence's, Alexander's and Westervelt's books, as its own people (`efik`, `zulu`, `african-american`, `cherokee`, `kiche`, `mexica`, `maori`, `samoan` and so on;
 Popocatépetl, a modern legend, is `mexican`); the Arthurian legends
 are their own culture, `arthurian`)
 and 18 themes (`gods-heroes` comes from the `MYTH_COLLECTIONS` rule, and from `OVERRIDES` for the
@@ -277,7 +282,8 @@ Russian epic heroes, since the Russian collections are fairy-tale books). Regene
   Twins "the Diné", Boas's Sedna "the Inuit", Hewitt's sky woman and the ‡ Peacemaker "the
   Haudenosaunee", Voth's Hopi origin "the Hopi", the ‡ Morning Star "the Pawnee", Spence's people of wood, people
   of maize and Hero Twins in Xibalba "the K'iche' Maya", and the ‡ Pachamama "Quechua and Aymara
-  people"; a retelling
+  people", Grey's Rangi and Papa and Tawhiri-ma-tea and the ‡ Tane "the Māori", and Liliuokalani's
+  Kumulipo and Westervelt's two Pele stories "Native Hawaiians"; a retelling
   inherits its original's (`build_simplified.py`). Their
   themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU`, `BUDDHIST`, `JAIN`
   and `SIKH` in `tag_stories.py`, among others; the integrity test checks), and the Buddhist, Jain and Sikh ones, like the Bible's and the
@@ -414,7 +420,7 @@ fine)`.
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
   and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai), `myths-chinese`, `myths-japanese`, `myths-korean`, `myths-vietnamese`, `myths-filipino`, `myths-indonesian-malay` (Indonesian
   and Malay) `myths-southeast-asia` (Thai, Lao and Khmer), `myths-african`, `myths-african-diaspora`, `myths-north-american`, `myths-mesoamerican` (K'iche' and
-  Mexica), `myths-andean` (Inca and Huarochirí) or `myths-south-american` (Taíno and South American) by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  Mexica), `myths-andean` (Inca and Huarochirí), `myths-south-american` (Taíno and South American) or `myths-polynesian` (Māori, Hawaiian, Samoan, Tahitian and Rapa Nui) by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -550,6 +556,18 @@ fine)`.
   man in a priest's robe are left out. Couto de Magalhães's O Selvagem, Koch-Grünberg's Vom Roroima
   zum Orinoco, Garcilaso's Royal Commentaries and Bourne's Pané could not be reached, hence the ‡
   South American stories; Alexander has the Mapuche flood in one sentence only.
+- Polynesia: Sir George Grey (d. 1898), Liliuokalani (d. 1917), Westervelt (d. 1939), Thrum (d. 1932),
+  George Pratt (d. 1894) for Thomas Powell's Samoan text (Powell d. 1887; John Fraser, its editor, d.
+  1904), and William J. Thomson (d. 1909). Grey's legend of Maui is cut into five stories; the episodes
+  in which Maui kills (his first victim, and Irawaru, his sister's husband, whom he turns into a dog)
+  are left out, and the notes say so. The death of Maui is `mature-themes` (he climbs inside the
+  sleeping goddess of death); its retelling is unflagged. Westervelt's Hawaiian "Maui Snares the Sun"
+  shares Grey's workId. Westervelt's chapters compare many islands' versions; only the Hawaiian
+  narrative (and the Samoan Sina, after Turner) is used. Thomson's Hotu Matu'a stops before the wars on
+  the homeland and on Rapa Nui (murder and cannibalism). Hiiaka's journey is left out: Westervelt tells
+  it in scattered chapters and Emerson's Pele and Hiiaka isn't in the sacred-texts mirror. Henry's
+  Ancient Tahiti, Smith's Hawaiki and Gill's Myths and Songs could not be reached, and Routledge's bird
+  cult is ethnography rather than a tale, hence the ‡ Ta'aroa, Kupe, Pania and birdman race.
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 
