@@ -1,0 +1,29 @@
+{
+ "id": "avila-huarochiri--the-llama-who-warned-of-the-flood",
+ "collectionId": "avila-huarochiri",
+ "order": 2,
+ "title": "The Llama Who Warned of the Flood",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "From Francisco de Ávila's account of the sacred stories of Huarochirí, in the mountains above Lima (1608), in Markham's translation. A choclo is an ear of maize."
+  },
+  {
+   "type": "p",
+   "text": "They relate that there was nearly an end to the world, which happened in the following way: An Indian was tethering his llama in a place where there was good pasture, and the animal resisted, showing sorrow and moaning after its manner, which it does by crying yu’ yu’. The master, who happened to be eating a choclo, observing this, threw the core (which they call coronta) at the llama, saying, \"Fool, why do you moan and refrain from eating? Have I not put you where there is good pasture?\" The llama thus replied: \"Madman! what do you know, and what can you suppose? Learn that I am not sad without good cause; for within five days the sea will rise and cover the whole earth, destroying all there is upon it.\" The man, wondering that his llama should speak, answered it by asking whether there was any way by which they could save themselves. The llama then said that the man must follow it quickly to the summit of a high mountain called Villca-coto, which is between this parish and San Geronimo de Surco, taking with him food for five days, and that he might thus be saved. The man did as he was told, carrying his load on his back and leading the llama, and he arrived on the summit of the mountain, where he found many different kinds of birds and animals assembled. Just as he and his llama reached the top the sea began to rise, and the water filled the valleys and covered the tops of the hills, except that of Villca-coto; but the animals were crowded together, for the water rose so high that some of them could hardly find foothold. Among these was a fox, whose tail was washed by the waves, which they say is the reason that the tips of foxes' tails are black. At the end of five days the waters began to abate, and the sea returned to its former bounds; but the whole earth was without inhabitants except that solitary man, from whom, they say, descend all the people who now exist."
+  }
+ ],
+ "workId": "huarochiri-flood",
+ "wordCount": 381,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 11.5,
+  "avgSentenceWords": 29.7,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-andean--the-llama-who-warned-of-the-flood"
+}

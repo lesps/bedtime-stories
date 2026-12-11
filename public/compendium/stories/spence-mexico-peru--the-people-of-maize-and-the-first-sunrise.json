@@ -1,0 +1,54 @@
+{
+ "id": "spence-mexico-peru--the-people-of-maize-and-the-first-sunrise",
+ "collectionId": "spence-mexico-peru",
+ "order": 6,
+ "title": "The People of Maize and the First Sunrise",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Popol Vuh, the Council Book of the K'iche' Maya of Guatemala, was written down in the K'iche' language in the 1550s; this is Spence's retelling of it. Spence tells this from the Popol Vuh's third book, after the Hero Twins. Tulan-Zuiva means the Seven Caves; Tohil, Avilix and Hacavitz are the gods of the first K'iche' families."
+  },
+  {
+   "type": "p",
+   "text": "The opening of the third book finds the gods once more deliberating as to the creation of man. Four men are evolved as the result of these deliberations. These beings were moulded from a paste of yellow and white maize, and were named Balam-Quitze (Tiger with the Sweet Smile), Balam-Agab (Tiger of the Night), Mahacutah (The Distinguished Name), and Iqi-Balam (Tiger of the Moon)."
+  },
+  {
+   "type": "p",
+   "text": "But the god Hurakan who had formed them was not overpleased with his handiwork, for these beings were too much like the gods themselves. The gods once more took counsel, and agreed that man must be less perfect and possess less knowledge than this new race. He must not become as a god. So Hurakan breathed a cloud over their eyes in order that they might only see a portion of the earth, whereas before they had been able to see the whole round sphere of the world. After this the four men were plunged into a deep sleep, and four women were created, who were given them as wives. These were Caha-Paluma (Falling Water), Choima (Beautiful Water), Tzununiha (House of the Water), and Cakixa (Water of Parrots, or Brilliant Water), who were espoused to the men in the respective order given above."
+  },
+  {
+   "type": "p",
+   "text": "These eight persons were the ancestors of the Kiche only, after which were created the forerunners of the other peoples. At this time there was no sun, and comparative darkness lay over the face of the earth. Men knew not the art of worship, but blindly lifted their eyes to heaven and prayed the Creator to send them quiet lives and the light of day. But no sun came, and dispeace entered their hearts. So they journeyed to a place called Tulan-Zuiva (The Seven Caves)--practically the same as Chicomoztoc in the Aztec myth--and there gods were vouchsafed to them. The names of these were Tohil, whom Balam-Quitze received; Avilix, whom Balam-Agab received; and Hacavitz, granted to Mahacutah. Iqi-Balam received a god, but as he had no family his worship and knowledge died out."
+  },
+  {
+   "type": "heading",
+   "text": "The Granting of Fire"
+  },
+  {
+   "type": "p",
+   "text": "Grievously did the Kiche feel the want of fire in the sunless world they inhabited, but this the god Tohil (The Rumbler, the Fire-god) quickly provided them with. However, a mighty rain descended and extinguished all the fires in the land. These, however, were always supplied again by Tohil, who had only to strike his feet together to produce fire. In this figure there is no difficulty in seeing a fully developed thunder-god."
+  },
+  {
+   "type": "heading",
+   "text": "The Kiche Babel"
+  },
+  {
+   "type": "p",
+   "text": "Tulan-Zuiva was a place of great misfortune to the Kiche, for here the race suffered alienation in its different branches by reason of a confounding of their speech, which recalls the story of Babel. Owing to this the first four men were no longer able to comprehend each other, and determined to leave the place of their mischance and to seek the leadership of the god Tohil into another and more fortunate sphere. In this journey they met with innumerable hardships. They had to cross many lofty mountains, and on one occasion had to make a long détour across the bed of the ocean, the waters of which were miraculously divided to permit of their passage. At last they arrived at a mountain which they called Hacavitz, after one of their deities, and here they remained, for it had been foretold that here they should see the sun. At last the luminary appeared. Men and beasts went wild with delight, although his beams were by no means strong, and he appeared more like a reflection in a mirror than the strong sun of later days whose fiery beams speedily sucked up the blood of victims on the altar. As he showed his face the three tribal gods of the Kiche were turned into stone, as were the gods or totems connected with the wild animals. Then arose the first Kiche town, or permanent dwelling-place."
+  }
+ ],
+ "workId": "kiche-maize-people",
+ "livingTradition": "the K'iche' Maya",
+ "wordCount": 712,
+ "readingMinutes": 4,
+ "readingLevel": {
+  "fkGrade": 9.7,
+  "avgSentenceWords": 22.8,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-mesoamerican--the-people-of-maize"
+}

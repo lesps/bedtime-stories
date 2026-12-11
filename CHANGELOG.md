@@ -50,6 +50,20 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 40: Mesoamerica, the Caribbean and South America. From Lewis Spence's The Myths of
+  Mexico and Peru (1913): the K'iche' Popol Vuh in six stories (the people of wood, Vukub-Cakix, the
+  earth-giants, the ball game and the princess of Xibalba, the Hero Twins in Xibalba, the people of
+  maize and the first sunrise), Quetzalcoatl leaving Tollan, the founding of Mexico, Huitzilopochtli's
+  birth (`mature-themes`) and Manco Ccapac. From Hartley Burr Alexander's Latin-American Mythology
+  (1920): the Taíno caves, gourd and sea (`mature-themes`), the Fifth Sun, the bones from the
+  underworld, the Akawaio Sigu and the tree of all fruits, Mani and the manioc, and the sun, the moon
+  and the Amazon. In Clements R. Markham's translations: Coniraya and Cavillaca (`mature-themes`) and
+  the llama who warned of the flood (Ávila, 1608) and Viracocha (Sarmiento, 1572). Retellings in three
+  new collections, `myths-mesoamerican`, `myths-andean` and `myths-south-american`, for all but the
+  earth-giants (middle band), with eight ‡ stories: Quetzalcoatl and the mountain of food,
+  Popocatépetl and Iztaccíhuatl (labelled a 19th-century legend), Pachamama, how night came out of
+  the tucumã nut, the guaraná eyes, the Curupira, Trentren Vilu and Caicai Vilu, and the Iara. Eleven
+  new cultures.
 - Mythology, part 39: North America. Cherokee myths of the world, the first fire, the Milky Way, the
   possum's tail and the tar wolf (Mooney, 1900); three Dakota Iktomi stories (Zitkala-Ša, 1901) and the
   buffalo and the field-mouse (the Eastmans, 1909); the Blackfoot Old Man and Scarface (Grinnell,

@@ -1,0 +1,78 @@
+{
+ "id": "myths-mesoamerican--quetzalcoatl-and-the-mountain-of-food",
+ "collectionId": "myths-mesoamerican",
+ "order": 8,
+ "title": "Quetzalcoatl and the Mountain of Food",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "When the gods had made the first people, they asked one another, \"What will the people eat?\" For there was no food anywhere that the gods knew of."
+  },
+  {
+   "type": "p",
+   "text": "Then Quetzalcoatl saw a red ant carrying a kernel of maize."
+  },
+  {
+   "type": "p",
+   "text": "\"Where did you find that?\" he asked."
+  },
+  {
+   "type": "p",
+   "text": "At first the ant would not tell him. But Quetzalcoatl kept asking, again and again, until at last the ant said, \"Over there,\" and pointed to a mountain. It was Tonacatepetl, the Mountain of Our Food, and all the food in the world was hidden inside it."
+  },
+  {
+   "type": "p",
+   "text": "The way into the mountain was far too small for a god. So Quetzalcoatl turned himself into a little black ant, and he followed the red ant through the tiny crack, deep into the mountain."
+  },
+  {
+   "type": "p",
+   "text": "Inside, there were heaps and heaps of maize. Quetzalcoatl picked up a kernel, and carried it all the way back to Tamoanchan, where the gods lived. Then he went back for another, and another."
+  },
+  {
+   "type": "p",
+   "text": "The gods chewed the maize until it was soft, and put it into the mouths of the first people. And the people grew strong."
+  },
+  {
+   "type": "p",
+   "text": "\"But what shall we do about the mountain?\" the gods asked. \"We cannot carry all the food out one kernel at a time.\""
+  },
+  {
+   "type": "p",
+   "text": "Quetzalcoatl tied a rope around Tonacatepetl and tried to drag it away. But the mountain was far too heavy, and it would not move."
+  },
+  {
+   "type": "p",
+   "text": "Then two wise old people, Oxomoco and Cipactonal, cast lots with maize kernels to find out what to do. \"Nanahuatl must split the mountain open,\" they said."
+  },
+  {
+   "type": "p",
+   "text": "So Nanahuatl struck the mountain with a bolt of lightning, and it split wide open. Out tumbled all the food that had been hidden inside: white maize, yellow maize, black maize and red maize, and beans, and amaranth, and chia."
+  },
+  {
+   "type": "p",
+   "text": "But before the people could gather it up, the Tlalocs, the gods of rain, rushed in and snatched it all: the blue Tlaloc, the white Tlaloc, the yellow Tlaloc and the red Tlaloc. And they have kept it ever since."
+  },
+  {
+   "type": "p",
+   "text": "That is why people must wait for the rain gods to send the rain. Only when the rain comes can the maize and the beans and all the other good food grow."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Mexica story in the Legend of the Suns, a Nahuatl manuscript of 1558. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "mexica-mountain-of-food",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 407,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.9,
+  "avgSentenceWords": 13.3,
+  "band": "middle"
+ }
+}

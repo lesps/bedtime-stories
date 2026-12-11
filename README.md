@@ -1,6 +1,6 @@
 # Storybook
 
-A calm, offline-capable reader for 1371 public-domain children's stories in 155 collections — Aesop
+A calm, offline-capable reader for 1416 public-domain children's stories in 162 collections — Aesop
 (with Milo Winter's illustrations), Grimm (Taylor's selection and Hunt's complete translation),
 Andersen, Beatrix Potter's 21 illustrated tales, Lang's Blue Fairy Book, Jacobs' English Fairy
 Tales, Kipling's Just So Stories, two collections of Japanese fairy tales (Ozaki; James with Warwick
@@ -109,6 +109,14 @@ Eastmans (1909), Blackfoot from George Bird Grinnell (1892), Wabanaki Glooskap f
 Sedna from Franz Boas (1888), the Seneca sky woman from J. N. B. Hewitt (1903) and the Hopi origin from
 H. R. Voth (1905); and, retold by Claude without a public-domain source, the Peacemaker, Raven and the
 light, Coyote and fire, Thunderbird and Whale, Morning Star and Evening Star, and the seven sisters.
+Mesoamerican, Andean, Caribbean and South American, each named by its people: the K'iche' Maya Popol
+Vuh and the Mexica Quetzalcoatl, Huitzilopochtli and founding of Mexico from Lewis Spence (1913), with
+his Inca Manco Ccapac; the Taíno origins, the Mexica Fifth Sun and bones from the underworld, the Akawaio
+tree of all fruits and the Tupi Mani and Amazon from Hartley Burr Alexander (1920); Coniraya and the
+llama who warned of the flood from Ávila's Huarochirí narrative, and Viracocha from Sarmiento, both in
+Clements R. Markham's translations; and, retold by Claude without a public-domain source, Quetzalcoatl
+and the mountain of food, Popocatépetl and Iztaccíhuatl, Pachamama, how night came, the guaraná eyes,
+the Curupira, Trentren Vilu and Caicai Vilu, and the Iara.
 Where no
 free English version exists, Claude's
 own translations from Homer, Pindar, Apollodorus, Pausanias, Cicero, Ovid, Snorri, the Golden
@@ -119,7 +127,7 @@ the Ryukyuan chronicles, the Korean founders Dangun, Bak Hyeokgeose and Jumong f
 Samguk sagi, and five Vietnamese legends from the Lĩnh Nam chích quái.
 Simplified retellings for young readers in Greek, Roman, Norse, German, English, Irish, Welsh,
 Scottish, Manx and Breton, Arthurian, Finnish, Estonian and Sámi, Lithuanian and Latvian, Russian,
-Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, Egyptian, Mesopotamian, Hittite and Canaanite, Hebrew Bible, Jewish legend, Christian, Qur'an, Persian, Armenian, Hindu, Tamil, Buddhist, Jain, Sikh, Sri Lankan, Tibetan and Nepalese, Turkic and Mongol, Chinese, Japanese, Korean, Vietnamese, Filipino, Indonesian and Malay, Thai, Lao and Khmer, African, African diaspora, and North American collections "Simply Told".
+Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, Egyptian, Mesopotamian, Hittite and Canaanite, Hebrew Bible, Jewish legend, Christian, Qur'an, Persian, Armenian, Hindu, Tamil, Buddhist, Jain, Sikh, Sri Lankan, Tibetan and Nepalese, Turkic and Mongol, Chinese, Japanese, Korean, Vietnamese, Filipino, Indonesian and Malay, Thai, Lao and Khmer, African, African diaspora, North American, Mesoamerican, Andean, and Caribbean and South American collections "Simply Told".
 
 **Live:** https://lesps.github.io/bedtime-stories/
 
@@ -188,7 +196,7 @@ trademarks on Peter Rabbit and other Potter characters, so don't use them in the
 or marketing. Check translator dates before distributing outside
 the US. To regenerate the data, see "Regenerating the compendium" in `SPEC.md`.
 
-The simplified retellings (the forty-four "Simply Told" collections, `myths-*`, `hebrew-bible`, `jewish-legends`, `christian-stories` and `quran-stories`) were written by Claude
+The simplified retellings (the forty-seven "Simply Told" collections, `myths-*`, `hebrew-bible`, `jewish-legends`, `christian-stories` and `quran-stories`) were written by Claude
 (Anthropic) from public-domain originals; their editable source is `tools/simplified/*.md`, rebuilt
 into story JSON by `tools/build_simplified.py`. Each one links to its original, except the few
 legends with no public-domain text available, whose end note says what they were retold from.

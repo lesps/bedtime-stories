@@ -1,0 +1,30 @@
+{
+ "id": "spence-mexico-peru--the-people-of-wood",
+ "collectionId": "spence-mexico-peru",
+ "order": 1,
+ "title": "The People of Wood",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Popol Vuh, the Council Book of the K'iche' Maya of Guatemala, was written down in the K'iche' language in the 1550s; this is Spence's retelling of it. Hurakan is the god of the wind, and Gucumatz the feathered serpent; Xpiyacoc and Xmucane are the grandfather and grandmother of the gods."
+  },
+  {
+   "type": "p",
+   "text": "The beginning of this interesting book is taken up with the Kiche story of the creation, and what occurred directly subsequent to that event. We are told that the god Hurakan, the mighty wind, a deity in whom we can discern a Kiche equivalent to Tezcatlipoca, passed over the universe, still wrapped in gloom. He called out \"Earth,\" and the solid land appeared. Then the chief gods took counsel among themselves as to what should next be made. These were Hurakan, Gucumatz or Quetzalcoatl, and Xpiyacoc and Xmucane, the mother and father gods. They agreed that animals should be created. This was accomplished, and they next turned their attention to the framing of man. They made a number of mannikins carved out of wood. But these were irreverent and angered the gods, who resolved to bring about their downfall. Then Hurakan (The Heart of Heaven) caused the waters to be swollen, and a mighty flood came upon the mannikins. Also a thick resinous rain descended upon them. The bird Xecotcovach tore out their eyes, the bird Camulatz cut off their heads, the bird Cotzbalam devoured their flesh, the bird Tecumbalam broke their bones and sinews and ground them into powder. Then all sorts of beings, great and small, abused the mannikins. The household utensils and domestic animals jeered at them, and made game of them in their plight. The dogs and hens said: \"Very badly have you treated us and you have bitten us. Now we bite you in turn.\" The millstones said: \"Very much were we tormented by you, and daily, daily, night and day, it was squeak, screech, screech, holi, holi, huqi, huqi, for your sake. Now you shall feel our strength, and we shall grind your flesh and make meal of your bodies.\" And the dogs growled at the unhappy images because they had not been fed, and tore them with their teeth. The cups and platters said: \"Pain and misery you gave us, smoking our tops and sides, cooking us over the fire, burning and hurting us as if we had no feeling. Now it is your turn, and you shall burn.\" The unfortunate mannikins ran hither and thither in their despair. They mounted upon the roofs of the houses, but the houses crumbled beneath their feet; they tried to climb to the tops of the trees, but the trees hurled them down; they were even repulsed by the caves, which closed before them. Thus this ill-starred race was finally destroyed and overthrown, and the only vestiges of them which remain are certain of their progeny, the little monkeys which dwell in the woods."
+  }
+ ],
+ "workId": "kiche-wooden-people",
+ "livingTradition": "the K'iche' Maya",
+ "wordCount": 489,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 7.6,
+  "avgSentenceWords": 18.3,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-mesoamerican--the-people-of-wood"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "myths-south-american--the-sun-the-moon-and-the-amazon",
+ "collectionId": "myths-south-american",
+ "order": 4,
+ "title": "The Sun, the Moon and the Amazon",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Many years ago, the Moon wanted to marry the Sun. But when they made up their minds to marry, they found that it would destroy the earth."
+  },
+  {
+   "type": "p",
+   "text": "The Sun's burning love would set the earth on fire. The Moon's tears would flood it. And fire and water would destroy each other: the fire would be put out, and the water would boil away."
+  },
+  {
+   "type": "p",
+   "text": "So the Sun and the Moon said goodbye, and went their separate ways, one on each side of the sky."
+  },
+  {
+   "type": "p",
+   "text": "The Moon cried for a whole day and a whole night. Her tears fell on the earth and flowed all the way down to the sea, and that was the great river Amazon."
+  },
+  {
+   "type": "p",
+   "text": "But the sea rose up against them. It would not let the Moon's tears mix with its waters. And so, to this day, the Moon's tears flow out to the sea for half the year, and back up the river for the other half."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Hartley Burr Alexander's “The Sun, the Moon and the Amazon” in Latin-American Mythology (1920). The original is listed under Other versions. A story told along the Amazon, in Nheengatu, the Tupi language spoken there, and written down by João Barbosa Rodrigues. The Amazon is the greatest river in the world, and the sea's tide pushes far up it."
+  }
+ ],
+ "workId": "tupi-sun-moon-amazon",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "alexander-latin-american--the-sun-the-moon-and-the-amazon",
+ "wordCount": 222,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 3.5,
+  "avgSentenceWords": 14.5,
+  "band": "middle"
+ }
+}

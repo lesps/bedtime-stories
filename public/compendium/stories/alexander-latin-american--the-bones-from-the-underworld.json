@@ -1,0 +1,29 @@
+{
+ "id": "alexander-latin-american--the-bones-from-the-underworld",
+ "collectionId": "alexander-latin-american",
+ "order": 3,
+ "title": "The Bones from the Underworld",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Mexica (Aztecs) built their capital, Tenochtitlan, where Mexico City is now. Mictlantecutli is the lord of Mictlan, the land of the dead, and Xolotl is the dog-headed god. The friar Gerónimo de Mendieta wrote this down in the 1590s."
+  },
+  {
+   "type": "p",
+   "text": "A complete version of the same myth is given by Mendieta, who credits it to Fray Andrés de Olmos, transmitted by word of mouth from Mexican caciques. Each province had its own narrative, he says, but they were agreed that in heaven were a god and goddess, Citlallatonac and Citlalicue, and that the goddess gave birth to a stone knife (tecpatl), to the amazement and horror of her other sons which were in heaven. The stone hurled forth by these outraged sons and falling to Chicomoxtoc (\"Seven Caves\"), was shattered, and from its fragments arose sixteen hundred earth-godlings. These sent Tlotli, the Hawk, heavenward to demand of their mother the privilege of creating men to be their servants; and she replied that they should send to Mictlantecutli, Lord of Hell, for a bone or ashes of the dead, from which a man and woman would be born. Xolotl was dispatched as messenger, secured the bone, and fled with it; but being pursued by the Lord of Hell, he stumbled, and the bone broke. With such fragments as he could secure he reached the earth, and the bones, placed in a vessel, were sprinkled with blood drawn from the bodies of the gods. On the fourth day a boy emerged from the mixture; on the eighth, a girl; and these were reared by Xolotl to become parents of mankind. Men differ in size because the bone broke into unequal fragments; and as human beings multiplied, they were assigned as servants to the several gods."
+  }
+ ],
+ "workId": "mexica-bones",
+ "wordCount": 293,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 12.9,
+  "avgSentenceWords": 31.9,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-mesoamerican--the-bones-from-the-underworld"
+}

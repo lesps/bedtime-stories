@@ -1,0 +1,70 @@
+{
+ "id": "myths-south-american--the-iara",
+ "collectionId": "myths-south-american",
+ "order": 9,
+ "title": "The Iara of the River",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "In the great rivers of Brazil, people say, there lives a lady of the waters called the Iara. She has long dark hair and green eyes, and in the evening, when the sun goes down, she rises up out of the water to sit on a rock, and comb her hair, and sing."
+  },
+  {
+   "type": "p",
+   "text": "Her singing is the most beautiful sound in the world. Anyone who hears it wants to go to her, and follow her down under the water. And whoever follows her down there never comes back."
+  },
+  {
+   "type": "p",
+   "text": "Once there was a young fisherman named Jaraguari, who lived by the river with his mother. Every day he took his canoe out on the river to fish. Every evening he came home with his catch."
+  },
+  {
+   "type": "p",
+   "text": "But one evening he came home later than usual, and very quiet. He would not eat, and he sat staring out at the water."
+  },
+  {
+   "type": "p",
+   "text": "\"What is the matter, my son?\" asked his mother."
+  },
+  {
+   "type": "p",
+   "text": "\"I heard a song on the river,\" said Jaraguari, \"and I saw a lady sitting on a rock, combing her hair. I have never seen anyone so beautiful.\""
+  },
+  {
+   "type": "p",
+   "text": "His mother was afraid. \"That is the Iara,\" she said. \"Promise me you will never listen to her again. Whoever follows the Iara is lost to his family forever.\""
+  },
+  {
+   "type": "p",
+   "text": "Jaraguari promised. But every evening after that, he went down to the river, and listened, and every evening he grew quieter and sadder."
+  },
+  {
+   "type": "p",
+   "text": "Then one evening, at sunset, his mother saw him paddling his canoe out onto the river. She ran down to the bank, calling his name. But he did not turn round. Out in the middle of the river, a lady rose up out of the water, singing, and held out her arms to him. And the canoe, with Jaraguari in it, slipped slowly down under the water, and was gone."
+  },
+  {
+   "type": "p",
+   "text": "Jaraguari never came home. But the people say he is not dead. He lives with the Iara in her palace under the river."
+  },
+  {
+   "type": "p",
+   "text": "And that is why, along the rivers of Brazil, when the sun goes down and someone hears singing on the water, mothers call their children home, and fishermen paddle back to shore as fast as they can."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Iara, or Uiara, the lady of the waters in Tupi tradition, as she is still told of along the rivers of Brazil. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "tupi-iara",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 411,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 5.4,
+  "avgSentenceWords": 12.7,
+  "band": "middle"
+ }
+}

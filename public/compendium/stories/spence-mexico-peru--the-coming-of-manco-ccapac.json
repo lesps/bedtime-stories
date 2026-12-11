@@ -1,0 +1,29 @@
+{
+ "id": "spence-mexico-peru--the-coming-of-manco-ccapac",
+ "collectionId": "spence-mexico-peru",
+ "order": 10,
+ "title": "The Coming of Manco Ccapac",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Inca ruled the Andes from their capital, Cuzco, in Peru, and Manco Ccapac (Manco Cápac) was the first Inca. Lake Titicaca is high in the Andes, between Peru and Bolivia."
+  },
+  {
+   "type": "p",
+   "text": "Peruvian myth has its Quetzalcoatl in Manco Ccapac, a veritable son of the sun. The Life-giver, observing the deplorable condition of mankind, who seemed to exist for war and feasting alone, despatched his son, Manco Ccapac, and his sister-wife, Mama Oullo Huaca, to earth for the purpose of instructing the degraded peoples in the arts of civilised life. The heavenly pair came to earth in the neighbourhood of Lake Titicaca, and were provided with a golden wedge which they were assured would sink into the earth at the precise spot on which they should commence their missionary labours. This phenomenon occurred at Cuzco, where the wedge disappeared. The derivation of the name Cuzco, which means \"Navel,\" or, in more modern terms, \"Hub of the Universe,\" proves that it was regarded as a great culture-centre. On this spot the civilising agents pitched their camp, gathering the uncultured folk of the country around them. Whilst Manco taught the men the arts of agriculture, Mama Oullo instructed the women in those of weaving and spinning. Great numbers gathered in the vicinity of Cuzco, and the foundations of a city were laid. Under the mild rule of the heavenly pair the land of Peru abounded in every desirable thing, like the Eden of Genesis."
+  }
+ ],
+ "workId": "inca-manco-capac",
+ "wordCount": 241,
+ "readingMinutes": 1,
+ "readingLevel": {
+  "fkGrade": 11.8,
+  "avgSentenceWords": 23.7,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-andean--manco-capac-and-the-golden-wedge"
+}

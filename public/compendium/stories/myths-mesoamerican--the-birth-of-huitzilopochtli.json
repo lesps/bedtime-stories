@@ -1,0 +1,91 @@
+{
+ "id": "myths-mesoamerican--the-birth-of-huitzilopochtli",
+ "collectionId": "myths-mesoamerican",
+ "order": 10,
+ "title": "The Birth of Huitzilopochtli",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, at the foot of Coatepec, the Serpent Mountain, there lived a good and faithful woman named Coatlicue. She was the mother of a great many sons, the Centzonuitznaua, and of a daughter named Coyolxauhqui. Every day Coatlicue climbed a little hill to pray to the gods."
+  },
+  {
+   "type": "p",
+   "text": "One day, while she was praying, a small ball of brightly coloured feathers floated down on her from the sky. She liked its bright colours so much that she tucked it into her dress, meaning to give it to the sun god as a gift. Some time afterwards, she found out that she was going to have another baby."
+  },
+  {
+   "type": "p",
+   "text": "When her sons heard about it, they were furious. They shouted at their mother, and said cruel things to her, and their sister Coyolxauhqui stirred them up against her."
+  },
+  {
+   "type": "p",
+   "text": "Coatlicue was frightened and worried. But the spirit of her unborn baby spoke to her, and comforted her. Her sons, though, felt that their family had been shamed, and they made a plan to kill their mother. They put on their war clothes and fixed their hair the way warriors did before a battle."
+  },
+  {
+   "type": "p",
+   "text": "But one of the brothers, Quauitlicac, changed his mind. He went to the baby who had not yet been born, Huitzilopochtli, and told him what his brothers were planning."
+  },
+  {
+   "type": "p",
+   "text": "\"Brother,\" said Huitzilopochtli, \"listen carefully. I know all about what is going to happen.\""
+  },
+  {
+   "type": "p",
+   "text": "The brothers set out to find their mother, with their sister Coyolxauhqui marching at their head. They were armed from head to toe, and carried bundles of darts."
+  },
+  {
+   "type": "p",
+   "text": "Quauitlicac climbed the mountain to tell Huitzilopochtli that his brothers were coming."
+  },
+  {
+   "type": "p",
+   "text": "\"Watch where they are,\" said the unborn god. \"How far have they come?\""
+  },
+  {
+   "type": "p",
+   "text": "\"To Tzompantitlan,\" said Quauitlicac."
+  },
+  {
+   "type": "p",
+   "text": "A little later Huitzilopochtli asked, \"Where are they now?\""
+  },
+  {
+   "type": "p",
+   "text": "\"At Coaxalco,\" came the answer."
+  },
+  {
+   "type": "p",
+   "text": "Once more Huitzilopochtli asked how far his enemies had come."
+  },
+  {
+   "type": "p",
+   "text": "\"They are at Petlac now,\" said Quauitlicac."
+  },
+  {
+   "type": "p",
+   "text": "A little while after that, Quauitlicac told him that the brothers were nearly there, with Coyolxauhqui leading them. And at the very moment the brothers arrived, Huitzilopochtli was born. He sprang out waving a blue shield and a blue spear. His face was painted, there were feathers on his head, and his left leg was covered with hummingbird feathers."
+  },
+  {
+   "type": "p",
+   "text": "He struck Coyolxauhqui with a bolt of lightning shaped like a snake. Then he chased his brothers four times around the mountain. They did not even try to fight back, but ran for their lives. Many of them fell into the nearby lake. Only a few got away, to a place called Uitzlampa, and there they gave up their weapons to Huitzilopochtli, and surrendered."
+  },
+  {
+   "type": "note",
+   "text": "A simplified retelling of Lewis Spence's “The Birth of Huitzilopochtli” in The Myths of Mexico and Peru (1913). The original is listed under Other versions only when “Show stories with mature themes” is on in Settings. A Mexica (Aztec) story. Huitzilopochtli, Hummingbird on the Left, was the Mexica god of the sun and of war. Coatepec is the Serpent Mountain. Coatlicue is his mother, Coyolxauhqui his sister, and the Centzonuitznaua, the Four Hundred Southerners, are his brothers."
+  }
+ ],
+ "workId": "mexica-huitzilopochtli",
+ "adaptation": "simplified",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "adaptedFrom": "spence-mexico-peru--the-birth-of-huitzilopochtli",
+ "wordCount": 521,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 5.6,
+  "avgSentenceWords": 12.7,
+  "band": "middle"
+ }
+}

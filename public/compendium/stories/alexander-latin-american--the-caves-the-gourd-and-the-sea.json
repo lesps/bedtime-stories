@@ -1,0 +1,35 @@
+{
+ "id": "alexander-latin-american--the-caves-the-gourd-and-the-sea",
+ "collectionId": "alexander-latin-american",
+ "order": 1,
+ "title": "The Caves, the Gourd and the Sea",
+ "origin": null,
+ "excluded": false,
+ "flags": [
+  "mature-themes"
+ ],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Taíno lived on the islands of the Caribbean when Columbus came. Fray Ramón Pané lived among them on Hispaniola, the island of Haiti and the Dominican Republic, and wrote down their beliefs in 1498; Alexander gives his account. Zemis are sacred figures, a calabash is a gourd, and cassava bread is made from manioc."
+  },
+  {
+   "type": "p",
+   "text": "The earliest Indians appeared, according to the legend, from two caverns of a certain mountain of Hispaniola--\"most of the people that first inhabited the island came out of Cacibagiagua,\" while the others emerged from Amaiauva (it is altogether likely that the two caves represent two races or tribal stocks). Before the people came forth, a watchman, Marocael, guarded the entrances by night; but, once delaying his return into the caves until after dawn, the sun transformed him into a stone; while others, going a-fishing, were also caught by the sun and were changed into trees. As for the sun and moon, they, too, came from a certain grotto, called Giovava, to which, says Fray Ramon, the Indians paid great veneration, having it all painted \"without any figure, but with leaves and the like\"; and keeping in it two stone zemis which looked \"as if they sweated\"; to these they went when they wanted rain."
+  },
+  {
+   "type": "p",
+   "text": "The story of the origin of the sea is a little more complex. In introducing the tale, Fray Ramon says: \"I, writing in haste and not having paper enough, could not place everything rightly.... Let us now return to what we should have said first, that is, their opinion concerning the origin and beginning of the sea.\" There was a certain man, Giaia, whose son, Giaiael (\"Giaia's son\"), undertook to kill his father, but was himself slain by the parent, who put the bones into a calabash, which he hung in the top of his house. One day he took the calabash down, and looking into it, an abundance of fishes, great and small, came forth, since into these the bones had changed. Later on, while Giaia was absent, there came to his house four sons, born at a birth from a certain woman, Itiba Tahuvava, who was cut open that they might be delivered--\"the first that they cut out was Caracaracol, that is, 'Mangy.'\" These four brothers took the calabash and ate of the fish, but seeing Giaia returning, in their haste they replaced it badly, with the result that \"there ran so much water from it as overflowed all the country, and with it came out abundance of fish, and hence they believe the sea had its origin.\" Fray Ramon goes on to tell how, the four brothers being hungry, one of them begged cassaba bread of a certain man, but was struck by him with tobacco. Thereupon his shoulder swelled up painfully; and when it was opened, a live female tortoise issued forth--\"so they built their house and bred up the tortoise.\""
+  }
+ ],
+ "workId": "taino-origins",
+ "wordCount": 484,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 14.8,
+  "avgSentenceWords": 36.1,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-south-american--the-caves-the-gourd-and-the-sea"
+}

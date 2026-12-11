@@ -109,7 +109,11 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           Africa and Jekyll's Jamaican Song and Story from Gutenberg;
                           extract_north_american.py: Mooney, Zitkala-Ša, the Eastmans, Grinnell, Leland,
                           Schoolcraft, Matthews and Boas from Gutenberg, Hewitt's Seneca sky woman and
-                          Voth's Hopi origin from sacred-texts.com)
+                          Voth's Hopi origin from sacred-texts.com; extract_latin_american.py:
+                          Spence's Myths of Mexico and Peru (his Popol Vuh, Quetzalcoatl, the founding of
+                          Mexico, Huitzilopochtli, Manco Ccapac) and Alexander's Latin-American Mythology
+                          (Taíno, Mexica, Akawaio and Tupi) from Gutenberg, and Markham's Ávila
+                          (Huarochirí) and Sarmiento (Viracocha) from sacred-texts.com)
 tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
 tools/plain_text.py       shared helpers for Gutenberg plain texts: paragraphs, make_story, report
 tools/simplified/*.md     editable source of the simplified retellings (front matter, whose values
@@ -168,7 +172,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1371 stories, 155 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1416 stories, 162 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -202,7 +206,10 @@ them.
   Kintu and Nambi, Mwindo, Liongo, the banana and the moon, Litaolane) and three of the diaspora (Brer
   Rabbit, Bouki and Malice, Yemanjá), and six North American stories (the Peacemaker, Raven and the
   light, Coyote and fire, Thunderbird and Whale, Morning Star and Evening Star, the seven sisters and
-  the rock tower); ‡ in the
+  the rock tower), two Mesoamerican (Quetzalcoatl and the mountain of food, and Popocatépetl and
+  Iztaccíhuatl, a 19th-century legend and labelled as one), Pachamama, and five South American (how
+  night came out of the tucumã nut, the guaraná eyes, the Curupira, Trentren Vilu and Caicai Vilu, the
+  Iara); ‡ in the
   expansion plan) has no `adaptedFrom` and `adaptation: "retold"`; its end
   note says what it was retold from, and its front matter may set `livingTradition`. The integrity test checks that the links run both ways and
   stay within one `workId`.
@@ -221,15 +228,17 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-102 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+113 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
 and Mujo in `myths-balkan` as `romanian` and `albanian`, Amirani in `myths-caucasus` as `georgian`, and Baal and the purple dye in `myths-hittite-canaanite` as `canaanite`, the lake of Nepal in `myths-tibet-nepal` as `nepalese`, and Manas, the two Mongol stories and Ülgen in
 `myths-turkic-mongol` as `kyrgyz`, `mongol` and `altai`, Sang Kancil and Mount Ledang in
 `myths-indonesian-malay` as `malay`, and Khun Borom and Preah Thong in `myths-southeast-asia` as `lao`
-and `khmer`, and every story in `myths-african`, `myths-african-diaspora` and `myths-north-american` as its
-own people (`efik`, `zulu`, `african-american`, `cherokee` and so on); the Arthurian legends
+and `khmer`, and every story in `myths-african`, `myths-african-diaspora`, `myths-north-american`,
+`myths-mesoamerican`, `myths-andean` and `myths-south-american`, and in Spence's and Alexander's
+books, as its own people (`efik`, `zulu`, `african-american`, `cherokee`, `kiche`, `mexica` and so on;
+Popocatépetl, a modern legend, is `mexican`); the Arthurian legends
 are their own culture, `arthurian`)
 and 18 themes (`gods-heroes` comes from the `MYTH_COLLECTIONS` rule, and from `OVERRIDES` for the
 Russian epic heroes, since the Russian collections are fairy-tale books). Regenerate with `python3 tools/tag_stories.py` after any data change.
@@ -266,7 +275,9 @@ Russian epic heroes, since the Russian collections are fairy-tale books). Regene
   Rastafarians", the ‡ Golden Stool "the Asante", Mawu-Lisa "followers of Vodun", Enkai "the Maasai"
   and Yemanjá "followers of Candomblé and Umbanda", Grinnell's Scarface "the Blackfoot", Matthews's
   Twins "the Diné", Boas's Sedna "the Inuit", Hewitt's sky woman and the ‡ Peacemaker "the
-  Haudenosaunee", Voth's Hopi origin "the Hopi" and the ‡ Morning Star "the Pawnee"; a retelling
+  Haudenosaunee", Voth's Hopi origin "the Hopi", the ‡ Morning Star "the Pawnee", Spence's people of wood, people
+  of maize and Hero Twins in Xibalba "the K'iche' Maya", and the ‡ Pachamama "Quechua and Aymara
+  people"; a retelling
   inherits its original's (`build_simplified.py`). Their
   themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU`, `BUDDHIST`, `JAIN`
   and `SIKH` in `tag_stories.py`, among others; the integrity test checks), and the Buddhist, Jain and Sikh ones, like the Bible's and the
@@ -402,7 +413,8 @@ fine)`.
   Estonian and Sámi), `myths-baltic` (Lithuanian and Latvian), `myths-russian`, `myths-west-slavic` (Polish and Czech),
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
   and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai), `myths-chinese`, `myths-japanese`, `myths-korean`, `myths-vietnamese`, `myths-filipino`, `myths-indonesian-malay` (Indonesian
-  and Malay) `myths-southeast-asia` (Thai, Lao and Khmer), `myths-african`, `myths-african-diaspora` or `myths-north-american` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  and Malay) `myths-southeast-asia` (Thai, Lao and Khmer), `myths-african`, `myths-african-diaspora`, `myths-north-american`, `myths-mesoamerican` (K'iche' and
+  Mexica), `myths-andean` (Inca and Huarochirí) or `myths-south-american` (Taíno and South American) by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -524,6 +536,20 @@ fine)`.
   Speck (d. 1950) and Rasmussen's translator (death date unknown) aren't public domain everywhere,
   hence the ‡ stories; Curtin's Wintu Olelbis, Cushing's Zuñi creation and Kanati and Selu (the boys kill their mother) are
   left out. White Buffalo Calf Woman is left out, as agreed.
+- Latin America: Spence (d. 1955), Alexander (d. 1939), and Clements R. Markham (d. 1916) for Ávila's
+  Huarochirí narrative (1608) and Sarmiento's History of the Incas (1572). Spence's Popol Vuh is a
+  retelling, split into six stories; in it the Twins' father and uncle become the sun and moon, and the
+  note says that most readings today give that to the Twins. The Fifth Sun carries the rabbit in the
+  moon, so the plan's separate rabbit story isn't needed; in Mendieta's bones story the god who goes
+  to the underworld is Xolotl, not Quetzalcoatl. The plan's Makunaima is Brett's Akawaio Sigu and the
+  tree of all fruits, as Alexander quotes it, and Mani is Couto de Magalhães's version as Alexander
+  gives it (not Whiffen's, a seduction). `mature-themes`: Huitzilopochtli's birth (his brothers set
+  out to kill their mother; Plan ◐), the Taíno origins (a father kills his son; a mother is cut open)
+  and Coniraya (his seed in a fruit; the daughters of Pachacamac); their retellings are unflagged.
+  Sarmiento's Cañari flood fable (a concubine), his asides and his picture of Viracocha as a white
+  man in a priest's robe are left out. Couto de Magalhães's O Selvagem, Koch-Grünberg's Vom Roroima
+  zum Orinoco, Garcilaso's Royal Commentaries and Bourne's Pané could not be reached, hence the ‡
+  South American stories; Alexander has the Mapuche flood in one sentence only.
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 
