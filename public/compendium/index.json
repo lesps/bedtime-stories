@@ -2040,6 +2040,42 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 20
+  },
+  {
+   "id": "parker-australian",
+   "title": "Australian Legendary Tales",
+   "author": "K. Langloh Parker",
+   "contributor": null,
+   "firstPublished": 1896,
+   "source": "https://www.gutenberg.org/ebooks/3833",
+   "originalLanguage": "kld",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 4
+  },
+  {
+   "id": "myths-australian",
+   "title": "Aboriginal Australian Stories, Simply Told",
+   "author": "Traditional (Aboriginal Australian)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 4
+  },
+  {
+   "id": "myths-melanesian-micronesian",
+   "title": "Melanesian and Micronesian Myths, Simply Told",
+   "author": "Traditional (Melanesian and Micronesian)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 5
   }
  ],
  "stories": [
@@ -24276,6 +24312,233 @@
    "readingLevel": {
     "fkGrade": 6.3,
     "avgSentenceWords": 18.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "parker-australian--dinewan-the-emu-and-goomblegubbon-the-bustard",
+   "collectionId": "parker-australian",
+   "order": 1,
+   "title": "Dinewan the Emu and Goomblegubbon the Bustard",
+   "wordCount": 1352,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-emu-bustard",
+   "readingLevel": {
+    "fkGrade": 6.1,
+    "avgSentenceWords": 15.2,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "parker-australian--the-fire-makers",
+   "collectionId": "parker-australian",
+   "order": 2,
+   "title": "The Fire Makers",
+   "wordCount": 1592,
+   "readingMinutes": 9,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-fire-makers",
+   "readingLevel": {
+    "fkGrade": 8.6,
+    "avgSentenceWords": 21.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-australian--the-fire-makers"
+  },
+  {
+   "id": "parker-australian--bahloo-the-moon-and-the-daens",
+   "collectionId": "parker-australian",
+   "order": 3,
+   "title": "Bahloo the Moon and the Daens",
+   "wordCount": 643,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-bahloo",
+   "readingLevel": {
+    "fkGrade": 6.4,
+    "avgSentenceWords": 20.6,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-australian--bahloo-the-moon"
+  },
+  {
+   "id": "parker-australian--mayrah-the-wind-that-blows-the-winter-away",
+   "collectionId": "parker-australian",
+   "order": 4,
+   "title": "Mayrah, the Wind That Blows the Winter Away",
+   "wordCount": 445,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-mayrah",
+   "readingLevel": {
+    "fkGrade": 10.5,
+    "avgSentenceWords": 27.8,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-australian--mayrah"
+  },
+  {
+   "id": "myths-australian--the-fire-makers",
+   "collectionId": "myths-australian",
+   "order": 2,
+   "title": "The Fire Makers",
+   "wordCount": 1130,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-fire-makers",
+   "readingLevel": {
+    "fkGrade": 4.2,
+    "avgSentenceWords": 13.6,
+    "band": "middle"
+   },
+   "adaptedFrom": "parker-australian--the-fire-makers"
+  },
+  {
+   "id": "myths-australian--bahloo-the-moon",
+   "collectionId": "myths-australian",
+   "order": 3,
+   "title": "Bahloo the Moon",
+   "wordCount": 630,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-bahloo",
+   "readingLevel": {
+    "fkGrade": 3.8,
+    "avgSentenceWords": 13.6,
+    "band": "middle"
+   },
+   "adaptedFrom": "parker-australian--bahloo-the-moon-and-the-daens"
+  },
+  {
+   "id": "myths-australian--mayrah",
+   "collectionId": "myths-australian",
+   "order": 4,
+   "title": "Mayrah, the Wind That Blows the Winter Away",
+   "wordCount": 429,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-mayrah",
+   "readingLevel": {
+    "fkGrade": 5.7,
+    "avgSentenceWords": 15.5,
+    "band": "middle"
+   },
+   "adaptedFrom": "parker-australian--mayrah-the-wind-that-blows-the-winter-away"
+  },
+  {
+   "id": "myths-australian--tiddalik",
+   "collectionId": "myths-australian",
+   "order": 5,
+   "title": "Tiddalik the Frog",
+   "wordCount": 464,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "gunai-tiddalik",
+   "readingLevel": {
+    "fkGrade": 4.7,
+    "avgSentenceWords": 10.6,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-melanesian-micronesian--qat-buys-the-night",
+   "collectionId": "myths-melanesian-micronesian",
+   "order": 1,
+   "title": "Qat Buys the Night",
+   "wordCount": 474,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "banks-qat-night",
+   "readingLevel": {
+    "fkGrade": 2.5,
+    "avgSentenceWords": 11.1,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-melanesian-micronesian--to-kabinana-and-to-karvuvu",
+   "collectionId": "myths-melanesian-micronesian",
+   "order": 2,
+   "title": "To Kabinana and To Karvuvu",
+   "wordCount": 436,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tolai-two-brothers",
+   "readingLevel": {
+    "fkGrade": 2.8,
+    "avgSentenceWords": 10.2,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-melanesian-micronesian--ndengei",
+   "collectionId": "myths-melanesian-micronesian",
+   "order": 3,
+   "title": "Ndengei the Great Serpent",
+   "wordCount": 301,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "fijian-ndengei",
+   "readingLevel": {
+    "fkGrade": 4.6,
+    "avgSentenceWords": 13.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-melanesian-micronesian--nareau-the-spider",
+   "collectionId": "myths-melanesian-micronesian",
+   "order": 4,
+   "title": "Nareau the Spider",
+   "wordCount": 360,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiribati-nareau",
+   "readingLevel": {
+    "fkGrade": 3.2,
+    "avgSentenceWords": 11.2,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-melanesian-micronesian--olofat-brings-fire",
+   "collectionId": "myths-melanesian-micronesian",
+   "order": 5,
+   "title": "Olofat Brings Fire",
+   "wordCount": 313,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "carolines-olofat",
+   "readingLevel": {
+    "fkGrade": 4.0,
+    "avgSentenceWords": 13.9,
     "band": "middle"
    }
   }

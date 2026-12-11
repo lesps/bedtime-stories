@@ -1,0 +1,70 @@
+{
+ "id": "myths-melanesian-micronesian--to-kabinana-and-to-karvuvu",
+ "collectionId": "myths-melanesian-micronesian",
+ "order": 2,
+ "title": "To Kabinana and To Karvuvu",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Long ago, there were two brothers. One was To Kabinana, who was wise, and the other was To Karvuvu, who was foolish. Between them, they made many of the things in the world. Whatever To Kabinana made turned out well, and whatever To Karvuvu made turned out badly."
+  },
+  {
+   "type": "p",
+   "text": "One day To Kabinana carved a fish out of wood. It was a thum, a good little fish. He put it in the sea, and it came alive and swam about. And he made it so that it would chase other little fish into the shallows by the shore, where people could catch them."
+  },
+  {
+   "type": "p",
+   "text": "To Karvuvu saw this, and he wanted to do the same. So he carved a fish too, and put it in the sea. But the fish he had carved was a shark. And the shark did not chase the little fish to the shore for people to catch. It ate them all up!"
+  },
+  {
+   "type": "p",
+   "text": "To Karvuvu went crying to his brother. \"I wish I had never made my fish,\" he said, \"because it eats up all the others.\""
+  },
+  {
+   "type": "p",
+   "text": "\"Why did you make a shark?\" said To Kabinana. \"Now it will not only eat the other fish. It will eat people too.\" And so it has been ever since."
+  },
+  {
+   "type": "p",
+   "text": "There is another story about the brothers, and their mother."
+  },
+  {
+   "type": "p",
+   "text": "In those days people did not die. When they grew old, they simply took off their old skin, like a snake, and underneath they were young again."
+  },
+  {
+   "type": "p",
+   "text": "One day the brothers' mother went down to the stream and took off her old, wrinkled skin. She threw it into the water, and it floated away. And she came back home young and fresh again."
+  },
+  {
+   "type": "p",
+   "text": "But when To Karvuvu saw her, he did not know her. He cried and cried. \"You are not my mother!\" he said. \"My mother is old. I don't know you. Go away!\""
+  },
+  {
+   "type": "p",
+   "text": "He cried so much that at last his mother went back to the stream and found her old skin, and put it on again. \"Very well,\" she said. \"Since you would not know me, from now on people will grow old and die. Only the snakes will change their skins and live on.\""
+  },
+  {
+   "type": "p",
+   "text": "And that is why, the Tolai say, snakes shed their skins and stay young, but people grow old and die."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the Tolai stories of the brothers To Kabinana and To Karvuvu, from New Britain, in Papua New Guinea, as Roland B. Dixon retells them in Oceanic Mythology (1916). There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "tolai-two-brothers",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 436,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 2.8,
+  "avgSentenceWords": 10.2,
+  "band": "early"
+ }
+}

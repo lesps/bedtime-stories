@@ -133,6 +133,13 @@ CULTURES = [
     ("samoan", "Samoan"),
     ("tahitian", "Tahitian"),
     ("rapanui", "Rapa Nui"),
+    ("yuwaalaraay", "Yuwaalaraay (Euahlayi)"),
+    ("gunai", "Gunai (Kurnai)"),
+    ("banks-islands", "Banks Islands (Vanuatu)"),
+    ("tolai", "Tolai"),
+    ("fijian", "Fijian"),
+    ("kiribati", "I-Kiribati"),
+    ("carolinian", "Carolinian"),
 ]
 
 THEMES = [
@@ -327,6 +334,9 @@ COLLECTION_CULTURE = {
     "pratt-samoan-creation": "samoan",
     "thomson-easter-island": "rapanui",
     "myths-polynesian": "maori",
+    "parker-australian": "yuwaalaraay",
+    "myths-australian": "yuwaalaraay",
+    "myths-melanesian-micronesian": "banks-islands",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -434,6 +444,11 @@ STORY_CULTURE = {
     "myths-polynesian--hotu-matua": "rapanui",
     "myths-polynesian--the-birdman-race": "rapanui",
     "myths-polynesian--taaroa": "tahitian",
+    "myths-australian--tiddalik": "gunai",
+    "myths-melanesian-micronesian--to-kabinana-and-to-karvuvu": "tolai",
+    "myths-melanesian-micronesian--ndengei": "fijian",
+    "myths-melanesian-micronesian--nareau-the-spider": "kiribati",
+    "myths-melanesian-micronesian--olofat-brings-fire": "carolinian",
 }
 
 # Myth collections: every story gets the gods-heroes theme.
@@ -530,6 +545,9 @@ MYTH_COLLECTIONS = {
     "pratt-samoan-creation",
     "thomson-easter-island",
     "myths-polynesian",
+    "parker-australian",
+    "myths-australian",
+    "myths-melanesian-micronesian",
 }
 
 ORIGIN_CULTURE = [
@@ -1527,6 +1545,31 @@ for _sid, _o in {
     "myths-polynesian--pania-of-the-reef": {"add": ["magic", "family", "legends"]},
     "myths-polynesian--taaroa": {"add": ["how-things-began", "legends"], "remove": ["quests"]},
     "myths-polynesian--the-birdman-race": {"add": ["animals", "how-things-began"]},
+}.items():
+    OVERRIDES[_sid] = _o
+# Australia, Melanesia and Micronesia. Parker's Yuwaalaraay stories and the Gunai Tiddalik are sacred
+# to living traditions and never get "magic" or "ghosts".
+OCEANIA = {
+    ("parker-australian--the-fire-makers", "myths-australian--the-fire-makers"):
+        {"add": ["animals", "tricksters", "how-things-began", "legends"]},
+    ("parker-australian--bahloo-the-moon-and-the-daens", "myths-australian--bahloo-the-moon"):
+        {"add": ["animals", "how-things-began", "legends"]},
+    ("parker-australian--mayrah-the-wind-that-blows-the-winter-away", "myths-australian--mayrah"):
+        {"add": ["animals", "how-things-began", "legends", "gentle"]},
+}
+for (_orig, _retold), _o in OCEANIA.items():
+    OVERRIDES[_orig] = OVERRIDES[_retold] = _o
+for _sid, _o in {
+    "parker-australian--dinewan-the-emu-and-goomblegubbon-the-bustard":
+        {"add": ["animals", "how-things-began", "fables"], "remove": ["gods-heroes"]},
+    "myths-australian--tiddalik": {"add": ["how-things-began", "legends"], "remove": ["fools"]},
+    "myths-melanesian-micronesian--qat-buys-the-night": {"add": ["how-things-began", "magic", "legends"],
+                                                         "remove": ["family", "quests"]},
+    "myths-melanesian-micronesian--to-kabinana-and-to-karvuvu": {"add": ["how-things-began", "magic", "legends"]},
+    "myths-melanesian-micronesian--ndengei": {"add": ["how-things-began", "monsters"], "remove": ["gentle"]},
+    "myths-melanesian-micronesian--nareau-the-spider": {"add": ["how-things-began", "magic", "legends"]},
+    "myths-melanesian-micronesian--olofat-brings-fire": {"add": ["how-things-began", "magic"],
+                                                         "remove": ["greed-pride"]},
 }.items():
     OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---
