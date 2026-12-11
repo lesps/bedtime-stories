@@ -128,6 +128,11 @@ CULTURES = [
     ("tupi", "Tupi"),
     ("satere-mawe", "Sateré-Mawé"),
     ("mapuche", "Mapuche"),
+    ("maori", "Māori"),
+    ("hawaiian", "Hawaiian"),
+    ("samoan", "Samoan"),
+    ("tahitian", "Tahitian"),
+    ("rapanui", "Rapa Nui"),
 ]
 
 THEMES = [
@@ -314,6 +319,14 @@ COLLECTION_CULTURE = {
     "myths-mesoamerican": "kiche",
     "myths-andean": "inca",
     "myths-south-american": "tupi",
+    "grey-polynesian": "maori",
+    "liliuokalani-kumulipo": "hawaiian",
+    "westervelt-maui": "hawaiian",
+    "westervelt-volcanoes": "hawaiian",
+    "thrum-hawaiian": "hawaiian",
+    "pratt-samoan-creation": "samoan",
+    "thomson-easter-island": "rapanui",
+    "myths-polynesian": "maori",
 }
 
 # Stories whose culture differs from their collection's: Bulfinch's Roman sections, the
@@ -411,6 +424,16 @@ STORY_CULTURE = {
     "myths-south-american--sigu-and-the-tree-of-all-fruits": "akawaio",
     "myths-south-american--the-guarana-eyes": "satere-mawe",
     "myths-south-american--trentren-and-caicai": "mapuche",
+    "westervelt-maui--sina-and-the-eel": "samoan",
+    "myths-polynesian--tangaloa-and-the-rock": "samoan",
+    "myths-polynesian--the-kumulipo": "hawaiian",
+    "myths-polynesian--how-pele-came-to-hawaii": "hawaiian",
+    "myths-polynesian--pele-and-the-snow-goddess": "hawaiian",
+    "myths-polynesian--hina-the-woman-in-the-moon": "hawaiian",
+    "myths-polynesian--pi-and-the-menehunes": "hawaiian",
+    "myths-polynesian--hotu-matua": "rapanui",
+    "myths-polynesian--the-birdman-race": "rapanui",
+    "myths-polynesian--taaroa": "tahitian",
 }
 
 # Myth collections: every story gets the gods-heroes theme.
@@ -499,6 +522,14 @@ MYTH_COLLECTIONS = {
     "myths-mesoamerican",
     "myths-andean",
     "myths-south-american",
+    "grey-polynesian",
+    "liliuokalani-kumulipo",
+    "westervelt-maui",
+    "westervelt-volcanoes",
+    "thrum-hawaiian",
+    "pratt-samoan-creation",
+    "thomson-easter-island",
+    "myths-polynesian",
 }
 
 ORIGIN_CULTURE = [
@@ -1450,6 +1481,52 @@ for _sid, _o in {
     "myths-south-american--trentren-and-caicai": {"add": ["how-things-began", "monsters", "legends"],
                                                   "remove": ["gentle"]},
     "myths-south-american--the-iara": {"add": ["magic", "legends"], "remove": ["wishes"]},
+}.items():
+    OVERRIDES[_sid] = _o
+# Polynesia. Originals share their retellings' themes. Stories sacred to living traditions (Rangi and
+# Papa, Tawhiri-ma-tea, Tane and the first woman, the Kumulipo, the two Pele stories) never get
+# "magic" or "ghosts".
+POLYNESIA = {
+    ("grey-polynesian--rangi-and-papa", "myths-polynesian--rangi-and-papa"):
+        {"add": ["family", "how-things-began", "legends"]},
+    ("grey-polynesian--tawhiri-ma-tea-makes-war-on-his-brothers", "myths-polynesian--tawhiri-ma-tea"):
+        {"add": ["animals", "how-things-began", "legends"], "remove": ["quests"]},
+    ("grey-polynesian--maui-finds-his-parents", "myths-polynesian--maui-finds-his-parents"):
+        {"add": ["tricksters", "family", "magic", "legends"], "remove": ["kindness"]},
+    ("grey-polynesian--maui-and-the-sun", "myths-polynesian--maui-and-the-sun"):
+        {"add": ["tricksters", "magic", "how-things-began", "legends"]},
+    ("grey-polynesian--maui-fishes-up-the-land", "myths-polynesian--maui-fishes-up-the-land"):
+        {"add": ["tricksters", "magic", "family", "how-things-began", "legends"]},
+    ("grey-polynesian--maui-brings-fire", "myths-polynesian--maui-brings-fire"):
+        {"add": ["tricksters", "magic", "how-things-began", "legends"], "remove": ["gentle"]},
+    ("grey-polynesian--the-death-of-maui", "myths-polynesian--the-death-of-maui"):
+        {"add": ["tricksters", "animals", "how-things-began", "legends"], "remove": ["quests", "underdogs"]},
+    ("grey-polynesian--hinemoa", "myths-polynesian--hinemoa"): {"add": ["family", "legends"]},
+    ("liliuokalani-kumulipo--the-kumulipo-the-first-era", "myths-polynesian--the-kumulipo"):
+        {"add": ["animals", "how-things-began", "legends"], "remove": ["quests"]},
+    ("westervelt-maui--hina-the-woman-in-the-moon", "myths-polynesian--hina-the-woman-in-the-moon"):
+        {"add": ["family", "magic", "how-things-began", "legends"]},
+    ("westervelt-volcanoes--how-pele-came-to-hawaii", "myths-polynesian--how-pele-came-to-hawaii"):
+        {"add": ["family", "how-things-began", "legends"], "remove": ["underdogs"]},
+    ("westervelt-volcanoes--pele-and-the-snow-goddess", "myths-polynesian--pele-and-the-snow-goddess"):
+        {"add": ["how-things-began", "legends"], "remove": ["underdogs"]},
+    ("thrum-hawaiian--pi-and-the-menehunes", "myths-polynesian--pi-and-the-menehunes"):
+        {"add": ["magic", "how-things-began", "legends"]},
+    ("pratt-samoan-creation--tangaloa-and-the-rock", "myths-polynesian--tangaloa-and-the-rock"):
+        {"add": ["how-things-began", "legends"], "remove": ["quests", "ghosts"]},
+    ("thomson-easter-island--hotu-matua-comes-to-rapa-nui", "myths-polynesian--hotu-matua"):
+        {"add": ["quests", "how-things-began", "legends"], "remove": ["underdogs"]},
+}
+for (_orig, _retold), _o in POLYNESIA.items():
+    OVERRIDES[_orig] = OVERRIDES[_retold] = _o
+for _sid, _o in {
+    "westervelt-maui--maui-snares-the-sun": {"add": ["tricksters", "magic", "how-things-began", "legends"]},
+    "westervelt-maui--sina-and-the-eel": {"add": ["animals", "how-things-began", "legends"]},
+    "myths-polynesian--tane-and-the-first-woman": {"add": ["how-things-began", "legends"], "remove": ["quests"]},
+    "myths-polynesian--kupe-and-the-octopus": {"add": ["animals", "monsters", "quests", "legends"]},
+    "myths-polynesian--pania-of-the-reef": {"add": ["magic", "family", "legends"]},
+    "myths-polynesian--taaroa": {"add": ["how-things-began", "legends"], "remove": ["quests"]},
+    "myths-polynesian--the-birdman-race": {"add": ["animals", "how-things-began"]},
 }.items():
     OVERRIDES[_sid] = _o
 # --- end of per-shelf overrides ---

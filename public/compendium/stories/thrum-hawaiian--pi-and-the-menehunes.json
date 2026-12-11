@@ -1,0 +1,49 @@
+{
+ "id": "thrum-hawaiian--pi-and-the-menehunes",
+ "collectionId": "thrum-hawaiian",
+ "order": 1,
+ "title": "Pi and the Menehunes",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Menehunes are the little people of Hawaiian legend, who could build anything in one night. This is Moke Manu's account, translated for Thrum. Kauai is one of the Hawaiian islands; opae are shrimps."
+  },
+  {
+   "type": "p",
+   "text": "The Menehunes were supposed to have been a wonderful people, small of stature and of great activity. They were always united in doing any service required of them. It was their rule that any work undertaken must be completed in one night, otherwise it would be left unfinished, as they did not labor twice on the same work; hence the origin of the saying: \"He po hookahi, a ao ua pau,\"--in one night, and by dawn it is finished."
+  },
+  {
+   "type": "p",
+   "text": "There is no reliable history of the Menehunes. No one knows whence they came, though tradition says they were the original people of the Hawaiian Islands. They are thought to have been supernatural beings, governed by some one higher in rank than themselves, whom they recognized as having power and authority over them, that assigned them to the mountains and hills where they lived permanently. They were said to be the only inhabitants of the islands up to the time of Papa and Wakea, and were invisible to every one but their own descendants, or those connected with them in some way. Many persons could hear the noise and hum of their voices, but the gift of seeing them with the naked eye was denied to those not akin to them. They were always willing to do the bidding of their descendants, and their supernatural powers enabled them to perform some wonderful works."
+  },
+  {
+   "type": "p",
+   "text": "Pi was an ordinary man living in Waimea, Kauai, who wanted to construct a mano, or dam, across the Waimea River and a watercourse therefrom to a point near Kikiaola. Having settled upon the best locations for his proposed work, he went up to the mountains and ordered all the Menehunes that were living near Puukapele to prepare stones for the dam and watercourse. The Menehunes were portioned off for the work; some to gather stones, and others to cut them. All the material was ready in no time (manawa ole), and Pi settled upon the night when the work was to be done. When the time came he went to the point where the dam was to be built, and waited. At the dead of night he heard the noise and hum of the voices of the Menehunes on their way to Kikiaola, each of whom was carrying a stone. The dam was duly constructed, every stone fitting in its proper place, and the stone auwai, or watercourse, also laid around the bend of Kikiaola. Before the break of day the work was completed, and the water of the Waimea River was turned by the dam into the watercourse on the flat lands of Waimea."
+  },
+  {
+   "type": "p",
+   "text": "When the work was finished Pi served out food for the Menehunes, which consisted of shrimps (opae), this being the only kind to be had in sufficient quantity to supply each with a fish to himself. They were well supplied and satisfied, and at dawn returned to the mountains of Puukapele rejoicing, and the hum of their voices gave rise to the saying, \"Wawa ka Menehune i Puukapele, ma Kauai, puoho ka manu o ka loko o Kawainui ma Koolaupoko, Oahu\"--the hum of the voices of the Menehunes at Puukapele, Kauai, startled the birds of the pond of Kawainui, at Koolaupoko, Oahu."
+  },
+  {
+   "type": "p",
+   "text": "The auwai, or watercourse, of Pi is still to be seen at Kikiaola."
+  },
+  {
+   "type": "p",
+   "text": "At one time Pi also told the Menehunes to wall in a fish-pond at the bend of the Huleia River. They commenced work toward midnight, but at dawn the walls of the pond were not sufficiently finished to meet, so it was left incomplete, and has remained so to this day."
+  }
+ ],
+ "workId": "hawaiian-menehune",
+ "wordCount": 638,
+ "readingMinutes": 4,
+ "readingLevel": {
+  "fkGrade": 11.7,
+  "avgSentenceWords": 27.6,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-polynesian--pi-and-the-menehunes"
+}

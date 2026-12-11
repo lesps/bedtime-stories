@@ -1,0 +1,66 @@
+{
+ "id": "westervelt-volcanoes--how-pele-came-to-hawaii",
+ "collectionId": "westervelt-volcanoes",
+ "order": 1,
+ "title": "How Pele Came to Hawaii",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Pele is the Hawaiian goddess of the volcano, who lives in the crater of Kilauea on the island of Hawaii. Hiiaka is her youngest sister. Niihau and Kauai are the northernmost Hawaiian islands; Bola-bola is Bora Bora, in the Society Islands."
+  },
+  {
+   "type": "p",
+   "text": "The simplest, most beautiful legend does not mention the land from which Pele started."
+  },
+  {
+   "type": "p",
+   "text": "In this her father was Moe-moea-au-lii, the chief who dreamed of trouble. Her mother was Haumea, or Papa, who personified mother earth. Moemoea apparently is not mentioned in any other of the legends. Haumea is frequently named as the mother of Pele, as well as the heroine of many legendary experiences."
+  },
+  {
+   "type": "p",
+   "text": "Pele's story is that of wander-lust. She was living in a happy home in the presence of her parents, and yet for a long time she was \"stirred by thoughts of far-away lands.\" At last she asked her father to send her away. This meant that he must provide a sea-going canoe with mat sails, sufficiently large to carry a number of persons and food for many days."
+  },
+  {
+   "type": "p",
+   "text": "\"What will you do with your little egg sister?\" asked her father."
+  },
+  {
+   "type": "p",
+   "text": "Pele caught the egg, wrapped it in her skirt to keep it warm near her body, and said that it should always be with her. Evidently in a very short time the egg was changed into a beautiful little girl who bore the name Hii-aka-i-ka-poli-o-Pele (Hiiaka-in-the-bosom-of-Pele), the youngest one of the Pele family."
+  },
+  {
+   "type": "p",
+   "text": "After the care of the helpless one had been provided for, Pele was sent to her oldest brother, Ka-moho-alii, the king of dragons, or, as he was later known in Hawaiian mythology, \"the god of sharks.\" He was a sea-god and would provide the great canoe for the journey. While he was getting all things ready, he asked Pele where she was going. She replied, \"I am going to Bola-bola; to Kuai-he-lani; to Kane-huna-moku; then to Moku-mana-mana; then to see a queen, Kaoahi her name and Niihau her island.\" Apparently her journey would be first to Bola-bola in the Society Islands, then among the mysterious ancestral islands, and then to the northwest until she found Niihau, the most northerly of the Hawaiian group."
+  },
+  {
+   "type": "p",
+   "text": "The god of sharks prepared his large canoe and put it in the care of some of their relatives, Kane-pu-a-hio-hio (Kane-the-whirlwind), Ke-au-miki (The-strong-current), and Ke-au-ka (Moving-seas)."
+  },
+  {
+   "type": "p",
+   "text": "Pele was carried from land to land by these wise boatmen until at last she landed on the island Niihau. Then she sent back the boat to her brother, the shark-god. It is said that after a time he brought all the brothers and sisters to Hawaii."
+  },
+  {
+   "type": "p",
+   "text": "Pele was welcomed and entertained. Soon she went over to Kauai, the large, beautiful garden island of the Hawaiian group. There is a story of her appearance as a dream maiden before the king of Kauai, whose name was Lohiau, whom she married, but with whom she could not stay until she had found a place where she could build a permanent home for herself and all who belonged to her."
+  },
+  {
+   "type": "p",
+   "text": "She had a magic digging tool, Pa-oa. When she struck this down into the earth it made a fire-pit. It was with this Pa-oa that she was to build a home for herself and Lohiau. She dug along the lowlands of Kauai, but water drowned the fires she kindled, so she went from island to island but could only dig along the beach near the sea. All her fire-pits were so near the water that they burst out in great explosions of steam and sand, and quickly died, until at last she found Kilauea on the large island of Hawaii. There she built a mighty enduring palace of fire, but her dream marriage was at an end. The little sister Hiiaka, after many adventures, married Lohiau and lived on Kauai."
+  }
+ ],
+ "workId": "hawaiian-pele-comes",
+ "livingTradition": "Native Hawaiians",
+ "wordCount": 636,
+ "readingMinutes": 4,
+ "readingLevel": {
+  "fkGrade": 7.9,
+  "avgSentenceWords": 20.0,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-polynesian--how-pele-came-to-hawaii"
+}

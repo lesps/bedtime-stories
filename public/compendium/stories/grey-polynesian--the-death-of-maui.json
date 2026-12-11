@@ -1,0 +1,63 @@
+{
+ "id": "grey-polynesian--the-death-of-maui",
+ "collectionId": "grey-polynesian",
+ "order": 7,
+ "title": "The Death of Maui",
+ "origin": null,
+ "excluded": false,
+ "flags": [
+  "mature-themes"
+ ],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "Sir George Grey, governor of New Zealand, wrote these down from the Māori priests and chiefs and translated them from Māori. Hine-nui-te-po, the Great Lady of the Night, is the goddess of death. Grey leaves out of this part how Maui turned his sister's husband, Irawaru, into a dog."
+  },
+  {
+   "type": "p",
+   "text": "Maui now felt it necessary to leave the village where Irawaru had lived, so he returned to his parents, and when he had been with them for some time, his father said to him one day: 'Oh, my son, I have heard from your mother and others that you are very valiant, and that you have succeeded in all feats that you have undertaken in your own country, whether they were small or great; but now that you have arrived in your father's country, you will, perhaps, at last be overcome.'"
+  },
+  {
+   "type": "p",
+   "text": "Then Maui asked him: 'What do you mean, what things are there that I can be vanquished by?' And his father answered him: 'By your great ancestress, by Hine-nui-te-po, who, if you look, you may see flashing, and as it were, opening and shutting there, where the horizon meets the sky.' And Maui replied: 'Lay aside such idle thoughts, and let us both fearlessly seek whether men are to die or live for ever.' And his father said: 'My child, there has been an ill omen for us; when I was baptizing you, I omitted a portion of the fitting prayers, and that I know will be the cause of your perishing.'"
+  },
+  {
+   "type": "p",
+   "text": "Then Maui asked his father: 'What is my ancestress Hine-nui-te-po like?' and he answered: 'What you see yonder shining so brightly red are her eyes, and her teeth are as sharp and hard as pieces of volcanic glass; her body is like that of a man, and as for the pupils of her eyes, they are jasper; and her hair is like tangles of long seaweed, and her mouth is like that of a barracouta.' Then his son answered him: 'Do you think her strength is as great as that of Tama-nui-te-Ra, who consumes man, and the earth, and the very waters, by the fierceness of his heat?--was not the world formerly saved alive by the speed with which he travelled?--if he had then, in the days of his full strength and power, gone as slowly as he does now, not a remnant of mankind would have been left living upon the earth, nor, indeed, would anything else have survived. But I laid hold of Tama-nui-te-Ra, and now he goes slowly for I smote him again and again, so that be is now feeble, and long in travelling his course, and he now gives but very little heat, having been weakened by the blows of my enchanted weapon; I then, too, split him open in many places, and from the wounds so made, many rays now issue forth, and spread in all directions. So, also I found the sea much larger than the earth, but by the power of the last born of your children, part of the earth was drawn up again, and dry land came forth.' And his father answered him: 'That is all very true, O, my last born, and the strength of my old age; well, then, be bold, go and visit your great ancestress who flashes so fiercely there, where the edge of the horizon meets the sky.'"
+  },
+  {
+   "type": "p",
+   "text": "Hardly was this conversation concluded with his father, when the young hero went forth to look for companions to accompany him upon this enterprise:"
+  },
+  {
+   "type": "p",
+   "text": "and so there came to him for companions, the small robin, and the large robin, and the thrush, and the yellow-hammer, and every kind of little bird, and the fantail, and these all assembled together, and they all started with Maui in the evening, and arrived at the dwelling of Hine-nui-te-po, and found her fast asleep."
+  },
+  {
+   "type": "p",
+   "text": "Then Maui addressed them all, and said: 'My little friends, now if you see me creep into this old chieftainess, do not laugh at what you see. Nay, nay, do not I pray you, but when I have got altogether inside her, and just as I am coming out of her mouth, then you may shout with laughter if you please.' And his little friends, who were frightened at what they saw, replied: 'Oh, sir, you will certainly be killed.' And he answered them: 'If you burst out laughing at me as soon as I get inside her, you will wake her up, and she will certainly kill me at once, but if you do not laugh until I am quite inside her, and am on the point of coming out of her mouth, I shall live, and Hine-nui-te-po will die.' And his little friends answered: 'Go on then, brave Sir, but pray take good care of yourself.'"
+  },
+  {
+   "type": "p",
+   "text": "Then the young hero started off, and twisted the strings of his weapon tight round his wrist, and went into the house, and stripped off his clothes, and the skin on his hips looked mottled and beautiful as that of a mackerel, from the tattoo marks, cut on it with the chisel of Uetonga, and he entered the old chieftainess."
+  },
+  {
+   "type": "p",
+   "text": "The little birds now screwed up their tiny cheeks, trying to suppress their laughter; at last, the little Tiwakawaka could no longer keep it in, and laughed out loud, with its merry cheerful note; this woke the old woman up, she opened her eyes, started up, and killed Maui."
+  },
+  {
+   "type": "p",
+   "text": "Thus died this Maui we have spoken of, but before he died he had children, and sons were born to him; some of his descendants yet live in Hawaiki, some in Aotearoa (or in these islands); the greater part of his descendants remained in. Hawaiki, but a few of them came here to Aotearoa. According to the traditions of the Maori, this was the cause of the introduction of death into the world (Hine-nui-te-po being the goddess of death: if Maui had passed safely through her, then no more human beings would have died, but death itself would have been destroyed), and we express it by saying: 'The water-wagtail laughing at Maui-tikitiki-o-Taranga made Hine-nui-te-po squeeze him to death.' And we have this proverb: 'Men make heirs, but death carries them off.'"
+  }
+ ],
+ "workId": "maori-maui-death",
+ "wordCount": 1043,
+ "readingMinutes": 6,
+ "readingLevel": {
+  "fkGrade": 16.7,
+  "avgSentenceWords": 44.6,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-polynesian--the-death-of-maui"
+}

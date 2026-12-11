@@ -1944,6 +1944,102 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 9
+  },
+  {
+   "id": "grey-polynesian",
+   "title": "Polynesian Mythology",
+   "author": "Sir George Grey",
+   "contributor": null,
+   "firstPublished": 1855,
+   "source": "https://sacred-texts.com/pac/grey/index.htm",
+   "originalLanguage": "mi",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 8
+  },
+  {
+   "id": "liliuokalani-kumulipo",
+   "title": "The Kumulipo",
+   "author": "The Kumulipo",
+   "contributor": "Translated by Liliuokalani",
+   "firstPublished": 1897,
+   "source": "https://sacred-texts.com/pac/lku/index.htm",
+   "originalLanguage": "haw",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "westervelt-maui",
+   "title": "Legends of Maui, a Demi-God of Polynesia",
+   "author": "W. D. Westervelt",
+   "contributor": null,
+   "firstPublished": 1910,
+   "source": "https://sacred-texts.com/pac/maui/index.htm",
+   "originalLanguage": "haw",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 3
+  },
+  {
+   "id": "westervelt-volcanoes",
+   "title": "Hawaiian Legends of Volcanoes",
+   "author": "W. D. Westervelt",
+   "contributor": null,
+   "firstPublished": 1916,
+   "source": "https://sacred-texts.com/pac/hlov/index.htm",
+   "originalLanguage": "haw",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 2
+  },
+  {
+   "id": "thrum-hawaiian",
+   "title": "Hawaiian Folk Tales",
+   "author": "Thomas G. Thrum",
+   "contributor": null,
+   "firstPublished": 1907,
+   "source": "https://sacred-texts.com/pac/hft/index.htm",
+   "originalLanguage": "haw",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "pratt-samoan-creation",
+   "title": "The Samoan Story of Creation",
+   "author": "The Samoan Story of Creation",
+   "contributor": "Translated by George Pratt",
+   "firstPublished": 1892,
+   "source": "https://sacred-texts.com/pac/jpolys/ssc.htm",
+   "originalLanguage": "sm",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "thomson-easter-island",
+   "title": "Te Pito te Henua, or Easter Island",
+   "author": "William J. Thomson",
+   "contributor": null,
+   "firstPublished": 1891,
+   "source": "https://sacred-texts.com/pac/ei/index.htm",
+   "originalLanguage": "rap",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "myths-polynesian",
+   "title": "Polynesian Myths, Simply Told",
+   "author": "Traditional (Polynesian)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 20
   }
  ],
  "stories": [
@@ -23519,6 +23615,667 @@
    "readingLevel": {
     "fkGrade": 5.4,
     "avgSentenceWords": 12.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "grey-polynesian--rangi-and-papa",
+   "collectionId": "grey-polynesian",
+   "order": 1,
+   "title": "Rangi and Papa",
+   "wordCount": 965,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-rangi-papa",
+   "readingLevel": {
+    "fkGrade": 12.5,
+    "avgSentenceWords": 32.4,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--rangi-and-papa"
+  },
+  {
+   "id": "grey-polynesian--tawhiri-ma-tea-makes-war-on-his-brothers",
+   "collectionId": "grey-polynesian",
+   "order": 2,
+   "title": "Tawhiri-ma-tea Makes War on His Brothers",
+   "wordCount": 1794,
+   "readingMinutes": 10,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-tawhiri",
+   "readingLevel": {
+    "fkGrade": 16.5,
+    "avgSentenceWords": 41.1,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--tawhiri-ma-tea"
+  },
+  {
+   "id": "grey-polynesian--maui-finds-his-parents",
+   "collectionId": "grey-polynesian",
+   "order": 3,
+   "title": "Maui Finds His Parents",
+   "wordCount": 4068,
+   "readingMinutes": 23,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-maui-parents",
+   "readingLevel": {
+    "fkGrade": 14.8,
+    "avgSentenceWords": 40.0,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--maui-finds-his-parents"
+  },
+  {
+   "id": "grey-polynesian--maui-and-the-sun",
+   "collectionId": "grey-polynesian",
+   "order": 4,
+   "title": "Maui and the Sun",
+   "wordCount": 1398,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "polynesian-maui-sun",
+   "readingLevel": {
+    "fkGrade": 12.1,
+    "avgSentenceWords": 33.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--maui-and-the-sun"
+  },
+  {
+   "id": "grey-polynesian--maui-fishes-up-the-land",
+   "collectionId": "grey-polynesian",
+   "order": 5,
+   "title": "Maui Fishes Up the Land",
+   "wordCount": 1797,
+   "readingMinutes": 10,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "polynesian-maui-fishing",
+   "readingLevel": {
+    "fkGrade": 10.8,
+    "avgSentenceWords": 29.8,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--maui-fishes-up-the-land"
+  },
+  {
+   "id": "grey-polynesian--maui-brings-fire",
+   "collectionId": "grey-polynesian",
+   "order": 6,
+   "title": "Maui Brings Fire",
+   "wordCount": 1124,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "polynesian-maui-fire",
+   "readingLevel": {
+    "fkGrade": 8.8,
+    "avgSentenceWords": 25.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--maui-brings-fire"
+  },
+  {
+   "id": "grey-polynesian--the-death-of-maui",
+   "collectionId": "grey-polynesian",
+   "order": 7,
+   "title": "The Death of Maui",
+   "wordCount": 1043,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "maori-maui-death",
+   "readingLevel": {
+    "fkGrade": 16.7,
+    "avgSentenceWords": 44.6,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--the-death-of-maui"
+  },
+  {
+   "id": "grey-polynesian--hinemoa",
+   "collectionId": "grey-polynesian",
+   "order": 8,
+   "title": "Hinemoa",
+   "wordCount": 2390,
+   "readingMinutes": 13,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-hinemoa",
+   "readingLevel": {
+    "fkGrade": 10.9,
+    "avgSentenceWords": 27.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--hinemoa"
+  },
+  {
+   "id": "liliuokalani-kumulipo--the-kumulipo-the-first-era",
+   "collectionId": "liliuokalani-kumulipo",
+   "order": 1,
+   "title": "The Kumulipo: The First Era",
+   "wordCount": 1077,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-kumulipo",
+   "readingLevel": {
+    "fkGrade": 7.3,
+    "avgSentenceWords": 19.2,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--the-kumulipo"
+  },
+  {
+   "id": "westervelt-maui--maui-snares-the-sun",
+   "collectionId": "westervelt-maui",
+   "order": 1,
+   "title": "Maui Snares the Sun",
+   "wordCount": 1345,
+   "readingMinutes": 7,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "polynesian-maui-sun",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 15.2,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "westervelt-maui--hina-the-woman-in-the-moon",
+   "collectionId": "westervelt-maui",
+   "order": 2,
+   "title": "Hina, the Woman in the Moon",
+   "wordCount": 536,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-hina-moon",
+   "readingLevel": {
+    "fkGrade": 6.9,
+    "avgSentenceWords": 18.8,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--hina-the-woman-in-the-moon"
+  },
+  {
+   "id": "westervelt-maui--sina-and-the-eel",
+   "collectionId": "westervelt-maui",
+   "order": 3,
+   "title": "Sina and the Eel",
+   "wordCount": 305,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "samoan-sina-eel",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 12.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "westervelt-volcanoes--how-pele-came-to-hawaii",
+   "collectionId": "westervelt-volcanoes",
+   "order": 1,
+   "title": "How Pele Came to Hawaii",
+   "wordCount": 636,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-pele-comes",
+   "readingLevel": {
+    "fkGrade": 7.9,
+    "avgSentenceWords": 20.0,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--how-pele-came-to-hawaii"
+  },
+  {
+   "id": "westervelt-volcanoes--pele-and-the-snow-goddess",
+   "collectionId": "westervelt-volcanoes",
+   "order": 2,
+   "title": "Pele and the Snow-Goddess",
+   "wordCount": 696,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-pele-poliahu",
+   "readingLevel": {
+    "fkGrade": 9.1,
+    "avgSentenceWords": 19.4,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--pele-and-the-snow-goddess"
+  },
+  {
+   "id": "thrum-hawaiian--pi-and-the-menehunes",
+   "collectionId": "thrum-hawaiian",
+   "order": 1,
+   "title": "Pi and the Menehunes",
+   "wordCount": 638,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-menehune",
+   "readingLevel": {
+    "fkGrade": 11.7,
+    "avgSentenceWords": 27.6,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--pi-and-the-menehunes"
+  },
+  {
+   "id": "pratt-samoan-creation--tangaloa-and-the-rock",
+   "collectionId": "pratt-samoan-creation",
+   "order": 1,
+   "title": "Tangaloa and the Rock",
+   "wordCount": 2427,
+   "readingMinutes": 13,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "samoan-tangaloa",
+   "readingLevel": {
+    "fkGrade": 10.7,
+    "avgSentenceWords": 28.6,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--tangaloa-and-the-rock"
+  },
+  {
+   "id": "thomson-easter-island--hotu-matua-comes-to-rapa-nui",
+   "collectionId": "thomson-easter-island",
+   "order": 1,
+   "title": "Hotu Matu'a Comes to Rapa Nui",
+   "wordCount": 568,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "rapanui-hotu-matua",
+   "readingLevel": {
+    "fkGrade": 11.2,
+    "avgSentenceWords": 26.0,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-polynesian--hotu-matua"
+  },
+  {
+   "id": "myths-polynesian--rangi-and-papa",
+   "collectionId": "myths-polynesian",
+   "order": 1,
+   "title": "Rangi and Papa",
+   "wordCount": 632,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-rangi-papa",
+   "readingLevel": {
+    "fkGrade": 4.3,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "grey-polynesian--rangi-and-papa"
+  },
+  {
+   "id": "myths-polynesian--tawhiri-ma-tea",
+   "collectionId": "myths-polynesian",
+   "order": 2,
+   "title": "Tawhiri-ma-tea Makes War on His Brothers",
+   "wordCount": 987,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-tawhiri",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 14.8,
+    "band": "middle"
+   },
+   "adaptedFrom": "grey-polynesian--tawhiri-ma-tea-makes-war-on-his-brothers"
+  },
+  {
+   "id": "myths-polynesian--maui-finds-his-parents",
+   "collectionId": "myths-polynesian",
+   "order": 3,
+   "title": "Maui Finds His Parents",
+   "wordCount": 1660,
+   "readingMinutes": 9,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-maui-parents",
+   "readingLevel": {
+    "fkGrade": 2.6,
+    "avgSentenceWords": 10.4,
+    "band": "early"
+   },
+   "adaptedFrom": "grey-polynesian--maui-finds-his-parents"
+  },
+  {
+   "id": "myths-polynesian--maui-and-the-sun",
+   "collectionId": "myths-polynesian",
+   "order": 4,
+   "title": "Maui and the Sun",
+   "wordCount": 980,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "polynesian-maui-sun",
+   "readingLevel": {
+    "fkGrade": 2.5,
+    "avgSentenceWords": 11.0,
+    "band": "early"
+   },
+   "adaptedFrom": "grey-polynesian--maui-and-the-sun"
+  },
+  {
+   "id": "myths-polynesian--maui-fishes-up-the-land",
+   "collectionId": "myths-polynesian",
+   "order": 5,
+   "title": "Maui Fishes Up the Land",
+   "wordCount": 1165,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "polynesian-maui-fishing",
+   "readingLevel": {
+    "fkGrade": 3.1,
+    "avgSentenceWords": 12.1,
+    "band": "early"
+   },
+   "adaptedFrom": "grey-polynesian--maui-fishes-up-the-land"
+  },
+  {
+   "id": "myths-polynesian--maui-brings-fire",
+   "collectionId": "myths-polynesian",
+   "order": 6,
+   "title": "Maui Brings Fire",
+   "wordCount": 968,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "polynesian-maui-fire",
+   "readingLevel": {
+    "fkGrade": 2.3,
+    "avgSentenceWords": 10.7,
+    "band": "early"
+   },
+   "adaptedFrom": "grey-polynesian--maui-brings-fire"
+  },
+  {
+   "id": "myths-polynesian--the-death-of-maui",
+   "collectionId": "myths-polynesian",
+   "order": 7,
+   "title": "Maui and the Lady of the Night",
+   "wordCount": 792,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-maui-death",
+   "readingLevel": {
+    "fkGrade": 4.0,
+    "avgSentenceWords": 13.3,
+    "band": "middle"
+   },
+   "adaptedFrom": "grey-polynesian--the-death-of-maui"
+  },
+  {
+   "id": "myths-polynesian--hinemoa",
+   "collectionId": "myths-polynesian",
+   "order": 8,
+   "title": "Hinemoa",
+   "wordCount": 1711,
+   "readingMinutes": 10,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-hinemoa",
+   "readingLevel": {
+    "fkGrade": 3.8,
+    "avgSentenceWords": 9.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "grey-polynesian--hinemoa"
+  },
+  {
+   "id": "myths-polynesian--tangaloa-and-the-rock",
+   "collectionId": "myths-polynesian",
+   "order": 9,
+   "title": "Tangaloa and the Rock",
+   "wordCount": 1329,
+   "readingMinutes": 7,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "samoan-tangaloa",
+   "readingLevel": {
+    "fkGrade": 4.2,
+    "avgSentenceWords": 13.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "pratt-samoan-creation--tangaloa-and-the-rock"
+  },
+  {
+   "id": "myths-polynesian--the-kumulipo",
+   "collectionId": "myths-polynesian",
+   "order": 10,
+   "title": "The Kumulipo: The World Born from the Night",
+   "wordCount": 441,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-kumulipo",
+   "readingLevel": {
+    "fkGrade": 5.8,
+    "avgSentenceWords": 18.6,
+    "band": "middle"
+   },
+   "adaptedFrom": "liliuokalani-kumulipo--the-kumulipo-the-first-era"
+  },
+  {
+   "id": "myths-polynesian--how-pele-came-to-hawaii",
+   "collectionId": "myths-polynesian",
+   "order": 11,
+   "title": "How Pele Came to Hawaii",
+   "wordCount": 561,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-pele-comes",
+   "readingLevel": {
+    "fkGrade": 5.6,
+    "avgSentenceWords": 16.0,
+    "band": "middle"
+   },
+   "adaptedFrom": "westervelt-volcanoes--how-pele-came-to-hawaii"
+  },
+  {
+   "id": "myths-polynesian--pele-and-the-snow-goddess",
+   "collectionId": "myths-polynesian",
+   "order": 12,
+   "title": "Pele and the Snow-Goddess",
+   "wordCount": 615,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-pele-poliahu",
+   "readingLevel": {
+    "fkGrade": 6.1,
+    "avgSentenceWords": 15.7,
+    "band": "middle"
+   },
+   "adaptedFrom": "westervelt-volcanoes--pele-and-the-snow-goddess"
+  },
+  {
+   "id": "myths-polynesian--hina-the-woman-in-the-moon",
+   "collectionId": "myths-polynesian",
+   "order": 13,
+   "title": "Hina, the Woman in the Moon",
+   "wordCount": 560,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-hina-moon",
+   "readingLevel": {
+    "fkGrade": 4.1,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "westervelt-maui--hina-the-woman-in-the-moon"
+  },
+  {
+   "id": "myths-polynesian--pi-and-the-menehunes",
+   "collectionId": "myths-polynesian",
+   "order": 14,
+   "title": "Pi and the Menehunes",
+   "wordCount": 586,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hawaiian-menehune",
+   "readingLevel": {
+    "fkGrade": 6.0,
+    "avgSentenceWords": 15.6,
+    "band": "middle"
+   },
+   "adaptedFrom": "thrum-hawaiian--pi-and-the-menehunes"
+  },
+  {
+   "id": "myths-polynesian--hotu-matua",
+   "collectionId": "myths-polynesian",
+   "order": 15,
+   "title": "Hotu Matu'a Comes to Rapa Nui",
+   "wordCount": 528,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "rapanui-hotu-matua",
+   "readingLevel": {
+    "fkGrade": 5.6,
+    "avgSentenceWords": 14.1,
+    "band": "middle"
+   },
+   "adaptedFrom": "thomson-easter-island--hotu-matua-comes-to-rapa-nui"
+  },
+  {
+   "id": "myths-polynesian--tane-and-the-first-woman",
+   "collectionId": "myths-polynesian",
+   "order": 16,
+   "title": "Tane Makes the First Woman",
+   "wordCount": 322,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-hine-ahu-one",
+   "readingLevel": {
+    "fkGrade": 2.9,
+    "avgSentenceWords": 10.4,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-polynesian--kupe-and-the-octopus",
+   "collectionId": "myths-polynesian",
+   "order": 17,
+   "title": "Kupe and the Great Octopus",
+   "wordCount": 464,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-kupe",
+   "readingLevel": {
+    "fkGrade": 4.3,
+    "avgSentenceWords": 12.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-polynesian--pania-of-the-reef",
+   "collectionId": "myths-polynesian",
+   "order": 18,
+   "title": "Pania of the Reef",
+   "wordCount": 414,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "maori-pania",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 15.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-polynesian--taaroa",
+   "collectionId": "myths-polynesian",
+   "order": 19,
+   "title": "Ta'aroa Breaks Out of His Shell",
+   "wordCount": 368,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "tahitian-taaroa",
+   "readingLevel": {
+    "fkGrade": 3.0,
+    "avgSentenceWords": 11.1,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-polynesian--the-birdman-race",
+   "collectionId": "myths-polynesian",
+   "order": 20,
+   "title": "Makemake and the Birdman Race",
+   "wordCount": 462,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "rapanui-birdman",
+   "readingLevel": {
+    "fkGrade": 6.3,
+    "avgSentenceWords": 18.0,
     "band": "middle"
    }
   }
