@@ -1728,6 +1728,138 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 4
+  },
+  {
+   "id": "mooney-cherokee",
+   "title": "Myths of the Cherokee",
+   "author": "James Mooney",
+   "contributor": null,
+   "firstPublished": 1900,
+   "source": "https://www.gutenberg.org/ebooks/45634",
+   "originalLanguage": "chr",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 5
+  },
+  {
+   "id": "zitkala-sa-legends",
+   "title": "Old Indian Legends",
+   "author": "Zitkala-Ša",
+   "contributor": null,
+   "firstPublished": 1901,
+   "source": "https://www.gutenberg.org/ebooks/338",
+   "originalLanguage": "dak",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 3
+  },
+  {
+   "id": "eastman-wigwam",
+   "title": "Wigwam Evenings",
+   "author": "Charles A. Eastman and Elaine Goodale Eastman",
+   "contributor": null,
+   "firstPublished": 1909,
+   "source": "https://www.gutenberg.org/ebooks/28099",
+   "originalLanguage": "dak",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "grinnell-blackfoot",
+   "title": "Blackfoot Lodge Tales",
+   "author": "George Bird Grinnell",
+   "contributor": null,
+   "firstPublished": 1892,
+   "source": "https://www.gutenberg.org/ebooks/11547",
+   "originalLanguage": "bla",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 2
+  },
+  {
+   "id": "leland-algonquin",
+   "title": "The Algonquin Legends of New England",
+   "author": "Charles G. Leland",
+   "contributor": null,
+   "firstPublished": 1884,
+   "source": "https://www.gutenberg.org/ebooks/6803",
+   "originalLanguage": "pqm",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 2
+  },
+  {
+   "id": "schoolcraft-hiawatha",
+   "title": "The Myth of Hiawatha",
+   "author": "Henry Rowe Schoolcraft",
+   "contributor": null,
+   "firstPublished": 1856,
+   "source": "https://www.gutenberg.org/ebooks/21620",
+   "originalLanguage": "oj",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 2
+  },
+  {
+   "id": "matthews-navaho",
+   "title": "Navaho Legends",
+   "author": "Washington Matthews",
+   "contributor": null,
+   "firstPublished": 1897,
+   "source": "https://www.gutenberg.org/ebooks/60165",
+   "originalLanguage": "nv",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "boas-central-eskimo",
+   "title": "The Central Eskimo",
+   "author": "Franz Boas",
+   "contributor": null,
+   "firstPublished": 1888,
+   "source": "https://www.gutenberg.org/ebooks/42084",
+   "originalLanguage": "iu",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "hewitt-iroquoian",
+   "title": "Iroquoian Cosmology",
+   "author": "J. N. B. Hewitt",
+   "contributor": null,
+   "firstPublished": 1903,
+   "source": "https://sacred-texts.com/nam/iro/irc/index.htm",
+   "originalLanguage": "see",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "voth-hopi",
+   "title": "The Traditions of the Hopi",
+   "author": "H. R. Voth",
+   "contributor": null,
+   "firstPublished": 1905,
+   "source": "https://sacred-texts.com/nam/hopi/toth/index.htm",
+   "originalLanguage": "hop",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "myths-north-american",
+   "title": "North American Myths, Simply Told",
+   "author": "Traditional (Native North American)",
+   "contributor": "Simplified retellings by Claude (Anthropic), 2026",
+   "firstPublished": null,
+   "source": "https://github.com/lesps/bedtime-stories/tree/main/tools/simplified",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "originalLanguage": "en",
+   "storyCount": 17
   }
  ],
  "stories": [
@@ -21856,6 +21988,646 @@
    "readingLevel": {
     "fkGrade": 5.4,
     "avgSentenceWords": 14.4,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "mooney-cherokee--how-the-world-was-made",
+   "collectionId": "mooney-cherokee",
+   "order": 1,
+   "title": "How the World Was Made",
+   "wordCount": 915,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "cherokee-world",
+   "readingLevel": {
+    "fkGrade": 10.0,
+    "avgSentenceWords": 27.2,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--how-the-world-was-made"
+  },
+  {
+   "id": "mooney-cherokee--the-first-fire",
+   "collectionId": "mooney-cherokee",
+   "order": 2,
+   "title": "The First Fire",
+   "wordCount": 703,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "cherokee-first-fire",
+   "readingLevel": {
+    "fkGrade": 12.0,
+    "avgSentenceWords": 32.8,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--the-first-fire"
+  },
+  {
+   "id": "mooney-cherokee--the-milky-way",
+   "collectionId": "mooney-cherokee",
+   "order": 3,
+   "title": "The Milky Way",
+   "wordCount": 140,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "cherokee-milky-way",
+   "readingLevel": {
+    "fkGrade": 14.7,
+    "avgSentenceWords": 43.0,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--where-the-dog-ran"
+  },
+  {
+   "id": "mooney-cherokee--why-the-possums-tail-is-bare",
+   "collectionId": "mooney-cherokee",
+   "order": 4,
+   "title": "Why the Possum's Tail Is Bare",
+   "wordCount": 533,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "cherokee-possum-tail",
+   "readingLevel": {
+    "fkGrade": 8.7,
+    "avgSentenceWords": 24.7,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--why-the-possums-tail-is-bare"
+  },
+  {
+   "id": "mooney-cherokee--the-rabbit-and-the-tar-wolf",
+   "collectionId": "mooney-cherokee",
+   "order": 5,
+   "title": "The Rabbit and the Tar Wolf",
+   "wordCount": 367,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "african-american-tar-baby",
+   "readingLevel": {
+    "fkGrade": 6.6,
+    "avgSentenceWords": 21.6,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--the-rabbit-and-the-tar-wolf"
+  },
+  {
+   "id": "zitkala-sa-legends--iktomi-and-the-ducks",
+   "collectionId": "zitkala-sa-legends",
+   "order": 1,
+   "title": "Iktomi and the Ducks",
+   "wordCount": 1855,
+   "readingMinutes": 10,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "dakota-iktomi-ducks",
+   "readingLevel": {
+    "fkGrade": 3.4,
+    "avgSentenceWords": 10.2,
+    "band": "early"
+   }
+  },
+  {
+   "id": "zitkala-sa-legends--iktomis-blanket",
+   "collectionId": "zitkala-sa-legends",
+   "order": 2,
+   "title": "Iktomi's Blanket",
+   "wordCount": 950,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "dakota-iktomi-blanket",
+   "readingLevel": {
+    "fkGrade": 3.9,
+    "avgSentenceWords": 10.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "zitkala-sa-legends--iktomi-and-the-muskrat",
+   "collectionId": "zitkala-sa-legends",
+   "order": 3,
+   "title": "Iktomi and the Muskrat",
+   "wordCount": 1057,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "dakota-iktomi-muskrat",
+   "readingLevel": {
+    "fkGrade": 3.4,
+    "avgSentenceWords": 10.8,
+    "band": "early"
+   }
+  },
+  {
+   "id": "eastman-wigwam--the-buffalo-and-the-field-mouse",
+   "collectionId": "eastman-wigwam",
+   "order": 1,
+   "title": "The Buffalo and the Field-Mouse",
+   "wordCount": 936,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "dakota-buffalo-mouse",
+   "readingLevel": {
+    "fkGrade": 3.7,
+    "avgSentenceWords": 12.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "grinnell-blackfoot--old-man-makes-the-world",
+   "collectionId": "grinnell-blackfoot",
+   "order": 1,
+   "title": "Old Man Makes the World",
+   "wordCount": 2587,
+   "readingMinutes": 14,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "blackfoot-old-man",
+   "readingLevel": {
+    "fkGrade": 5.5,
+    "avgSentenceWords": 17.8,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "grinnell-blackfoot--scarface",
+   "collectionId": "grinnell-blackfoot",
+   "order": 2,
+   "title": "Scarface",
+   "wordCount": 3442,
+   "readingMinutes": 19,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "blackfoot-scarface",
+   "readingLevel": {
+    "fkGrade": 2.1,
+    "avgSentenceWords": 9.8,
+    "band": "early"
+   }
+  },
+  {
+   "id": "leland-algonquin--glooskap-and-the-great-bull-frog",
+   "collectionId": "leland-algonquin",
+   "order": 1,
+   "title": "Glooskap and the Great Bull-Frog",
+   "wordCount": 1520,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [
+    "racial-slur"
+   ],
+   "hasImages": false,
+   "workId": "wabanaki-glooskap-frog",
+   "readingLevel": {
+    "fkGrade": 7.5,
+    "avgSentenceWords": 21.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--glooskap-and-the-great-bull-frog"
+  },
+  {
+   "id": "leland-algonquin--glooskap-and-the-baby",
+   "collectionId": "leland-algonquin",
+   "order": 2,
+   "title": "Glooskap and the Baby",
+   "wordCount": 460,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "wabanaki-glooskap-baby",
+   "readingLevel": {
+    "fkGrade": 6.4,
+    "avgSentenceWords": 17.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "schoolcraft-hiawatha--mondawmin-or-the-origin-of-corn",
+   "collectionId": "schoolcraft-hiawatha",
+   "order": 1,
+   "title": "Mondawmin, or the Origin of Corn",
+   "wordCount": 1641,
+   "readingMinutes": 9,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ojibwe-mondawmin",
+   "readingLevel": {
+    "fkGrade": 8.6,
+    "avgSentenceWords": 22.3,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--mondawmin"
+  },
+  {
+   "id": "schoolcraft-hiawatha--the-boy-who-snared-the-sun",
+   "collectionId": "schoolcraft-hiawatha",
+   "order": 2,
+   "title": "The Boy Who Snared the Sun",
+   "wordCount": 1069,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ojibwe-sun-catcher",
+   "readingLevel": {
+    "fkGrade": 7.1,
+    "avgSentenceWords": 20.6,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--the-boy-who-snared-the-sun"
+  },
+  {
+   "id": "matthews-navaho--the-twins-go-to-the-house-of-the-sun",
+   "collectionId": "matthews-navaho",
+   "order": 1,
+   "title": "The Twins Go to the House of the Sun",
+   "wordCount": 2420,
+   "readingMinutes": 13,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "dine-hero-twins",
+   "readingLevel": {
+    "fkGrade": 6.1,
+    "avgSentenceWords": 18.4,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "boas-central-eskimo--sedna-and-the-fulmar",
+   "collectionId": "boas-central-eskimo",
+   "order": 1,
+   "title": "Sedna and the Fulmar",
+   "wordCount": 712,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "inuit-sedna",
+   "readingLevel": {
+    "fkGrade": 7.0,
+    "avgSentenceWords": 18.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--sedna-mother-of-the-sea"
+  },
+  {
+   "id": "hewitt-iroquoian--the-woman-who-fell-from-the-sky",
+   "collectionId": "hewitt-iroquoian",
+   "order": 1,
+   "title": "The Woman Who Fell from the Sky",
+   "wordCount": 1949,
+   "readingMinutes": 11,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "haudenosaunee-sky-woman",
+   "readingLevel": {
+    "fkGrade": 6.5,
+    "avgSentenceWords": 17.3,
+    "band": "middle"
+   },
+   "simplifiedId": "myths-north-american--sky-woman"
+  },
+  {
+   "id": "voth-hopi--the-origin-myth-of-the-hopi",
+   "collectionId": "voth-hopi",
+   "order": 1,
+   "title": "The Origin Myth of the Hopi",
+   "wordCount": 2109,
+   "readingMinutes": 12,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hopi-origin",
+   "readingLevel": {
+    "fkGrade": 7.5,
+    "avgSentenceWords": 19.9,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--spider-woman-and-the-first-people"
+  },
+  {
+   "id": "myths-north-american--how-the-world-was-made",
+   "collectionId": "myths-north-american",
+   "order": 1,
+   "title": "How the World Was Made",
+   "wordCount": 578,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "cherokee-world",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 15.6,
+    "band": "middle"
+   },
+   "adaptedFrom": "mooney-cherokee--how-the-world-was-made"
+  },
+  {
+   "id": "myths-north-american--the-first-fire",
+   "collectionId": "myths-north-american",
+   "order": 2,
+   "title": "The First Fire",
+   "wordCount": 518,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "cherokee-first-fire",
+   "readingLevel": {
+    "fkGrade": 4.6,
+    "avgSentenceWords": 14.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "mooney-cherokee--the-first-fire"
+  },
+  {
+   "id": "myths-north-american--where-the-dog-ran",
+   "collectionId": "myths-north-american",
+   "order": 3,
+   "title": "Where the Dog Ran",
+   "wordCount": 161,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "cherokee-milky-way",
+   "readingLevel": {
+    "fkGrade": 3.9,
+    "avgSentenceWords": 15.9,
+    "band": "middle"
+   },
+   "adaptedFrom": "mooney-cherokee--the-milky-way"
+  },
+  {
+   "id": "myths-north-american--why-the-possums-tail-is-bare",
+   "collectionId": "myths-north-american",
+   "order": 4,
+   "title": "Why the Possum's Tail Is Bare",
+   "wordCount": 451,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "cherokee-possum-tail",
+   "readingLevel": {
+    "fkGrade": 3.7,
+    "avgSentenceWords": 12.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "mooney-cherokee--why-the-possums-tail-is-bare"
+  },
+  {
+   "id": "myths-north-american--the-rabbit-and-the-tar-wolf",
+   "collectionId": "myths-north-american",
+   "order": 5,
+   "title": "The Rabbit and the Tar Wolf",
+   "wordCount": 357,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "african-american-tar-baby",
+   "readingLevel": {
+    "fkGrade": 2.0,
+    "avgSentenceWords": 10.7,
+    "band": "early"
+   },
+   "adaptedFrom": "mooney-cherokee--the-rabbit-and-the-tar-wolf"
+  },
+  {
+   "id": "myths-north-american--glooskap-and-the-great-bull-frog",
+   "collectionId": "myths-north-american",
+   "order": 6,
+   "title": "Glooskap and the Great Bull-Frog",
+   "wordCount": 842,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [
+    "racial-slur"
+   ],
+   "hasImages": false,
+   "workId": "wabanaki-glooskap-frog",
+   "readingLevel": {
+    "fkGrade": 3.3,
+    "avgSentenceWords": 12.2,
+    "band": "early"
+   },
+   "adaptedFrom": "leland-algonquin--glooskap-and-the-great-bull-frog"
+  },
+  {
+   "id": "myths-north-american--mondawmin",
+   "collectionId": "myths-north-american",
+   "order": 7,
+   "title": "Mondawmin, the Gift of Corn",
+   "wordCount": 741,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ojibwe-mondawmin",
+   "readingLevel": {
+    "fkGrade": 3.3,
+    "avgSentenceWords": 12.1,
+    "band": "early"
+   },
+   "adaptedFrom": "schoolcraft-hiawatha--mondawmin-or-the-origin-of-corn"
+  },
+  {
+   "id": "myths-north-american--the-boy-who-snared-the-sun",
+   "collectionId": "myths-north-american",
+   "order": 8,
+   "title": "The Boy Who Snared the Sun",
+   "wordCount": 674,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ojibwe-sun-catcher",
+   "readingLevel": {
+    "fkGrade": 3.2,
+    "avgSentenceWords": 13.3,
+    "band": "early"
+   },
+   "adaptedFrom": "schoolcraft-hiawatha--the-boy-who-snared-the-sun"
+  },
+  {
+   "id": "myths-north-american--sedna-mother-of-the-sea",
+   "collectionId": "myths-north-american",
+   "order": 9,
+   "title": "Sedna, Mother of the Sea",
+   "wordCount": 526,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "inuit-sedna",
+   "readingLevel": {
+    "fkGrade": 4.1,
+    "avgSentenceWords": 13.9,
+    "band": "middle"
+   },
+   "adaptedFrom": "boas-central-eskimo--sedna-and-the-fulmar"
+  },
+  {
+   "id": "myths-north-american--spider-woman-and-the-first-people",
+   "collectionId": "myths-north-american",
+   "order": 10,
+   "title": "The First People of the Hopi",
+   "wordCount": 780,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "hopi-origin",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 15.4,
+    "band": "middle"
+   },
+   "adaptedFrom": "voth-hopi--the-origin-myth-of-the-hopi"
+  },
+  {
+   "id": "myths-north-american--sky-woman",
+   "collectionId": "myths-north-american",
+   "order": 11,
+   "title": "Sky Woman and the Turtle",
+   "wordCount": 701,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "haudenosaunee-sky-woman",
+   "readingLevel": {
+    "fkGrade": 3.0,
+    "avgSentenceWords": 11.5,
+    "band": "early"
+   },
+   "adaptedFrom": "hewitt-iroquoian--the-woman-who-fell-from-the-sky"
+  },
+  {
+   "id": "myths-north-american--the-peacemaker",
+   "collectionId": "myths-north-american",
+   "order": 12,
+   "title": "The Peacemaker and Hiawatha",
+   "wordCount": 484,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "haudenosaunee-peacemaker",
+   "readingLevel": {
+    "fkGrade": 6.5,
+    "avgSentenceWords": 16.1,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-north-american--raven-steals-the-light",
+   "collectionId": "myths-north-american",
+   "order": 13,
+   "title": "Raven Steals the Light",
+   "wordCount": 427,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "haida-raven-light",
+   "readingLevel": {
+    "fkGrade": 3.4,
+    "avgSentenceWords": 11.9,
+    "band": "early"
+   }
+  },
+  {
+   "id": "myths-north-american--coyote-steals-fire",
+   "collectionId": "myths-north-american",
+   "order": 14,
+   "title": "Coyote Steals Fire",
+   "wordCount": 460,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "karuk-coyote-fire",
+   "readingLevel": {
+    "fkGrade": 3.9,
+    "avgSentenceWords": 14.0,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-north-american--thunderbird-and-whale",
+   "collectionId": "myths-north-american",
+   "order": 15,
+   "title": "Thunderbird and Whale",
+   "wordCount": 304,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "quileute-thunderbird-whale",
+   "readingLevel": {
+    "fkGrade": 4.0,
+    "avgSentenceWords": 11.4,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-north-american--morning-star-and-evening-star",
+   "collectionId": "myths-north-american",
+   "order": 16,
+   "title": "Morning Star and Evening Star",
+   "wordCount": 329,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "pawnee-morning-star",
+   "readingLevel": {
+    "fkGrade": 5.0,
+    "avgSentenceWords": 14.7,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-north-american--the-seven-sisters-and-the-rock-tower",
+   "collectionId": "myths-north-american",
+   "order": 17,
+   "title": "The Seven Sisters and the Rock Tower",
+   "wordCount": 259,
+   "readingMinutes": 1,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "kiowa-tsoai",
+   "readingLevel": {
+    "fkGrade": 3.7,
+    "avgSentenceWords": 13.0,
     "band": "middle"
    }
   }

@@ -50,6 +50,15 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 39: North America. Cherokee myths of the world, the first fire, the Milky Way, the
+  possum's tail and the tar wolf (Mooney, 1900); three Dakota Iktomi stories (Zitkala-Ša, 1901) and the
+  buffalo and the field-mouse (the Eastmans, 1909); the Blackfoot Old Man and Scarface (Grinnell,
+  1892); Glooskap and the bull-frog and Glooskap and the baby (Leland, 1884); the Ojibwe Mondawmin and
+  the boy who snared the sun (Schoolcraft, 1856); the Diné Twins' journey to the Sun (Matthews, 1897);
+  Sedna (Boas, 1888); the Seneca woman who fell from the sky (Hewitt, 1903); and the Hopi origin
+  (Voth, 1905). Retellings in `myths-north-american`, with six ‡ stories: the Peacemaker, Raven
+  steals the light, Coyote steals fire, Thunderbird and Whale, Morning Star and Evening Star, and the
+  seven sisters and the rock tower. Fourteen new cultures, one for each people.
 - Mythology, part 38: Africa and the African diaspora. Efik and Ibibio tales of the sun, moon and
   water, the lightning and the thunder, and why the moon waxes and wanes (Dayrell, 1910); the Hausa
   giant and the cause of thunder (Maalam Shaihua, tr. Rattray, 1913); Shango and the fire charm (Ellis,
