@@ -117,7 +117,8 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           extract_polynesian.py: Grey's Polynesian Mythology, Liliuokalani's Kumulipo,
                           Westervelt's Legends of Maui and Hawaiian Legends of Volcanoes, Thrum's
                           Hawaiian Folk Tales, Pratt's Samoan creation and Thomson's Easter Island,
-                          all sacred-texts.com's editions)
+                          all sacred-texts.com's editions; extract_australian.py: four Yuwaalaraay
+                          tales from Parker's Australian Legendary Tales)
 tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
 tools/plain_text.py       shared helpers for Gutenberg plain texts: paragraphs, make_story, report
 tools/simplified/*.md     editable source of the simplified retellings (front matter, whose values
@@ -176,7 +177,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1453 stories, 170 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1466 stories, 173 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -214,7 +215,8 @@ them.
   Iztaccíhuatl, a 19th-century legend and labelled as one), Pachamama, and five South American (how
   night came out of the tucumã nut, the guaraná eyes, the Curupira, Trentren Vilu and Caicai Vilu, the
   Iara), and five Polynesian (Tane and the first woman, Kupe and the octopus, Pania of the reef, Ta'aroa,
-  the birdman race); ‡ in the
+  the birdman race), five Melanesian and Micronesian (Qat buys the night, To Kabinana and To Karvuvu,
+  Ndengei, Nareau, Olofat) and the Gunai Tiddalik; ‡ in the
   expansion plan) has no `adaptedFrom` and `adaptation: "retold"`; its end
   note says what it was retold from, and its front matter may set `livingTradition`. The integrity test checks that the links run both ways and
   stay within one `workId`.
@@ -233,7 +235,7 @@ collections; and, on story files, `adaptation` and `adaptedBy`.
 
 `tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
 { cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
-118 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+125 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
@@ -241,7 +243,8 @@ and Mujo in `myths-balkan` as `romanian` and `albanian`, Amirani in `myths-cauca
 `myths-turkic-mongol` as `kyrgyz`, `mongol` and `altai`, Sang Kancil and Mount Ledang in
 `myths-indonesian-malay` as `malay`, and Khun Borom and Preah Thong in `myths-southeast-asia` as `lao`
 and `khmer`, and every story in `myths-african`, `myths-african-diaspora`, `myths-north-american`,
-`myths-mesoamerican`, `myths-andean`, `myths-south-american` and `myths-polynesian`, and in
+`myths-mesoamerican`, `myths-andean`, `myths-south-american`, `myths-polynesian`, `myths-australian`
+and `myths-melanesian-micronesian`, and in
 Spence's, Alexander's and Westervelt's books, as its own people (`efik`, `zulu`, `african-american`, `cherokee`, `kiche`, `mexica`, `maori`, `samoan` and so on;
 Popocatépetl, a modern legend, is `mexican`); the Arthurian legends
 are their own culture, `arthurian`)
@@ -283,7 +286,8 @@ Russian epic heroes, since the Russian collections are fairy-tale books). Regene
   Haudenosaunee", Voth's Hopi origin "the Hopi", the ‡ Morning Star "the Pawnee", Spence's people of wood, people
   of maize and Hero Twins in Xibalba "the K'iche' Maya", and the ‡ Pachamama "Quechua and Aymara
   people", Grey's Rangi and Papa and Tawhiri-ma-tea and the ‡ Tane "the Māori", and Liliuokalani's
-  Kumulipo and Westervelt's two Pele stories "Native Hawaiians"; a retelling
+  Kumulipo and Westervelt's two Pele stories "Native Hawaiians", and Parker's four Yuwaalaraay tales
+  "the Yuwaalaraay" and the ‡ Tiddalik "the Gunai"; a retelling
   inherits its original's (`build_simplified.py`). Their
   themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU`, `BUDDHIST`, `JAIN`
   and `SIKH` in `tag_stories.py`, among others; the integrity test checks), and the Buddhist, Jain and Sikh ones, like the Bible's and the
@@ -420,7 +424,7 @@ fine)`.
   `myths-balkan` (Serbian, Romanian and Albanian), `myths-hungarian`, `myths-caucasus` (Circassian
   and Georgian), `myths-basque`, `myths-egyptian`, `myths-mesopotamian`, `myths-hittite-canaanite` (Hittite, Hurrian and Canaanite), `hebrew-bible`, `jewish-legends`, `christian-stories`, `quran-stories`, `myths-persian`, `myths-armenian`, `myths-hindu`, `myths-tamil`, `myths-buddhist`, `myths-jain`, `myths-sikh`, `myths-sri-lanka`, `myths-tibet-nepal` (Tibetan and Nepalese), `myths-turkic-mongol` (Turkic, Kyrgyz, Mongol and Altai), `myths-chinese`, `myths-japanese`, `myths-korean`, `myths-vietnamese`, `myths-filipino`, `myths-indonesian-malay` (Indonesian
   and Malay) `myths-southeast-asia` (Thai, Lao and Khmer), `myths-african`, `myths-african-diaspora`, `myths-north-american`, `myths-mesoamerican` (K'iche' and
-  Mexica), `myths-andean` (Inca and Huarochirí), `myths-south-american` (Taíno and South American) or `myths-polynesian` (Māori, Hawaiian, Samoan, Tahitian and Rapa Nui) by file-name prefix; their end note credits the original's author, or its translator for a collection whose
+  Mexica), `myths-andean` (Inca and Huarochirí), `myths-south-american` (Taíno and South American) `myths-polynesian` (Māori, Hawaiian, Samoan, Tahitian and Rapa Nui), `myths-australian` or `myths-melanesian-micronesian` by file-name prefix; their end note credits the original's author, or its translator for a collection whose
   contributor is "Translated by …" (Hesiod and the Hymns, the two Eddas, Claude's own
   translations, and Cowell's Jātaka, "translated by various hands, edited by E. B. Cowell"), or the book and its editor for an anthology whose author is "Various" (Lang's
   Red Fairy Book, Yeats, Jacobs).
@@ -568,6 +572,18 @@ fine)`.
   it in scattered chapters and Emerson's Pele and Hiiaka isn't in the sacred-texts mirror. Henry's
   Ancient Tahiti, Smith's Hawaiki and Gill's Myths and Songs could not be reached, and Routledge's bird
   cult is ethnography rather than a tale, hence the ‡ Ta'aroa, Kupe, Pania and birdman race.
+- Australia, Melanesia and Micronesia: K. Langloh Parker (d. 1940), who names the Noongahburrah, a
+  Yuwaalaraay (Euahlayi) people, as her storytellers; four of her tales, three retold (their settler
+  wording, "the blacks" and "black fellows", is "people" in the retellings and named in the
+  originals' notes). Left out: her Seven Sisters (parts are restricted, as the plan says) and the
+  tales of a wife taken by force (the rainbow, the turtle) or of cannibals (the morning star); a
+  generic Rainbow Serpent, as the plan says; Bunjil, since Smyth and Howitt could not be reached and
+  the Kulin hold him sacred today. Roland B. Dixon's Oceanic Mythology (d. 1934) is only partly in the
+  sacred-texts mirror, so the Melanesian and Micronesian stories are ‡, retold from his summaries
+  (of Codrington for Qat, and others) as sacred-texts.com shows them; Codrington, Landtman's Kiwai
+  folk-tales and Grimble (d. 1956, public domain everywhere only from 2027) could not be used.
+  Dixon's version of To Kabinana's coconut women, which sorts people by skin colour, is left out, and
+  so are Sido and Hainuwele (the girl's killing is the story).
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 

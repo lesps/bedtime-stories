@@ -1,0 +1,50 @@
+{
+ "id": "myths-melanesian-micronesian--olofat-brings-fire",
+ "collectionId": "myths-melanesian-micronesian",
+ "order": 5,
+ "title": "Olofat Brings Fire",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Olofat was the son of Luk, the great god of the sky. But Olofat's mother was a woman of the earth, so Olofat grew up on the earth, among people."
+  },
+  {
+   "type": "p",
+   "text": "When he was a boy, Olofat wanted to see his father. So he lit a great fire, and as the smoke rose up, he climbed up the column of smoke, all the way to the sky. The gods in the sky did not want a half-earthly boy among them, and they tried to stop him. But Olofat was full of tricks, and he got past them all, and at last he found his father, Luk. Luk was proud of his clever son, and made him a god too."
+  },
+  {
+   "type": "p",
+   "text": "In those days, there was no fire on the earth. People had to eat their food raw, and they shivered on cold, wet nights. Olofat felt sorry for them, because he had grown up among them. And Olofat was the master of fire."
+  },
+  {
+   "type": "p",
+   "text": "So he called a bird. He put fire in its beak and sent it down to the earth. \"Take this to the people,\" he said."
+  },
+  {
+   "type": "p",
+   "text": "The bird flew down. It went from tree to tree, and in every tree it touched, it left a little of the fire inside the wood."
+  },
+  {
+   "type": "p",
+   "text": "And that is why, the people of the Carolines say, there is fire hidden in the wood of the trees. When people rub two pieces of wood together, the fire that Olofat sent comes out. And ever since, they have been able to cook their food, and keep warm at night."
+  },
+  {
+   "type": "note",
+   "text": "Retold by Claude (Anthropic), 2026, from the stories of Olofat told in the central Caroline Islands, now in Micronesia, as Roland B. Dixon summarizes them in Oceanic Mythology (1916) and as they are told today. There is no public-domain text of this legend in the app to compare it with."
+  }
+ ],
+ "workId": "carolines-olofat",
+ "adaptation": "retold",
+ "adaptedBy": "Claude (Anthropic), 2026",
+ "wordCount": 313,
+ "readingMinutes": 2,
+ "readingLevel": {
+  "fkGrade": 4.0,
+  "avgSentenceWords": 13.9,
+  "band": "middle"
+ }
+}

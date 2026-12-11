@@ -50,6 +50,12 @@ versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Mythology, part 42: Australia, Melanesia and Micronesia, the last region of the expansion. Four
+  Yuwaalaraay (Euahlayi) tales from K. Langloh Parker's Australian Legendary Tales (1896): Dinewan
+  the emu and Goomblegubbon the bustard, the fire makers, Bahloo the moon, and Mayrah the spring wind,
+  the last three retold in the new `myths-australian` with the Gunai Tiddalik (‡). Five ‡ stories in
+  the new `myths-melanesian-micronesian`: Qat buys the night, To Kabinana and To Karvuvu, Ndengei,
+  Nareau and Olofat. Seven new cultures.
 - Mythology, part 41: Polynesia. From Sir George Grey's Polynesian Mythology (1855): Rangi and Papa,
   Tawhiri-ma-tea's war, Maui finding his parents, catching the sun, fishing up the land and bringing
   fire, the death of Maui (`mature-themes`) and Hinemoa. The first era of the Kumulipo (Liliuokalani,
