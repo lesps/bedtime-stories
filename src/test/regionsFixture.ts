@@ -39,9 +39,10 @@ const tags: Tags = {
     { id: 'egyptian', label: 'Ancient Egyptian', region: 'egypt-near-east' },
   ],
   themes: [{ id: 'animals', label: 'Animals' }],
+  kinds: [],
   mythCollections: ['myths-greek', 'myths-roman', 'myths-irish'],
   stories: Object.fromEntries(
-    stories.map((s) => [s.id, { cultures: [cultureOf(s.id)], themes: ['animals'] }]),
+    stories.map((s) => [s.id, { cultures: [cultureOf(s.id)], themes: ['animals'], kinds: [] }]),
   ),
 };
 

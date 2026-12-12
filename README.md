@@ -142,9 +142,11 @@ Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, E
 **Live:** https://lesps.github.io/bedtime-stories/
 
 - Browse by collection, culture (Japanese, Norwegian, French…, grouped into 15 regions such as
-  East Asia or Pacific and Australia) or theme (animals, tricksters, gentle & cosy…); each region
-  has a page with a section per people, myths first; search titles and tags; filter by length with
-  a two-handled slider (in the library and on every collection, tag and region page).
+  East Asia or Pacific and Australia), theme (animals, tricksters, gentle & cosy…) or, for the
+  myths, kind of story (how the world began, tricksters, journeys to the land of the dead, love
+  stories…); each region has a page with a section per people, myths first; search titles and tags;
+  filter by length with a two-handled slider (in the library and on every collection, tag and
+  region page).
 - Serif reader with light / sepia / dark themes (Auto follows your phone), 5 text sizes, relaxed
   spacing, scroll progress, previous/next. Its toolbar slides away as you read and comes back
   when you scroll up.

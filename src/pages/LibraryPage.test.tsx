@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { describe, expect, it } from 'vitest';
 import { createStore } from '../storage/store';
 import { regionsData } from '../test/regionsFixture';
+import { versionsData } from '../test/versionsFixture';
 import { renderApp } from '../test/renderApp';
 
 describe('LibraryPage', () => {
@@ -152,6 +153,27 @@ describe('LibraryPage', () => {
       '3 stories',
     );
     expect(screen.queryByRole('link', { name: /The Aesop for Children/ })).not.toBeInTheDocument();
+  });
+
+  it('browses by kind of story, in the order the kinds are defined, counting listed stories', async () => {
+    renderApp('/', createStore(localStorage), {}, versionsData);
+    await userEvent.click(await screen.findByRole('radio', { name: 'Kinds of story' }));
+    const cards = screen
+      .getAllByRole('link')
+      .filter((a) => a.getAttribute('href')?.startsWith('/tags/kinds/'));
+    expect(cards.map((a) => a.querySelector('.collection-title')?.textContent)).toEqual([
+      'Heroes and monsters',
+      'Love stories',
+    ]);
+    expect(cards[0]).toHaveTextContent('1 story');
+    expect(cards[1]).toHaveTextContent('2 stories');
+  });
+
+  it('finds stories by kind of story in search', async () => {
+    renderApp('/', createStore(localStorage), {}, versionsData);
+    await userEvent.type(await screen.findByRole('searchbox'), 'love stories');
+    const results = screen.getByRole('list', { name: 'Results' });
+    expect(within(results).getAllByRole('listitem')).toHaveLength(2);
   });
 
   it('finds stories by tag name in search', async () => {

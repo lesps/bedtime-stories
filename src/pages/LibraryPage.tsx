@@ -15,6 +15,7 @@ const BROWSE = [
   { id: 'collections', label: 'Collections' },
   { id: 'cultures', label: 'Cultures' },
   { id: 'themes', label: 'Themes' },
+  { id: 'kinds', label: 'Kinds of story' },
 ] as const;
 
 export function LibraryPage() {

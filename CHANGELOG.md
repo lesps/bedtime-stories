@@ -14,6 +14,13 @@ versioning: [SemVer](https://semver.org/).
 - The library's Cultures view groups its cards under region headings, and each region has a page
   (`#/tags/regions/:id`) with a section per people, the mythology shelf's stories before fairy
   tales and fables, and a length slider.
+- Kinds of story, a cross-culture way to browse the myths: How the world began, Sun, moon and
+  stars, Fire, food and gifts, Tricksters, Heroes and monsters, Journeys to the land of the dead,
+  Founders and first kings, and Love stories. `tags.json` gains `kinds` and a `kinds` list per
+  story, from the hand table `KIND_STORIES` in `tag_stories.py`; the library's Browse by gains
+  "Kinds of story", with tag pages at `#/tags/kinds/:id`, reader chips and search. Integrity tests:
+  kinds only on myths, an original has its retelling's, and a journey to the land of the dead is
+  never tagged gentle.
 
 ### Changed
 
@@ -602,6 +609,14 @@ versioning: [SemVer](https://semver.org/).
 ### Changed
 
 - `npm run perf` takes the median of three Lighthouse runs per page.
+
+### Removed
+
+- The "How things came to be" and "Gods & heroes" themes, replaced by the kinds of story. Kipling's
+  Just So Stories, which only had the first through their collection, are now browsed by their
+  other themes (animals, fables…). Seventeen myths that had only those themes fall back to their
+  strongest other one, with overrides where that was wrong (Pyramus and Thisbe was "Animals").
+  `MYTH_COLLECTIONS` in `tag_stories.py` went with them.
 
 ## [0.1.0] - 2026-10-05
 

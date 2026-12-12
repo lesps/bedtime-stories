@@ -66,8 +66,13 @@ export const tagsSchema: z.ZodType<Tags> = z.object({
   regions: z.array(tagDef).min(1),
   cultures: z.array(tagDef.extend({ region: z.string().min(1) })).min(1),
   themes: z.array(tagDef).min(1),
+  kinds: z.array(tagDef),
   mythCollections: z.array(z.string().min(1)),
   stories: z.record(
-    z.object({ cultures: z.array(z.string()).min(1), themes: z.array(z.string()).min(1) }),
+    z.object({
+      cultures: z.array(z.string()).min(1),
+      themes: z.array(z.string()).min(1),
+      kinds: z.array(z.string()),
+    }),
   ),
 });

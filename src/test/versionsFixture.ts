@@ -67,6 +67,14 @@ const index = makeIndex(stories, [
   collection({ id: 'myths-irish', title: 'Irish Legends, Simply Told' }),
 ]);
 
+const KINDS: Record<string, string[]> = {
+  'joyce--usna': ['love'],
+  'myths-irish--usna': ['love'],
+  'joyce--oisin': ['love'],
+  'hull--cuchulain': ['heroes-monsters'],
+  'myths-irish--cuchulain': ['heroes-monsters'],
+};
+
 const tags: Tags = {
   schemaVersion: 1,
   regions: [
@@ -79,15 +87,19 @@ const tags: Tags = {
   ],
   themes: [
     { id: 'animals', label: 'Animals' },
-    { id: 'gods-heroes', label: 'Gods & heroes' },
+    { id: 'family', label: 'Brothers, sisters & family' },
+  ],
+  kinds: [
+    { id: 'heroes-monsters', label: 'Heroes and monsters' },
+    { id: 'love', label: 'Love stories' },
   ],
   mythCollections: ['joyce', 'hull', 'myths-irish'],
   stories: Object.fromEntries(
     stories.map((s) => [
       s.id,
       s.id.startsWith('aesop')
-        ? { cultures: ['greek'], themes: ['animals'] }
-        : { cultures: ['irish'], themes: ['gods-heroes'] },
+        ? { cultures: ['greek'], themes: ['animals'], kinds: [] }
+        : { cultures: ['irish'], themes: ['family'], kinds: KINDS[s.id] ?? [] },
     ]),
   ),
 };

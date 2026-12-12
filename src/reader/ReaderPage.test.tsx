@@ -4,6 +4,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createStore } from '../storage/store';
 import { installFakeIO } from '../test/fakeIntersectionObserver';
 import { fixtureStoryBodies, renderApp } from '../test/renderApp';
+import { versionsData } from '../test/versionsFixture';
 
 let io: ReturnType<typeof installFakeIO>;
 beforeEach(() => {
@@ -86,6 +87,16 @@ describe('ReaderPage', () => {
       'href',
       '/tags/themes/animals',
     );
+  });
+
+  it('links the kinds of story of a myth with its tags', async () => {
+    renderApp('/s/myths-irish--cuchulain', createStore(localStorage), {}, versionsData);
+    await screen.findByText('The Hound of Culann begins here.');
+    expect(
+      within(screen.getByRole('list', { name: 'Tags' })).getByRole('link', {
+        name: 'Heroes and monsters',
+      }),
+    ).toHaveAttribute('href', '/tags/kinds/heroes-monsters');
   });
 
   it('links other visible versions of the same tale', async () => {

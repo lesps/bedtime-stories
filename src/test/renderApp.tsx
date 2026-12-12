@@ -99,6 +99,7 @@ export const fixtureTags: Tags = {
     { id: 'royalty', label: 'Kings, queens & castles' },
     { id: 'gentle', label: 'Gentle & cosy' },
   ],
+  kinds: [],
   mythCollections: [],
   stories: Object.fromEntries(
     fixtureStories.map((e) => [
@@ -108,6 +109,7 @@ export const fixtureTags: Tags = {
         themes: e.id.startsWith('aesop')
           ? ['animals', 'fables', ...(e.id === 'aesop--the-heron' ? ['gentle'] : [])]
           : ['royalty'],
+        kinds: [],
       },
     ]),
   ),

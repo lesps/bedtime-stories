@@ -29,7 +29,8 @@ function Card({
 
 /**
  * One card per tag with its listed-story count; tags with no listed stories are left out.
- * Cultures are grouped under their regions, each heading linking to the region's page.
+ * Cultures are grouped under their regions, each heading linking to the region's page; kinds of
+ * story keep the order they are defined in.
  */
 export function TagCards({ kind }: { kind: TagKind }) {
   const { tags, tagsOf } = useIndex();
@@ -56,9 +57,9 @@ export function TagCards({ kind }: { kind: TagKind }) {
       </div>
     );
 
-  const defs = tags[kind]
-    .filter((d) => counts.get(d.id))
-    .sort((a, b) => counts.get(b.id)! - counts.get(a.id)!);
+  // Kinds of story read best in their own order (creation first); themes go by size.
+  const defs = tags[kind].filter((d) => counts.get(d.id));
+  if (kind === 'themes') defs.sort((a, b) => counts.get(b.id)! - counts.get(a.id)!);
   return (
     <ul className="collections tag-cards">
       {defs.map((d) => (

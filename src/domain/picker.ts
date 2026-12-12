@@ -1,4 +1,7 @@
 import type { IndexEntry, StoryTags } from '../data/types';
+
+/** The picker filters on cultures and themes only. */
+type PickTags = Pick<StoryTags, 'cultures' | 'themes'>;
 import { isVisible, type VisibilitySettings } from './visibility';
 
 export const RECENT_WINDOW = 10;
@@ -23,7 +26,7 @@ export type PickContext = {
   hidden?: ReadonlySet<string>;
   readIds: ReadonlySet<string>;
   favoriteIds: ReadonlySet<string>;
-  tagsOf?: (id: string) => StoryTags;
+  tagsOf?: (id: string) => PickTags;
 };
 
 export type PickResult =
@@ -32,7 +35,7 @@ export type PickResult =
 export type PickManyResult =
   { stories: IndexEntry[]; relaxed: boolean } | { stories: []; reason: 'no-matches' };
 
-const NO_TAGS: StoryTags = { cultures: [], themes: [] };
+const NO_TAGS: PickTags = { cultures: [], themes: [] };
 
 function passesTags(tags: string[], f: TagFilter | undefined) {
   if (!f) return true;

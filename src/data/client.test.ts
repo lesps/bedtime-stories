@@ -137,8 +137,9 @@ describe('loadTags', () => {
     regions: [{ id: 'greece-rome', label: 'Greece and Rome' }],
     cultures: [{ id: 'greek', label: 'Ancient Greek', region: 'greece-rome' }],
     themes: [{ id: 'animals', label: 'Animals' }],
+    kinds: [{ id: 'tricksters', label: 'Tricksters' }],
     mythCollections: [],
-    stories: { 'aesop--a': { cultures: ['greek'], themes: ['animals'] } },
+    stories: { 'aesop--a': { cultures: ['greek'], themes: ['animals'], kinds: [] } },
   };
 
   it('fetches, validates and caches tags.json', async () => {
@@ -159,7 +160,7 @@ describe('loadTags', () => {
 
   it('rejects a story with no themes', async () => {
     fetchMock.mockResolvedValue(
-      ok({ ...tags, stories: { 'aesop--a': { cultures: ['greek'], themes: [] } } }),
+      ok({ ...tags, stories: { 'aesop--a': { cultures: ['greek'], themes: [], kinds: [] } } }),
     );
     await expect(loadTags()).rejects.toMatchObject({ kind: 'invalid' });
   });
