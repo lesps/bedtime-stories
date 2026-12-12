@@ -145,23 +145,26 @@ src/domain/               pure logic: visibility, picker (+ presets), navigation
                           search normalisation, excerpt, typeset (curly quotes/dashes), progress,
                           annotations (anchor + segments), notebook (list + Markdown export),
                           autoHide (reader bar show/hide on scroll), versions (which version of a
-                          retold myth is listed)
+                          retold myth is listed), regions (cultures grouped by region, a region's
+                          peoples)
 src/storage/              store.ts (single versioned localStorage key), StoreProvider.tsx (hooks)
 src/reader/               ReaderPage, BlockRenderer, ReaderControls, ProgressBar, useReadingTracker,
                           useAutoHide
 src/notes/                selection (DOM → block offsets), MarkedText, HighlightToolbar, HighlightSheet,
                           NotesPanel
-src/pages/                Library, Collection, Tag, Reading (shelf), Favorites, Surprise, Settings,
-                          About, NotFound
+src/pages/                Library, Collection, Tag, Region, Reading (shelf), Favorites, Surprise,
+                          Settings, About, NotFound
 src/offline/download.ts   "Make all stories available offline" (writes into the SW's caches)
 src/app/                  App/routes/layout, TabBar, theme (system/light/sepia/dark), online status hook,
                           useScrollMemory (back/forward scroll positions), useVisibleStories
                           (visible / listed stories)
 src/test/                 setup, fixtures (incl. mulberry32), renderApp harness, fake IntersectionObserver,
-                          versionsFixture (a small shelf of originals and retellings)
+                          versionsFixture (a small shelf of originals and retellings),
+                          regionsFixture (two regions of myths and a fable)
 e2e/                      a11y (axe, all themes), happy path, offline, touch swipe, length slider,
                           surprise (Give me 3), reading tab (+ reader bar), notes, nav (tab re-taps,
-                          back keeps scroll), desktop (sidebar, hover actions, drawer, a11y)
+                          back keeps scroll), desktop (sidebar, hover actions, drawer, a11y),
+                          regions (a region page from the Cultures view)
 ```
 
 ## Data contract (summary)
@@ -368,6 +371,12 @@ fine)`.
   pass: fix a wrong tag by adding to `OVERRIDES`, never by editing `tags.json`. The library has a
   "Browse by Collections / Cultures / Themes" switch (`?by=`), tag pages at `#/tags/:kind/:id`,
   tag chips in the reader, and search matches tag labels. Counts respect visibility.
+- **Regions** (`domain/regions.ts`, `components/TagCards.tsx`, `pages/RegionPage.tsx`): the
+  Cultures view groups its cards under region headings, in `REGIONS` order, cultures by listed-story
+  count; a region or culture with no listed stories is left out. Each heading links to the region
+  page, `#/tags/regions/:id` (a route of its own, ahead of `tags/:kind/:id`): one section per people
+  (largest first, its heading linking to the culture page), listing the mythology shelf's stories
+  (`mythCollections`) before fairy tales and fables, each alphabetically, under one length slider.
 - **Surprise me** (`domain/picker.ts`, `domain/presets.ts`, `pages/SurprisePage.tsx`):
   `pickMany` returns up to 1 or 3 distinct stories (never two translations of one tale), avoiding
   the last 10 picks and their translations unless that leaves too few. Filters: collections,

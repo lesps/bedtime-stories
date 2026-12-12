@@ -2,6 +2,7 @@ import { act, fireEvent, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it } from 'vitest';
 import { createStore } from '../storage/store';
+import { regionsData } from '../test/regionsFixture';
 import { renderApp } from '../test/renderApp';
 
 describe('LibraryPage', () => {
@@ -112,6 +113,36 @@ describe('LibraryPage', () => {
     expect(await screen.findByRole('heading', { level: 1, name: 'German' })).toBeInTheDocument();
     expect(screen.getByText('The Long One')).toBeInTheDocument();
     expect(screen.queryByText('Hidden Tale')).not.toBeInTheDocument();
+  });
+
+  it('groups the culture cards under their regions, each linking to a region page', async () => {
+    renderApp('/?by=cultures', createStore(localStorage), {}, regionsData);
+    const regions = await screen.findAllByRole('heading', { level: 3 });
+    // Region order; Egypt has no stories and is left out.
+    expect(regions.map((h) => h.textContent)).toEqual([
+      'Greece and Rome',
+      'Britain, Ireland and Brittany',
+    ]);
+    expect(within(regions[0]!).getByRole('link')).toHaveAttribute(
+      'href',
+      '/tags/regions/greece-rome',
+    );
+    const greeceRome = screen.getByRole('list', { name: 'Greece and Rome' });
+    // Most stories first; the hidden Greek myth doesn't count.
+    expect(
+      within(greeceRome)
+        .getAllByRole('link')
+        .map((a) => a.querySelector('.collection-title')?.textContent),
+    ).toEqual(['Ancient Greek', 'Ancient Roman']);
+    expect(within(greeceRome).getByRole('link', { name: /Ancient Greek/ })).toHaveTextContent(
+      '3 stories',
+    );
+    expect(
+      within(screen.getByRole('list', { name: 'Britain, Ireland and Brittany' })).getByRole(
+        'link',
+        { name: /Irish/ },
+      ),
+    ).toHaveAttribute('href', '/tags/cultures/irish');
   });
 
   it('browses by theme', async () => {
