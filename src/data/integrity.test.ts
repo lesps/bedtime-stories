@@ -33,6 +33,55 @@ describe('compendium integrity', () => {
     for (const t of [...tags.cultures, ...tags.themes]) expect(used.has(t.id), t.id).toBe(true);
   });
 
+  it('puts every culture in exactly one known region and uses every region', () => {
+    const regions = new Set(tags.regions.map((r) => r.id));
+    expect(regions.size).toBe(tags.regions.length);
+    for (const c of tags.cultures) {
+      expect(typeof c.region, c.id).toBe('string');
+      expect(regions.has(c.region), `${c.id}: ${c.region}`).toBe(true);
+    }
+    const used = new Set(tags.cultures.map((c) => c.region));
+    for (const r of tags.regions) expect(used.has(r.id), r.id).toBe(true);
+  });
+
+  it('lists only known collections as myths', () => {
+    const ids = new Set(index.collections.map((c) => c.id));
+    expect(tags.mythCollections.length).toBeGreaterThan(0);
+    for (const id of tags.mythCollections) expect(ids.has(id), id).toBe(true);
+  });
+
+  it('gives known kinds of story only to myths, and uses every kind', () => {
+    const kinds = new Set(tags.kinds.map((k) => k.id));
+    const myths = new Set(tags.mythCollections);
+    const used = new Set<string>();
+    for (const entry of index.stories) {
+      const own = tags.stories[entry.id]?.kinds ?? [];
+      // An original elsewhere (Lang's Perseus) takes its myth retelling's kinds.
+      if (!myths.has(entry.collectionId) && !entry.simplifiedId) expect(own, entry.id).toEqual([]);
+      for (const k of own) {
+        expect(kinds.has(k), `${entry.id}: ${k}`).toBe(true);
+        used.add(k);
+      }
+    }
+    for (const k of tags.kinds) expect(used.has(k.id), k.id).toBe(true);
+  });
+
+  it('gives an original the same kinds of story as its retelling', () => {
+    for (const entry of index.stories)
+      if (entry.simplifiedId)
+        expect(tags.stories[entry.id]?.kinds, entry.id).toEqual(
+          tags.stories[entry.simplifiedId]?.kinds,
+        );
+  });
+
+  it('never tags a journey to the land of the dead as gentle', () => {
+    const dead = Object.entries(tags.stories).filter(([, t]) =>
+      t.kinds.includes('land-of-the-dead'),
+    );
+    expect(dead.length).toBeGreaterThan(0);
+    for (const [id, t] of dead) expect(t.themes, id).not.toContain('gentle');
+  });
+
   it('ends each retelling with a note that says where to find its original', () => {
     type RawEntry = { id: string; adaptedFrom?: string; excluded: boolean; flags: string[] };
     const raw = JSON.parse(readFileSync(join(root, 'index.json'), 'utf8')) as {

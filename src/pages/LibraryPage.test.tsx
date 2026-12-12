@@ -2,6 +2,8 @@ import { act, fireEvent, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it } from 'vitest';
 import { createStore } from '../storage/store';
+import { regionsData } from '../test/regionsFixture';
+import { versionsData } from '../test/versionsFixture';
 import { renderApp } from '../test/renderApp';
 
 describe('LibraryPage', () => {
@@ -114,6 +116,36 @@ describe('LibraryPage', () => {
     expect(screen.queryByText('Hidden Tale')).not.toBeInTheDocument();
   });
 
+  it('groups the culture cards under their regions, each linking to a region page', async () => {
+    renderApp('/?by=cultures', createStore(localStorage), {}, regionsData);
+    const regions = await screen.findAllByRole('heading', { level: 3 });
+    // Region order; Egypt has no stories and is left out.
+    expect(regions.map((h) => h.textContent)).toEqual([
+      'Greece and Rome',
+      'Britain, Ireland and Brittany',
+    ]);
+    expect(within(regions[0]!).getByRole('link')).toHaveAttribute(
+      'href',
+      '/tags/regions/greece-rome',
+    );
+    const greeceRome = screen.getByRole('list', { name: 'Greece and Rome' });
+    // Most stories first; the hidden Greek myth doesn't count.
+    expect(
+      within(greeceRome)
+        .getAllByRole('link')
+        .map((a) => a.querySelector('.collection-title')?.textContent),
+    ).toEqual(['Ancient Greek', 'Ancient Roman']);
+    expect(within(greeceRome).getByRole('link', { name: /Ancient Greek/ })).toHaveTextContent(
+      '3 stories',
+    );
+    expect(
+      within(screen.getByRole('list', { name: 'Britain, Ireland and Brittany' })).getByRole(
+        'link',
+        { name: /Irish/ },
+      ),
+    ).toHaveAttribute('href', '/tags/cultures/irish');
+  });
+
   it('browses by theme', async () => {
     renderApp('/');
     await userEvent.click(await screen.findByRole('radio', { name: 'Themes' }));
@@ -121,6 +153,27 @@ describe('LibraryPage', () => {
       '3 stories',
     );
     expect(screen.queryByRole('link', { name: /The Aesop for Children/ })).not.toBeInTheDocument();
+  });
+
+  it('browses by kind of story, in the order the kinds are defined, counting listed stories', async () => {
+    renderApp('/', createStore(localStorage), {}, versionsData);
+    await userEvent.click(await screen.findByRole('radio', { name: 'Kinds of story' }));
+    const cards = screen
+      .getAllByRole('link')
+      .filter((a) => a.getAttribute('href')?.startsWith('/tags/kinds/'));
+    expect(cards.map((a) => a.querySelector('.collection-title')?.textContent)).toEqual([
+      'Heroes and monsters',
+      'Love stories',
+    ]);
+    expect(cards[0]).toHaveTextContent('1 story');
+    expect(cards[1]).toHaveTextContent('2 stories');
+  });
+
+  it('finds stories by kind of story in search', async () => {
+    renderApp('/', createStore(localStorage), {}, versionsData);
+    await userEvent.type(await screen.findByRole('searchbox'), 'love stories');
+    const results = screen.getByRole('list', { name: 'Results' });
+    expect(within(results).getAllByRole('listitem')).toHaveLength(2);
   });
 
   it('finds stories by tag name in search', async () => {

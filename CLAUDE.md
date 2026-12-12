@@ -133,7 +133,8 @@ tools/build_translations.py builds the `greek-sources` / `latin-sources` / `nors
 tools/readability.py      Flesch-Kincaid grade, words per sentence, reading band
 tools/compendium_io.py    shared helpers: write story files, upsert a collection in index.json, and
                           give a story in another book a new version's workId (link_work)
-tools/tag_stories.py      culture + theme tags → public/compendium/tags.json (rules + OVERRIDES)
+tools/tag_stories.py      culture, region, theme and kind-of-story tags → public/compendium/tags.json
+                          (rules + OVERRIDES; REGIONS; KIND_STORIES)
 tools/lighthouse.mjs      scripted Lighthouse check (median of 3 runs per page)
 tools/image-sizes.mjs     reads JPEG/WebP dimensions into src/data/imageSizes.json
 src/data/                 types.ts, schema.ts (zod), client.ts (loadIndex/loadTags/loadStory, DataError),
@@ -145,23 +146,26 @@ src/domain/               pure logic: visibility, picker (+ presets), navigation
                           search normalisation, excerpt, typeset (curly quotes/dashes), progress,
                           annotations (anchor + segments), notebook (list + Markdown export),
                           autoHide (reader bar show/hide on scroll), versions (which version of a
-                          retold myth is listed)
+                          retold myth is listed), regions (cultures grouped by region, a region's
+                          peoples)
 src/storage/              store.ts (single versioned localStorage key), StoreProvider.tsx (hooks)
 src/reader/               ReaderPage, BlockRenderer, ReaderControls, ProgressBar, useReadingTracker,
                           useAutoHide
 src/notes/                selection (DOM → block offsets), MarkedText, HighlightToolbar, HighlightSheet,
                           NotesPanel
-src/pages/                Library, Collection, Tag, Reading (shelf), Favorites, Surprise, Settings,
-                          About, NotFound
+src/pages/                Library, Collection, Tag, Region, Reading (shelf), Favorites, Surprise,
+                          Settings, About, NotFound
 src/offline/download.ts   "Make all stories available offline" (writes into the SW's caches)
 src/app/                  App/routes/layout, TabBar, theme (system/light/sepia/dark), online status hook,
                           useScrollMemory (back/forward scroll positions), useVisibleStories
                           (visible / listed stories)
 src/test/                 setup, fixtures (incl. mulberry32), renderApp harness, fake IntersectionObserver,
-                          versionsFixture (a small shelf of originals and retellings)
+                          versionsFixture (a small shelf of originals and retellings),
+                          regionsFixture (two regions of myths and a fable)
 e2e/                      a11y (axe, all themes), happy path, offline, touch swipe, length slider,
                           surprise (Give me 3), reading tab (+ reader bar), notes, nav (tab re-taps,
-                          back keeps scroll), desktop (sidebar, hover actions, drawer, a11y)
+                          back keeps scroll), desktop (sidebar, hover actions, drawer, a11y),
+                          regions (a region page from the Cultures view)
 ```
 
 ## Data contract (summary)
@@ -233,8 +237,15 @@ ship ahead of the code: `readingLevel` (index + story), `{ fkGrade, avgSentenceW
 band one of `early`, `middle` or `advanced` (rules in `tools/readability.py`), set on the myth
 collections; and, on story files, `adaptation` and `adaptedBy`.
 
-`tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
-{ cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
+`tags.json`: `{ schemaVersion: 1, regions: {id,label}[], cultures: {id,label,region}[], themes:
+{id,label}[], kinds: {id,label}[], mythCollections: string[], stories: { [id]: { cultures, themes,
+kinds } } }`. Every story has ≥1 culture and theme; every defined tag is used; every culture names
+one of the 15 regions and every region is used; only myths (and originals elsewhere of a myth
+retelling, like Lang's Perseus) have kinds, and an original has its retelling's; a
+`land-of-the-dead` story is never `gentle` (integrity tests). Regions come from `REGIONS` in `tag_stories.py`
+(Greece and Rome; Britain, Ireland and Brittany; … Pacific and Australia). `mythCollections` is
+every collection but the twelve fairy-tale and fable books in `TALE_COLLECTIONS` (Aesop, Grimm,
+Andersen, Lang, Jacobs's English, Kipling, Potter, Hunt, Ozaki, James, Busch).
 125 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
@@ -248,8 +259,12 @@ and `myths-melanesian-micronesian`, and in
 Spence's, Alexander's and Westervelt's books, as its own people (`efik`, `zulu`, `african-american`, `cherokee`, `kiche`, `mexica`, `maori`, `samoan` and so on;
 Popocatépetl, a modern legend, is `mexican`); the Arthurian legends
 are their own culture, `arthurian`)
-and 18 themes (`gods-heroes` comes from the `MYTH_COLLECTIONS` rule, and from `OVERRIDES` for the
-Russian epic heroes, since the Russian collections are fairy-tale books). Regenerate with `python3 tools/tag_stories.py` after any data change.
+and 16 themes. 8 kinds of story, for the mythology shelf: How the world began (creation and floods),
+Sun, moon and stars, Fire, food and gifts, Tricksters, Heroes and monsters, Journeys to the land of
+the dead, Founders and first kings, Love stories. They replace the old "How things came to be" and
+"Gods & heroes" themes, and are assigned by hand in `KIND_STORIES` (kind → listed myths; a myth may
+have several or none, about a third have none): vocabulary rules were too noisy for them. A new
+myth gets a kind only by being added there. Regenerate with `python3 tools/tag_stories.py` after any data change.
 
 ## Behaviour rules
 
@@ -290,8 +305,7 @@ Russian epic heroes, since the Russian collections are fairy-tale books). Regene
   "the Yuwaalaraay" and the ‡ Tiddalik "the Gunai"; a retelling
   inherits its original's (`build_simplified.py`). Their
   themes never use `magic` or `ghosts` (`HEBREW_BIBLE`, `QURAN`, `PERSIAN`, `HINDU`, `BUDDHIST`, `JAIN`
-  and `SIKH` in `tag_stories.py`, among others; the integrity test checks), and the Buddhist, Jain and Sikh ones, like the Bible's and the
-  Qur'an's, not `gods-heroes`. A story sacred to Muslims never has a
+  and `SIKH` in `tag_stories.py`, among others; the integrity test checks). A story sacred to Muslims never has a
   picture, since the prophets are not depicted; the integrity test checks.
 - **Store** (`storage/store.ts`): key `storybook:v1` holds `{ version, settings, favorites,
 progress, history, recentPicks, openStoryId, annotations, storyNotes }`. Progress entries also carry `blockCount` (when
@@ -358,11 +372,20 @@ fine)`.
   Surprise me (persisted as `picker.minMinutes`/`maxMinutes`, default up to 5 min). When both
   handles meet in the upper half, Shortest is raised above Longest so they can be pulled apart.
 - **Tags**: themes come from vocabulary density over each story's text and title, collection
-  rules (Aesop → fables, Kipling → how-things-began, Potter → animals) and hand `OVERRIDES` in the
-  script. `gentle` = no monsters/ghosts, not mature, and few violent words. It's an editorial first
-  pass: fix a wrong tag by adding to `OVERRIDES`, never by editing `tags.json`. The library has a
-  "Browse by Collections / Cultures / Themes" switch (`?by=`), tag pages at `#/tags/:kind/:id`,
-  tag chips in the reader, and search matches tag labels. Counts respect visibility.
+  rules (Aesop → fables, Potter → animals) and hand `OVERRIDES` in the script; a theme an override
+  removes is never the fallback for a story left with none. `gentle` = no monsters/ghosts, not
+  mature, few violent words, and not a journey to the land of the dead. It's an editorial first
+  pass: fix a wrong tag by adding to `OVERRIDES` (or `KIND_STORIES`), never by editing `tags.json`.
+  The library has a "Browse by Collections / Cultures / Themes / Kinds of story" switch (`?by=`;
+  themes by size, kinds in their defined order), tag pages at `#/tags/:kind/:id` (`cultures`,
+  `themes`, `kinds`), tag chips in the reader (cultures, kinds, themes), and search matches tag
+  labels. Counts respect visibility. Surprise me filters on cultures and themes only, not kinds.
+- **Regions** (`domain/regions.ts`, `components/TagCards.tsx`, `pages/RegionPage.tsx`): the
+  Cultures view groups its cards under region headings, in `REGIONS` order, cultures by listed-story
+  count; a region or culture with no listed stories is left out. Each heading links to the region
+  page, `#/tags/regions/:id` (a route of its own, ahead of `tags/:kind/:id`): one section per people
+  (largest first, its heading linking to the culture page), listing the mythology shelf's stories
+  (`mythCollections`) before fairy tales and fables, each alphabetically, under one length slider.
 - **Surprise me** (`domain/picker.ts`, `domain/presets.ts`, `pages/SurprisePage.tsx`):
   `pickMany` returns up to 1 or 3 distinct stories (never two translations of one tale), avoiding
   the last 10 picks and their translations unless that leaves too few. Filters: collections,

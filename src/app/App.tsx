@@ -9,6 +9,7 @@ import { NotFoundPage } from '../pages/NotFoundPage';
 import { ReadingPage } from '../pages/ReadingPage';
 import { SettingsPage } from '../pages/SettingsPage';
 import { SurprisePage } from '../pages/SurprisePage';
+import { RegionPage } from '../pages/RegionPage';
 import { TagPage } from '../pages/TagPage';
 import { ReaderRoute } from '../reader/ReaderPage';
 import { StoreProvider, useSettings } from '../storage/StoreProvider';
@@ -53,6 +54,7 @@ export function AppRoutes() {
       <Route element={<Layout />}>
         <Route index element={<LibraryRoute />} />
         <Route path="c/:collectionId" element={<CollectionPage />} />
+        <Route path="tags/regions/:regionId" element={<RegionPage />} />
         <Route path="tags/:kind/:tagId" element={<TagPage />} />
         <Route path="s/:storyId" element={<ReaderRoute />} />
         <Route path="reading" element={<ReadingPage />} />

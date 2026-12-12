@@ -5,8 +5,12 @@ import { useIndex } from '../data/IndexProvider';
 import type { TagKind } from '../data/types';
 import { NotFoundPage } from './NotFoundPage';
 
-const KIND_LABEL: Record<TagKind, string> = { cultures: 'Cultures', themes: 'Themes' };
-const isKind = (k: string | undefined): k is TagKind => k === 'cultures' || k === 'themes';
+const KIND_LABEL: Record<TagKind, string> = {
+  cultures: 'Cultures',
+  themes: 'Themes',
+  kinds: 'Kinds of story',
+};
+const isKind = (k: string | undefined): k is TagKind => !!k && Object.hasOwn(KIND_LABEL, k);
 
 export function TagPage() {
   const { kind, tagId = '' } = useParams();

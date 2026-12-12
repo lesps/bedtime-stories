@@ -83,10 +83,15 @@ const culture = (id: string) =>
 
 export const fixtureTags: Tags = {
   schemaVersion: 1,
+  regions: [
+    { id: 'greece-rome', label: 'Greece and Rome' },
+    { id: 'britain-ireland', label: 'Britain, Ireland and Brittany' },
+    { id: 'western-central-europe', label: 'Western and Central Europe' },
+  ],
   cultures: [
-    { id: 'greek', label: 'Ancient Greek' },
-    { id: 'german', label: 'German' },
-    { id: 'english', label: 'English' },
+    { id: 'greek', label: 'Ancient Greek', region: 'greece-rome' },
+    { id: 'german', label: 'German', region: 'western-central-europe' },
+    { id: 'english', label: 'English', region: 'britain-ireland' },
   ],
   themes: [
     { id: 'animals', label: 'Animals' },
@@ -94,6 +99,8 @@ export const fixtureTags: Tags = {
     { id: 'royalty', label: 'Kings, queens & castles' },
     { id: 'gentle', label: 'Gentle & cosy' },
   ],
+  kinds: [],
+  mythCollections: [],
   stories: Object.fromEntries(
     fixtureStories.map((e) => [
       e.id,
@@ -102,6 +109,7 @@ export const fixtureTags: Tags = {
         themes: e.id.startsWith('aesop')
           ? ['animals', 'fables', ...(e.id === 'aesop--the-heron' ? ['gentle'] : [])]
           : ['royalty'],
+        kinds: [],
       },
     ]),
   ),

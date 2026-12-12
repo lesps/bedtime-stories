@@ -11,7 +11,7 @@ export const PRESETS: { id: PresetId; label: string; hint: string }[] = [
 
 type Ctx = {
   readIds: ReadonlySet<string>;
-  tagsOf: (id: string) => StoryTags;
+  tagsOf: (id: string) => Pick<StoryTags, 'cultures' | 'themes'>;
   /** All culture ids, in display order. */
   cultures: string[];
 };

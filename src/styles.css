@@ -879,6 +879,28 @@ figure img[style] {
 .eyebrow + .page-title {
   margin-top: 0.1rem;
 }
+/* Cultures grouped by region (library) and a region's peoples (region page). */
+.region-heading {
+  font-size: 1.05rem;
+  margin: 1.5rem 0 0.6rem;
+}
+.region-heading a,
+.people h2 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text);
+  text-decoration: none;
+}
+.region-heading a::after,
+.people h2 a::after {
+  content: '›';
+  margin-left: 0.4em;
+  color: var(--accent);
+}
+.people h2 {
+  margin-bottom: 0.25rem;
+}
 /* One line of context on a story sacred in a living tradition, under the byline. */
 .tradition-note {
   margin: -0.75em 0 1.5em;
