@@ -33,6 +33,23 @@ describe('compendium integrity', () => {
     for (const t of [...tags.cultures, ...tags.themes]) expect(used.has(t.id), t.id).toBe(true);
   });
 
+  it('puts every culture in exactly one known region and uses every region', () => {
+    const regions = new Set(tags.regions.map((r) => r.id));
+    expect(regions.size).toBe(tags.regions.length);
+    for (const c of tags.cultures) {
+      expect(typeof c.region, c.id).toBe('string');
+      expect(regions.has(c.region), `${c.id}: ${c.region}`).toBe(true);
+    }
+    const used = new Set(tags.cultures.map((c) => c.region));
+    for (const r of tags.regions) expect(used.has(r.id), r.id).toBe(true);
+  });
+
+  it('lists only known collections as myths', () => {
+    const ids = new Set(index.collections.map((c) => c.id));
+    expect(tags.mythCollections.length).toBeGreaterThan(0);
+    for (const id of tags.mythCollections) expect(ids.has(id), id).toBe(true);
+  });
+
   it('ends each retelling with a note that says where to find its original', () => {
     type RawEntry = { id: string; adaptedFrom?: string; excluded: boolean; flags: string[] };
     const raw = JSON.parse(readFileSync(join(root, 'index.json'), 'utf8')) as {

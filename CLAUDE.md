@@ -233,8 +233,13 @@ ship ahead of the code: `readingLevel` (index + story), `{ fkGrade, avgSentenceW
 band one of `early`, `middle` or `advanced` (rules in `tools/readability.py`), set on the myth
 collections; and, on story files, `adaptation` and `adaptedBy`.
 
-`tags.json`: `{ schemaVersion: 1, cultures: {id,label}[], themes: {id,label}[], stories: { [id]:
-{ cultures, themes } } }`. Every story has ≥1 of each; every defined tag is used (integrity test).
+`tags.json`: `{ schemaVersion: 1, regions: {id,label}[], cultures: {id,label,region}[], themes:
+{id,label}[], mythCollections: string[], stories: { [id]: { cultures, themes } } }`. Every story
+has ≥1 culture and theme; every defined tag is used; every culture names one of the 15 regions
+and every region is used (integrity tests). Regions come from `REGIONS` in `tag_stories.py`
+(Greece and Rome; Britain, Ireland and Brittany; … Pacific and Australia). `mythCollections` is
+every collection but the twelve fairy-tale and fable books in `TALE_COLLECTIONS` (Aesop, Grimm,
+Andersen, Lang, Jacobs's English, Kipling, Potter, Hunt, Ozaki, James, Busch).
 125 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi

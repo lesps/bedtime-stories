@@ -134,8 +134,10 @@ describe('loadStory', () => {
 describe('loadTags', () => {
   const tags = {
     schemaVersion: 1,
-    cultures: [{ id: 'greek', label: 'Ancient Greek' }],
+    regions: [{ id: 'greece-rome', label: 'Greece and Rome' }],
+    cultures: [{ id: 'greek', label: 'Ancient Greek', region: 'greece-rome' }],
     themes: [{ id: 'animals', label: 'Animals' }],
+    mythCollections: [],
     stories: { 'aesop--a': { cultures: ['greek'], themes: ['animals'] } },
   };
 
@@ -146,6 +148,13 @@ describe('loadTags', () => {
     expect(a.stories['aesop--a']?.themes).toEqual(['animals']);
     expect(fetchMock).toHaveBeenCalledWith(compendiumUrl('tags.json'));
     expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
+  it('rejects a culture with no region', async () => {
+    fetchMock.mockResolvedValue(
+      ok({ ...tags, cultures: [{ id: 'greek', label: 'Ancient Greek' }] }),
+    );
+    await expect(loadTags()).rejects.toMatchObject({ kind: 'invalid' });
   });
 
   it('rejects a story with no themes', async () => {

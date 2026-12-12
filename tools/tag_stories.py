@@ -142,6 +142,39 @@ CULTURES = [
     ("carolinian", "Carolinian"),
 ]
 
+# Regions group the cultures for browsing. Every culture is in exactly one (integrity test).
+REGIONS = [
+    ("greece-rome", "Greece and Rome", "greek roman etruscan"),
+    ("britain-ireland", "Britain, Ireland and Brittany", "english scottish irish welsh manx breton arthurian"),
+    ("northern-europe", "Northern Europe and the Baltic", "norse danish norwegian finnish estonian sami lithuanian"),
+    ("western-central-europe", "Western and Central Europe", "german swiss french basque polish czech hungarian"),
+    ("eastern-europe", "Eastern Europe and the Caucasus",
+     "russian serbian romanian albanian circassian georgian armenian"),
+    ("egypt-near-east", "Ancient Egypt and the Near East", "egyptian mesopotamian hittite canaanite"),
+    ("bible-quran", "Bible and Qur'an stories", "hebrew jewish christian islamic"),
+    ("persia-central-asia", "Persia, Arabia and Central Asia", "persian arabian turkish turkic kyrgyz mongol altai"),
+    ("south-asia", "South Asia and the Himalaya", "hindu tamil buddhist jain sikh sinhalese nepalese tibetan"),
+    ("east-asia", "East Asia", "chinese japanese ainu ryukyuan korean"),
+    ("southeast-asia", "Southeast Asia", "vietnamese filipino indonesian malay thai lao khmer"),
+    ("africa", "Africa and the diaspora",
+     "efik hausa yoruba akan fon mande kikuyu maasai ganda nyanga swahili ethiopian malagasy zulu xhosa "
+     "sotho san khoekhoe jamaican african-american haitian afro-brazilian"),
+    ("north-america", "North America",
+     "cherokee dakota blackfoot wabanaki ojibwe dine inuit haudenosaunee hopi haida karuk quileute pawnee kiowa"),
+    ("latin-america", "Mexico, Central and South America",
+     "kiche mexica mexican taino inca huarochiri quechua-aymara akawaio tupi satere-mawe mapuche"),
+    ("pacific", "Pacific and Australia",
+     "maori hawaiian samoan tahitian rapanui yuwaalaraay gunai banks-islands tolai fijian kiribati carolinian"),
+]
+REGION_OF = {c: r for r, _, cs in REGIONS for c in cs.split()}
+
+# The fairy-tale and fable books the app started with; every other collection is the mythology
+# shelf, whose stories a region page lists first.
+TALE_COLLECTIONS = {
+    "aesop", "grimm", "andersen", "andersen-27200", "lang-blue", "jacobs-english", "kipling-justso",
+    "potter", "grimm-hunt", "japan-ozaki", "japan-james", "busch-max-maurice",
+}
+
 THEMES = [
     ("animals", "Animals"),
     ("fables", "Fables with a moral"),
@@ -1633,18 +1666,26 @@ def main():
     for entry in index["stories"]:
         story = json.loads((ROOT / "stories" / f"{entry['id']}.json").read_text())
         stories[entry["id"]] = {"cultures": [culture_of(story)], "themes": themes_of(story)}
+    missing = [c for c, _ in CULTURES if c not in REGION_OF]
+    stray = set(REGION_OF) - {c for c, _ in CULTURES}
+    if missing or stray:
+        raise SystemExit(f"Cultures without a region: {missing}; unknown cultures in REGIONS: {sorted(stray)}")
     out = {
         "schemaVersion": 1,
-        "cultures": [{"id": i, "label": l} for i, l in CULTURES],
+        "regions": [{"id": i, "label": l} for i, l, _ in REGIONS],
+        "cultures": [{"id": i, "label": l, "region": REGION_OF[i]} for i, l in CULTURES],
         "themes": [{"id": i, "label": l} for i, l in THEMES],
+        "mythCollections": [c["id"] for c in index["collections"] if c["id"] not in TALE_COLLECTIONS],
         "stories": stories,
     }
     # One story per line keeps diffs reviewable without the bulk of full indentation.
     lines = [
         "{",
         '"schemaVersion": 1,',
+        f'"regions": {json.dumps(out["regions"], ensure_ascii=False)},',
         f'"cultures": {json.dumps(out["cultures"], ensure_ascii=False)},',
         f'"themes": {json.dumps(out["themes"], ensure_ascii=False)},',
+        f'"mythCollections": {json.dumps(out["mythCollections"])},',
         '"stories": {',
         ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in stories.items()),
         "}",

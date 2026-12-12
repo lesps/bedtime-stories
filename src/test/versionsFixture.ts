@@ -69,14 +69,19 @@ const index = makeIndex(stories, [
 
 const tags: Tags = {
   schemaVersion: 1,
+  regions: [
+    { id: 'greece-rome', label: 'Greece and Rome' },
+    { id: 'britain-ireland', label: 'Britain, Ireland and Brittany' },
+  ],
   cultures: [
-    { id: 'greek', label: 'Ancient Greek' },
-    { id: 'irish', label: 'Irish' },
+    { id: 'greek', label: 'Ancient Greek', region: 'greece-rome' },
+    { id: 'irish', label: 'Irish', region: 'britain-ireland' },
   ],
   themes: [
     { id: 'animals', label: 'Animals' },
     { id: 'gods-heroes', label: 'Gods & heroes' },
   ],
+  mythCollections: ['joyce', 'hull', 'myths-irish'],
   stories: Object.fromEntries(
     stories.map((s) => [
       s.id,
