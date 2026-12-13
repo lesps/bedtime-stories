@@ -15,13 +15,15 @@ const BROWSE = [
   { id: 'collections', label: 'Collections' },
   { id: 'cultures', label: 'Cultures' },
   { id: 'themes', label: 'Themes' },
-  { id: 'kinds', label: 'Kinds of story' },
 ] as const;
+// Kinds of story were a browse view of their own before they joined the themes.
+const LEGACY_BY: Record<string, string> = { kinds: 'themes' };
 
 export function LibraryPage() {
   const { collections, tagLabels } = useIndex();
   const [params, setParams] = useSearchParams();
-  const by = BROWSE.find((b) => b.id === params.get('by'))?.id ?? 'collections';
+  const asked = params.get('by') ?? '';
+  const by = BROWSE.find((b) => b.id === (LEGACY_BY[asked] ?? asked))?.id ?? 'collections';
   const visible = useVisibleStories();
   const listed = useListedStories();
   const { progress } = useAppState();

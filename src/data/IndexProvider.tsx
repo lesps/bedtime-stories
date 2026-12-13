@@ -4,7 +4,7 @@ import { collectionLabels } from '../domain/collectionLabel';
 import { loadIndex, loadTags } from './client';
 import type { Collection, Index, IndexEntry, StoryTags, TagDef, TagKind, Tags } from './types';
 
-const NO_TAGS: StoryTags = { cultures: [], themes: [], kinds: [] };
+const NO_TAGS: StoryTags = { cultures: [], themes: [] };
 
 type IndexValue = Index & {
   byId: Map<string, IndexEntry>;
@@ -38,8 +38,7 @@ export function IndexProvider({ children }: { children: ReactNode }) {
         store.prune(new Set(byId.keys()));
         const defs = {
           cultures: new Map(tags.cultures.map((t) => [t.id, t])),
-          themes: new Map(tags.themes.map((t) => [t.id, t])),
-          kinds: new Map(tags.kinds.map((t) => [t.id, t])),
+          themes: new Map<string, TagDef>(tags.themes.map((t) => [t.id, t])),
         };
         const tagsOf = (id: string) => tags.stories[id] ?? NO_TAGS;
         const labels = collectionLabels(index.collections);
@@ -58,7 +57,6 @@ export function IndexProvider({ children }: { children: ReactNode }) {
               return [
                 ...t.cultures.map((c) => defs.cultures.get(c)?.label ?? c),
                 ...t.themes.map((c) => defs.themes.get(c)?.label ?? c),
-                ...t.kinds.map((c) => defs.kinds.get(c)?.label ?? c),
               ];
             },
           },

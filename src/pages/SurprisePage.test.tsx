@@ -146,6 +146,30 @@ describe('SurprisePage', () => {
     expect(store.get().settings.picker.cultures).toEqual({ include: ['german'], exclude: [] });
   });
 
+  it('filters by kind of story, in its own group of chips', async () => {
+    const { store } = renderApp('/surprise');
+    await userEvent.click(await screen.findByText('More filters'));
+    fireEvent.change(screen.getByRole('slider', { name: 'Longest' }), { target: { value: '10' } });
+    const kinds = screen.getByRole('group', { name: 'Kinds of story' });
+    expect(
+      within(kinds)
+        .getAllByRole('button')
+        .map((b) => b.textContent),
+    ).toEqual(['Fables with a moral']);
+    expect(
+      within(screen.getByRole('group', { name: 'What they’re about' })).queryByRole('button', {
+        name: /Fables/,
+      }),
+    ).not.toBeInTheDocument();
+    await userEvent.click(within(kinds).getByRole('button', { name: /Fables with a moral/ }));
+    expect(store.get().settings.picker.themes).toEqual({ include: ['fables'], exclude: [] });
+    for (let i = 0; i < 4; i++) {
+      await userEvent.click(screen.getByRole('button', { name: /Pick (a story|again)/ }));
+      await screen.findByRole('region', { name: 'Your story' });
+    }
+    expect(store.get().recentPicks.every((id) => id.startsWith('aesop'))).toBe(true);
+  });
+
   it('lists recent picks with links, newest first', async () => {
     const store = createStore(localStorage);
     store.recordPick('aesop--the-lion');

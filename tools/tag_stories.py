@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""Generates public/compendium/tags.json: culture, theme and kind-of-story tags for every story.
+"""Generates public/compendium/tags.json: culture and theme tags for every story.
 
 Cultures come from the collection, refined by each story's `origin` (Lang's Blue Fairy Book mixes
-French, Norwegian, German, Arabian Nights and other sources) or set per story in STORY_CULTURE. Themes come from vocabulary scoring
-over the full text and title, collection rules, and the OVERRIDES table below, which records
-hand-review decisions. Cultures are grouped into REGIONS. Kinds of story (creation, tricksters…) are
-for the mythology shelf only and come from the hand table KIND_STORIES. Like the content flags,
-this is an editorial first pass.
+French, Norwegian, German, Arabian Nights and other sources) or set per story in STORY_CULTURE.
+Cultures are grouped into REGIONS.
+
+Themes are one list in two groups: kinds of story (how the world began, tricksters, love
+stories…) and what the stories are about (animals, magic, family…). Most themes come from
+vocabulary scoring over the full text and title, collection rules, and the OVERRIDES table below,
+which records hand-review decisions. The kinds that vocabulary can't judge (HAND_ONLY) come only
+from the hand tables HAND_THEMES and STORY_THEMES, and every listed myth must be in one of them.
+Like the content flags, this is an editorial first pass.
 
 Run from the repo root: python3 tools/tag_stories.py
 """
@@ -181,24 +185,37 @@ TALE_COLLECTIONS = {
     "potter", "grimm-hunt", "japan-ozaki", "japan-james", "busch-max-maurice",
 }
 
+# One list of themes, in two groups. The kinds of story come first, in this order; the browse page
+# and the reader keep it, and sort the other group by size.
+THEME_GROUPS = [("kinds", "Kinds of story"), ("about", "What they’re about")]
 THEMES = [
-    ("animals", "Animals"),
-    ("fables", "Fables with a moral"),
-    ("tricksters", "Tricksters & clever escapes"),
-    ("kindness", "Kindness rewarded"),
-    ("greed-pride", "Greed & pride punished"),
-    ("royalty", "Kings, queens & castles"),
-    ("magic", "Magic & enchantment"),
-    ("monsters", "Giants, witches & monsters"),
-    ("family", "Brothers, sisters & family"),
-    ("fools", "Fools & silly folk"),
-    ("quests", "Journeys & quests"),
-    ("wishes", "Wishes & bargains"),
-    ("underdogs", "Youngest & underdogs"),
-    ("legends", "Faith & legends"),
-    ("ghosts", "Ghosts & spirits"),
-    ("gentle", "Gentle & cosy"),
+    ("creation", "How the world began", "kinds"),
+    ("why", "Why things are as they are", "kinds"),
+    ("sky", "Sun, moon and stars", "kinds"),
+    ("gifts", "Fire, food and gifts", "kinds"),
+    ("heroes", "Heroes and great deeds", "kinds"),
+    ("tricksters", "Tricksters & clever escapes", "kinds"),
+    ("quests", "Journeys & quests", "kinds"),
+    ("land-of-the-dead", "Journeys to the land of the dead", "kinds"),
+    ("transformations", "Transformations", "kinds"),
+    ("founders", "Founders and first kings", "kinds"),
+    ("love", "Love stories", "kinds"),
+    ("legends", "Faith & sacred stories", "kinds"),
+    ("fables", "Fables with a moral", "kinds"),
+    ("wishes", "Wishes & bargains", "kinds"),
+    ("kindness", "Kindness rewarded", "kinds"),
+    ("greed-pride", "Greed & pride punished", "kinds"),
+    ("fools", "Fools & silly folk", "kinds"),
+    ("animals", "Animals", "about"),
+    ("royalty", "Kings, queens & castles", "about"),
+    ("magic", "Magic & enchantment", "about"),
+    ("monsters", "Giants, witches & monsters", "about"),
+    ("family", "Brothers, sisters & family", "about"),
+    ("underdogs", "Youngest & underdogs", "about"),
+    ("ghosts", "Ghosts & spirits", "about"),
+    ("gentle", "Gentle & cosy", "about"),
 ]
+THEME_ORDER = [t for t, _, _ in THEMES]
 
 COLLECTION_CULTURE = {
     "aesop": "greek",
@@ -493,22 +510,16 @@ STORY_CULTURE = {
     "myths-melanesian-micronesian--olofat-brings-fire": "carolinian",
 }
 
-# Kinds of story: a cross-culture axis for the mythology shelf (not TALE_COLLECTIONS). They replace
-# the old "How things came to be" and "Gods & heroes" themes. Assigned by hand below: vocabulary
-# rules put Phaethon in the land of the dead and "Hero and Leander" among the monsters.
-KINDS = [
-    ("creation", "How the world began"),
-    ("sky", "Sun, moon and stars"),
-    ("gifts", "Fire, food and gifts"),
-    ("tricksters", "Tricksters"),
-    ("heroes-monsters", "Heroes and monsters"),
-    ("land-of-the-dead", "Journeys to the land of the dead"),
-    ("founders", "Founders and first kings"),
-    ("love", "Love stories"),
-]
-# Kinds of story, by hand: kind -> listed myths (a retelling, or an original with none). An
-# original takes its retelling's kinds. A myth may have several kinds, or none.
-KIND_STORIES = {
+# Kinds of story that vocabulary rules can't judge (they put Phaethon in the land of the dead and
+# "Hero and Leander" among the monsters): these come only from HAND_THEMES and STORY_THEMES.
+# `legends` (Faith & sacred stories) is also every story with a `livingTradition`. `tricksters`
+# comes only from the hand tables on the mythology shelf, and from the rules elsewhere. The hand
+# tables may add any other theme too (Journeys & quests for the voyages, Kindness rewarded…).
+HAND_ONLY = {"creation", "why", "sky", "gifts", "heroes", "land-of-the-dead", "transformations",
+             "founders", "love", "legends"}
+# By hand: theme -> listed stories (a retelling, or an original with none). An original takes its
+# retelling's hand themes. Every listed myth is in this table or STORY_THEMES.
+HAND_THEMES = {
     "creation": """
         myths-greek--prometheus-pandora-and-the-flood myths-greek--zeus-and-the-titans
         myths-norse--the-beginning-of-the-world myths-norse--what-the-wise-woman-saw
@@ -628,7 +639,7 @@ KIND_STORIES = {
         ellis-yoruba--tortoise-rides-the-elephant-to-town ellis-yoruba--tortoise-and-the-rock-of-yams
         parker-australian--goolahwilleel-the-topknot-pigeons
     """,
-    "heroes-monsters": """
+    "heroes": """
         myths-greek--theseus-and-the-minotaur myths-greek--heracles-and-the-pygmies
         myths-greek--cadmus-and-the-dragon-s-teeth myths-greek--odysseus-and-circe
         myths-greek--jason-and-the-golden-fleece myths-greek--perseus-and-medusa
@@ -725,6 +736,312 @@ KIND_STORIES = {
         grinnell-blackfoot--scarface myths-north-american--morning-star-and-evening-star
         myths-mesoamerican--the-volcanoes myths-polynesian--hinemoa myths-polynesian--pania-of-the-reef
     """,
+}
+
+# By hand, story by story: the myths the kinds of story first left out, and the themes added to
+# stories already in HAND_THEMES or on the tale shelf. Story id -> space-separated themes.
+STORY_THEMES = {
+    # Greek and Roman
+    "myths-greek--io-and-the-hundred-eyed-giant": "transformations why",
+    "myths-greek--artemis-and-actaeon": "transformations",
+    "myths-greek--leto-and-the-frogs": "transformations why",
+    "myths-greek--king-midas": "wishes",
+    "myths-greek--baucis-and-philemon": "transformations kindness",
+    "myths-greek--athena-and-arachne": "transformations why",
+    "myths-greek--niobe": "transformations greed-pride",
+    "myths-greek--daedalus-and-icarus": "tricksters",
+    "myths-greek--the-golden-apple-and-the-trojan-war": "heroes",
+    "myths-greek--odysseus-and-nausicaa": "quests",
+    "myths-greek--odysseus-comes-home": "heroes",
+    "myths-greek--apollo-is-born": "heroes",
+    "myths-greek--dionysus-and-the-pirates": "transformations",
+    "bulfinch-fable--arion": "quests",
+    "church-virgil--nisus-and-euryalus": "heroes",
+    "myths-roman--janus-and-the-gods-of-rome": "why",
+    "myths-roman--aeneas-escapes-from-troy": "heroes quests",
+    "myths-roman--the-wanderings-of-aeneas": "quests",
+    "myths-roman--the-great-boat-race": "heroes",
+    "myths-roman--the-sibyl-s-books": "founders wishes",
+    "myths-roman--king-evander-and-the-shield-of-aeneas": "heroes founders",
+    "myths-roman--aeneas-and-turnus": "heroes",
+    "myths-roman--horatius-at-the-bridge": "heroes",
+    "myths-roman--the-geese-that-saved-rome": "heroes",
+    "myths-roman--tages-the-child-from-the-furrow": "gifts",
+    "myths-greek--apollo-and-daphne": "transformations why",
+    "myths-greek--callisto-and-the-great-bear": "transformations",
+    "myths-greek--pygmalion-and-the-statue": "transformations",
+    "myths-greek--ceyx-and-alcyone": "transformations",
+    "myths-greek--echo-and-narcissus": "transformations why",
+    "myths-greek--clytie-and-the-sunflower": "transformations why",
+    "myths-greek--odysseus-and-circe": "tricksters transformations",
+    "myths-greek--oedipus-and-the-sphinx": "tricksters",
+    "myths-greek--zeus-and-the-titans": "tricksters",
+    # Norse, German, Swiss
+    "myths-norse--yggdrasil-and-odin-s-eye": "creation gifts",
+    "myths-norse--loki-is-punished": "tricksters why",
+    "myths-norse--ragnarok-and-the-green-world-after": "creation",
+    "myths-norse--the-binding-of-fenrir": "tricksters",
+    "myths-norse--skadi-chooses-a-husband": "tricksters",
+    "baldwin-fifty-famous--the-story-of-william-tell": "heroes",
+    "baldwin-fifty-famous--arnold-winkelried": "heroes",
+    "myths-german--siegfried-forges-a-sword": "heroes",
+    "myths-german--siegfried-and-the-horse-greyfell": "heroes",
+    "myths-german--the-curse-of-the-dwarf-s-gold": "heroes",
+    "myths-german--siegfried-and-the-nibelung-treasure": "heroes",
+    "myths-german--siegfried-helps-king-gunther": "heroes tricksters",
+    "myths-german--the-death-of-siegfried": "heroes",
+    "myths-german--the-treasure-in-the-rhine": "heroes greed-pride",
+    "myths-german--the-lorelei": "love",
+    "myths-german--the-wild-huntsman": "why",
+    "myths-german--the-pied-piper-of-hamelin": "wishes",
+    # Britain, Ireland, Brittany
+    "myths-english--king-leir-and-his-three-daughters": "founders",
+    "myths-english--wayland-the-smith": "tricksters",
+    "myths-english--the-green-children-of-woolpit": "transformations",
+    "myths-english--how-robin-hood-became-an-outlaw": "heroes",
+    "myths-english--robin-hood-and-the-golden-arrow": "heroes tricksters",
+    "myths-english--robin-hood-and-friar-tuck": "heroes tricksters",
+    "myths-english--robin-hood-and-king-richard": "heroes tricksters",
+    "myths-english--robin-hood-and-the-wedding": "tricksters",
+    "myths-english--the-last-arrow-of-robin-hood": "heroes",
+    "myths-irish--lugh-of-all-the-skills": "heroes",
+    "myths-irish--the-dagdas-harp": "tricksters",
+    "myths-irish--the-sons-of-turenn": "quests",
+    "myths-irish--the-children-of-lir": "transformations",
+    "myths-irish--boann-and-the-river-boyne": "why",
+    "myths-irish--the-voyage-of-bran": "quests",
+    "myths-irish--the-cattle-raid-of-cooley": "heroes",
+    "myths-irish--fionn-and-the-salmon-of-knowledge": "heroes gifts",
+    "myths-irish--the-voyage-of-maildun": "quests",
+    "myths-irish--saint-brendans-voyage": "quests legends",
+    "myths-irish--midir-and-etain": "transformations",
+    "myths-irish--tuan-the-oldest-man-in-ireland": "transformations",
+    "myths-welsh--branwen-and-bran-the-blessed": "heroes",
+    "myths-welsh--manawydan-and-the-enchanted-land": "tricksters",
+    "myths-welsh--lludd-and-llefelys": "heroes",
+    "myths-welsh--the-birth-of-taliesin": "transformations gifts tricksters",
+    "myths-welsh--gelert-the-faithful-hound": "why",
+    "myths-welsh--the-drowned-land": "why",
+    "myths-welsh--pwyll-and-rhiannon": "tricksters",
+    "myths-welsh--lleu-and-the-woman-made-of-flowers": "transformations why tricksters",
+    "myths-celtic--the-cailleach-queen-of-winter": "why",
+    "myths-celtic--thomas-the-rhymer": "quests",
+    "myths-celtic--the-seal-catcher-and-the-merman": "transformations",
+    "myths-celtic--saint-patrick-and-manannans-mist": "legends",
+    "myths-celtic--the-drowned-city-of-ys": "why",
+    "myths-celtic--assipattle-and-the-stoorworm": "tricksters",
+    "myths-arthurian--merlin-and-the-two-dragons": "why",
+    "myths-arthurian--excalibur-and-the-lady-of-the-lake": "heroes",
+    "myths-arthurian--the-round-table": "heroes",
+    "myths-arthurian--galahad-and-the-holy-grail": "quests legends",
+    "myths-arthurian--the-passing-of-arthur": "heroes",
+    # Finnic, Baltic, Slavic, Balkan, Basque
+    "myths-finnic--the-singing-contest": "heroes",
+    "myths-finnic--the-capture-of-the-sampo": "quests",
+    "myths-finnic--linda-and-the-hill-of-tallinn": "why",
+    "myths-finnic--kalevipoeg-at-the-gates": "heroes",
+    "myths-finnic--the-forging-of-the-sampo": "tricksters",
+    "myths-finnic--the-stolen-sun-and-moon": "tricksters",
+    "myths-finnic--the-first-kantele": "why",
+    "myths-baltic--egle-queen-of-serpents": "transformations why",
+    "myths-baltic--perkunas-and-the-devil": "tricksters why",
+    "ralston-russian--vasilissa-the-fair": "quests",
+    "ralston-russian--frost": "kindness",
+    "myths-russian--the-firebird-and-the-grey-wolf": "quests",
+    "myths-russian--sadko": "quests",
+    "myths-russian--the-snow-maiden": "transformations",
+    "myths-balkan--prince-marko-and-sharatz": "heroes",
+    "myths-balkan--prince-marko-tells-the-truth": "heroes",
+    "myths-balkan--prince-marko-and-the-veela": "heroes",
+    "myths-balkan--master-manole": "why",
+    "myths-balkan--mujo-and-the-mountain-fairies": "gifts",
+    "myths-basque--mari-of-anboto": "kindness why",
+    "myths-caucasus--sosruko-the-child-of-the-stone": "tricksters",
+    # Egypt, Mesopotamia, Anatolia
+    "myths-egyptian--isis-and-the-seven-scorpions": "kindness",
+    "myths-egyptian--the-shipwrecked-sailor": "quests",
+    "myths-egyptian--the-phoenix": "sky",
+    "myths-mesopotamian--adapa-and-the-south-wind": "why tricksters",
+    "myths-mesopotamian--lugalbanda-and-the-anzu-bird": "heroes",
+    "myths-mesopotamian--gilgamesh-and-enkidu": "heroes",
+    "myths-mesopotamian--gilgamesh-loses-his-friend": "heroes",
+    "myths-mesopotamian--gilgamesh-goes-to-the-end-of-the-world": "quests",
+    "myths-mesopotamian--inanna-and-the-gifts-of-wisdom": "tricksters",
+    "myths-hittite-canaanite--telipinu-the-god-who-went-away": "why",
+    # Jewish, Christian and Islamic scripture and legend (sacred today: `legends` from the data)
+    "jps-1917--cain-and-abel": "legends",
+    "jps-1917--jacob-wrestles-with-the-angel": "legends",
+    "hebrew-bible--jacobs-ladder": "legends",
+    "hebrew-bible--joseph-and-his-coat": "legends",
+    "hebrew-bible--joseph-in-egypt": "legends",
+    "hebrew-bible--joseph-and-his-brothers": "legends",
+    "hebrew-bible--the-baby-in-the-bulrushes": "legends tricksters",
+    "hebrew-bible--the-burning-bush": "legends",
+    "hebrew-bible--the-ten-plagues": "legends",
+    "hebrew-bible--crossing-the-red-sea": "legends",
+    "hebrew-bible--the-wisdom-of-solomon": "legends",
+    "hebrew-bible--elijah-and-the-chariot-of-fire": "legends",
+    "hebrew-bible--jonah": "legends",
+    "hebrew-bible--daniel-in-the-lions-den": "legends",
+    "hebrew-bible--the-garden-of-eden": "tricksters",
+    "hebrew-bible--the-tower-of-babel": "why",
+    "landa-jewish--the-sleep-of-one-hundred-years": "legends",
+    "jewish-legends--abraham-and-the-idols": "legends tricksters",
+    "jewish-legends--king-solomon-and-the-worm": "legends",
+    "jewish-legends--the-golem-of-prague": "legends",
+    "jewish-legends--honi-the-circle-maker": "legends",
+    "christian-stories--the-birth-of-jesus": "legends",
+    "christian-stories--the-good-samaritan": "legends kindness",
+    "christian-stories--the-prodigal-son": "legends",
+    "christian-stories--the-seven-sleepers-of-ephesus": "legends",
+    "quran-stories--the-sleepers-of-the-cave": "legends",
+    "quran-stories--sulayman-the-ants-and-the-hoopoe": "legends",
+    "quran-stories--yunus-and-the-fish": "legends",
+    "myths-english--saint-george-and-the-dragon": "legends",
+    # Persia, India, the Himalaya
+    "myths-persian--kaveh-the-blacksmith": "heroes",
+    "myths-persian--zal-and-the-simurgh": "heroes",
+    "myths-persian--rostam-and-rakhsh": "heroes",
+    "myths-persian--rostam-and-sohrab": "heroes",
+    "myths-persian--siyavash-and-the-fire": "heroes",
+    "myths-hindu--how-ganesha-got-his-elephant-head": "why transformations",
+    "myths-hindu--ganesha-writes-down-the-mahabharata": "gifts",
+    "myths-hindu--the-birth-of-krishna": "heroes",
+    "myths-hindu--krishna-lifts-the-mountain": "heroes",
+    "myths-hindu--the-ramayana-part-4-the-bridge-to-lanka": "heroes",
+    "myths-hindu--the-ramayana-part-6-rama-comes-home": "heroes",
+    "myths-hindu--arjuna-sees-only-the-bird": "heroes",
+    "myths-hindu--ekalavya-the-archer-who-taught-himself": "heroes",
+    "myths-hindu--bhima-meets-hanuman": "heroes",
+    "myths-hindu--yudhishthira-and-the-yaksha": "heroes",
+    "myths-hindu--the-churning-of-the-ocean": "tricksters why",
+    "myths-hindu--the-ramayana-part-2-sita-is-stolen": "tricksters",
+    "myths-tamil--murugan-and-the-fruit-of-wisdom": "tricksters",
+    "myths-tamil--kannagi-and-the-anklet": "heroes",
+    "cowell-jataka--the-hare-who-thought-the-world-was-ending": "fables fools",
+    "carus-gospel-of-buddha--the-mustard-seed": "legends",
+    "myths-buddhist--prince-siddhartha-leaves-home": "legends",
+    "myths-buddhist--the-buddha-under-the-bodhi-tree": "legends",
+    "myths-buddhist--the-banyan-deer": "fables kindness",
+    "myths-buddhist--the-quails-and-the-net": "fables tricksters",
+    "myths-buddhist--the-tortoise-who-talked-too-much": "fables fools",
+    "myths-buddhist--the-monkey-kings-bridge": "fables kindness",
+    "myths-jain--queen-trishalas-fourteen-dreams": "legends",
+    "myths-jain--arishtanemis-wedding-day": "legends",
+    "myths-sikh--the-call-at-the-river-bein": "legends",
+    "myths-sikh--lalos-bread-and-malik-bhagos-feast": "legends",
+    "myths-sikh--the-hand-on-the-rock": "legends",
+    "myths-tibet-nepal--avalokiteshvaras-thousand-arms": "legends",
+    "myths-tibet-nepal--joru-wins-the-horse-race": "heroes",
+    # East and Southeast Asia
+    "chinese-sources--jingwei-fills-the-sea": "transformations why",
+    "myths-chinese--the-carp-leaps-the-dragon-gate": "transformations why",
+    "myths-chinese--the-eight-immortals-cross-the-sea": "quests",
+    "myths-chinese--lady-white-snake": "transformations",
+    "myths-chinese--the-great-race": "why",
+    "ainu-sources--the-owl-gods-song": "kindness",
+    "ainu-sources--the-hares-song": "tricksters why",
+    "ainu-sources--the-wolf-cubs-song": "tricksters",
+    "ainu-sources--the-frogs-song": "tricksters",
+    "ainu-sources--the-otters-song": "tricksters",
+    "ainu-sources--the-marsh-shells-song": "kindness",
+    "myths-japanese--amaterasu-and-the-cave": "tricksters",
+    "myths-korean--heungbu-and-nolbu": "kindness greed-pride",
+    "myths-korean--the-sun-and-the-moon": "tricksters",
+    "fansler-filipino--why-the-ocean-is-salty": "why",
+    "fansler-filipino--why-the-sky-is-high": "why",
+    "myths-indonesian-malay--malin-kundang": "transformations greed-pride",
+    "myths-indonesian-malay--nyai-roro-kidul": "transformations",
+    "myths-southeast-asia--the-origin-of-lightning": "why",
+    "myths-southeast-asia--the-mountain-spirits-and-the-stone-mortars": "why",
+    "myths-southeast-asia--mekhala-and-ramasoon": "why",
+    "myths-southeast-asia--why-rice-grains-are-small": "why",
+    # Africa and the diaspora
+    "myths-african--the-lightning-and-the-thunder": "why",
+    "myths-african--shango-and-the-fire-charm": "why",
+    "myths-african--why-the-jackal-has-a-black-back": "why",
+    "myths-african--makeda-queen-of-sheba": "founders",
+    "myths-african--the-moon-and-the-hare": "tricksters why",
+    "myths-african--why-anansi-hides-in-the-corners": "why",
+    "myths-african--anansi-and-the-pot-of-wisdom": "why",
+    "myths-african--kintu-and-nambi": "why",
+    "myths-african--the-banana-and-the-moon": "why",
+    "callaway-amazulu--unkulunkulu-the-chameleon-and-the-lizard": "why",
+    "myths-african-diaspora--yemanja-mother-of-the-sea": "legends",
+    # The Americas
+    "leland-algonquin--glooskap-and-the-baby": "why",
+    "myths-north-american--glooskap-and-the-great-bull-frog": "why",
+    "myths-north-american--why-the-possums-tail-is-bare": "why",
+    "myths-north-american--raven-steals-the-light": "why",
+    "myths-mesoamerican--the-princess-of-xibalba": "tricksters",
+    "myths-andean--the-llama-who-warned-of-the-flood": "why",
+    "myths-andean--viracocha-makes-the-world": "why",
+    "myths-south-american--sigu-and-the-tree-of-all-fruits": "why",
+    "myths-south-american--the-sun-the-moon-and-the-amazon": "why",
+    "myths-south-american--trentren-and-caicai": "why",
+    "myths-south-american--the-curupira": "tricksters",
+    "myths-south-american--the-iara": "love",
+    # Pacific and Australia
+    "myths-polynesian--pele-and-the-snow-goddess": "why",
+    "myths-polynesian--pi-and-the-menehunes": "why",
+    "myths-polynesian--the-birdman-race": "gifts",
+    "myths-polynesian--maui-fishes-up-the-land": "why",
+    "myths-polynesian--tane-and-the-first-woman": "why",
+    "myths-australian--mayrah": "why",
+    "myths-australian--tiddalik": "why",
+    "myths-australian--the-galah-and-the-lizard": "why",
+    "parker-australian--dinewan-the-emu-and-goomblegubbon-the-bustard": "why",
+    "myths-melanesian-micronesian--to-kabinana-and-to-karvuvu": "why",
+    # The tale shelf: Kipling's Just So Stories ("The Butterfly That Stamped" explains nothing),
+    # other why-stories, and Grimm's legends of saints and of God walking the earth (KHM 201-210 and
+    # the pious tales), Andersen's two, and James's Kwannon and karma.
+    "kipling-justso--how-the-whale-got-his-throat": "why",
+    "kipling-justso--how-the-camel-got-his-hump": "why",
+    "kipling-justso--how-the-rhinoceros-got-his-skin": "why",
+    "kipling-justso--how-the-leopard-got-his-spots": "why",
+    "kipling-justso--the-elephants-child": "why",
+    "kipling-justso--the-sing-song-of-old-man-kangaroo": "why",
+    "kipling-justso--the-beginning-of-the-armadillos": "why",
+    "kipling-justso--how-the-first-letter-was-written": "why",
+    "kipling-justso--how-the-alphabet-was-made": "why gifts",
+    "kipling-justso--the-crab-that-played-with-the-sea": "why",
+    "kipling-justso--the-cat-that-walked-by-himself": "why",
+    "lang-blue--why-the-sea-is-salt": "why",
+    "grimm--the-straw-the-coal-and-the-bean": "why",
+    "grimm-hunt--the-straw-the-coal-and-the-bean": "why",
+    "grimm-hunt--the-willow-wren": "why",
+    "grimm-hunt--the-sole": "why",
+    "grimm-hunt--the-bittern-and-the-hoopoe": "why",
+    "grimm-hunt--the-moon": "why",
+    "grimm-hunt--the-duration-of-life": "why legends",
+    "grimm-hunt--the-lord-s-animals-and-the-devil-s": "why legends",
+    "grimm-hunt--eve-s-various-children": "why legends",
+    "grimm--the-three-languages": "legends",
+    "grimm-hunt--the-three-languages": "legends",
+    "grimm-hunt--our-lady-s-child": "legends",
+    "grimm-hunt--the-girl-without-hands": "legends",
+    "grimm-hunt--the-tailor-in-heaven": "legends",
+    "grimm-hunt--brother-lustig": "legends",
+    "grimm-hunt--gambling-hansel": "legends",
+    "grimm-hunt--the-poor-man-and-the-rich-man": "legends",
+    "grimm-hunt--the-old-man-made-young-again": "legends",
+    "grimm-hunt--the-star-money": "legends",
+    "grimm-hunt--the-peasant-in-heaven": "legends",
+    "grimm-hunt--the-ear-of-corn": "legends",
+    "grimm-hunt--st-joseph-in-the-forest": "legends",
+    "grimm-hunt--the-twelve-apostles": "legends",
+    "grimm-hunt--the-rose": "legends",
+    "grimm-hunt--poverty-and-humility-lead-to-heaven": "legends",
+    "grimm-hunt--god-s-food": "legends",
+    "grimm-hunt--the-three-green-twigs": "legends",
+    "grimm-hunt--our-lady-s-little-glass": "legends",
+    "grimm-hunt--the-aged-mother": "legends",
+    "grimm-hunt--the-heavenly-wedding": "legends",
+    "grimm-hunt--the-hazel-branch": "legends",
+    "andersen--the-red-shoes": "legends",
+    "andersen--the-bell": "legends",
+    "japan-james--a-legend-of-kwannon": "legends",
+    "japan-james--karma": "legends",
 }
 
 ORIGIN_CULTURE = [
@@ -1797,46 +2114,59 @@ def themes_of(story):
     return found, scores
 
 
-def kind_table(index):
-    """KIND_STORIES as story id -> kinds; an original takes its retelling's."""
+def hand_table(index):
+    """HAND_THEMES and STORY_THEMES as story id -> themes; an original takes its retelling's."""
     by_id = {e["id"]: e for e in index["stories"]}
-    order = [k for k, _ in KINDS]
+    known = set(THEME_ORDER)
     table = {}
-    for kind, ids in KIND_STORIES.items():
+
+    def add(sid, theme, where):
+        e = by_id.get(sid)
+        if not e or e.get("simplifiedId"):
+            raise SystemExit(f"{where}: {sid} is not a listed story")
+        if theme not in known:
+            raise SystemExit(f"{where}: unknown theme {theme!r} for {sid}")
+        table.setdefault(sid, set()).add(theme)
+
+    for theme, ids in HAND_THEMES.items():
         for sid in ids.split():
-            e = by_id.get(sid)
-            if not e or e["collectionId"] in TALE_COLLECTIONS or e.get("simplifiedId"):
-                raise SystemExit(f"KIND_STORIES[{kind!r}]: {sid} is not a listed myth")
-            table.setdefault(sid, set()).add(kind)
+            add(sid, theme, f"HAND_THEMES[{theme!r}]")
+    for sid, themes in STORY_THEMES.items():
+        for theme in themes.split():
+            add(sid, theme, f"STORY_THEMES[{sid!r}]")
+    untyped = [e["id"] for e in index["stories"] if e["collectionId"] not in TALE_COLLECTIONS
+               and not e.get("simplifiedId") and e["id"] not in table]
+    if untyped:
+        raise SystemExit(f"Myths with no hand-assigned kind of story: {untyped}")
     for e in index["stories"]:
         if e.get("simplifiedId") and e["simplifiedId"] in table:
             table[e["id"]] = table[e["simplifiedId"]]
-    return {sid: sorted(ks, key=order.index) for sid, ks in table.items()}
+    return table
 
 
-def published_themes(found, scores, kinds):
-    themes = set(found)
-    if "land-of-the-dead" in kinds:
+def published_themes(story, entry, found, scores, hand):
+    """Rules and OVERRIDES, except for HAND_ONLY (and tricksters on the mythology shelf)."""
+    myth = entry["collectionId"] not in TALE_COLLECTIONS or entry.get("simplifiedId")
+    ruled = HAND_ONLY | ({"tricksters"} if myth else set())
+    themes = (set(found) - ruled) | hand
+    if story.get("livingTradition"):
+        themes.add("legends")
+    if "land-of-the-dead" in themes:
         themes.discard("gentle")
-    if not themes:  # every story gets at least one theme: its strongest signal
-        themes.add(max(scores, key=scores.get))
-    order = [t for t, _ in THEMES]
-    return sorted(themes, key=order.index)
+    if not themes:  # every story gets at least one theme: its strongest rule-based signal
+        themes.add(max((t for t in scores if t not in ruled), key=scores.get))
+    return sorted(themes, key=THEME_ORDER.index)
 
 
 def main():
     index = json.loads((ROOT / "index.json").read_text())
-    kinds = kind_table(index)
+    hand = hand_table(index)
     stories = {}
     for entry in index["stories"]:
         story = json.loads((ROOT / "stories" / f"{entry['id']}.json").read_text())
         found, scores = themes_of(story)
-        own = kinds.get(entry["id"], [])
-        stories[entry["id"]] = {
-            "cultures": [culture_of(story)],
-            "themes": published_themes(found, scores, own),
-            "kinds": own,
-        }
+        themes = published_themes(story, entry, found, scores, hand.get(entry["id"], set()))
+        stories[entry["id"]] = {"cultures": [culture_of(story)], "themes": themes}
     missing = [c for c, _ in CULTURES if c not in REGION_OF]
     stray = set(REGION_OF) - {c for c, _ in CULTURES}
     if missing or stray:
@@ -1845,8 +2175,8 @@ def main():
         "schemaVersion": 1,
         "regions": [{"id": i, "label": l} for i, l, _ in REGIONS],
         "cultures": [{"id": i, "label": l, "region": REGION_OF[i]} for i, l in CULTURES],
-        "themes": [{"id": i, "label": l} for i, l in THEMES],
-        "kinds": [{"id": i, "label": l} for i, l in KINDS],
+        "themeGroups": [{"id": i, "label": l} for i, l in THEME_GROUPS],
+        "themes": [{"id": i, "label": l, "group": g} for i, l, g in THEMES],
         "mythCollections": [c["id"] for c in index["collections"] if c["id"] not in TALE_COLLECTIONS],
         "stories": stories,
     }
@@ -1856,8 +2186,8 @@ def main():
         '"schemaVersion": 1,',
         f'"regions": {json.dumps(out["regions"], ensure_ascii=False)},',
         f'"cultures": {json.dumps(out["cultures"], ensure_ascii=False)},',
+        f'"themeGroups": {json.dumps(out["themeGroups"], ensure_ascii=False)},',
         f'"themes": {json.dumps(out["themes"], ensure_ascii=False)},',
-        f'"kinds": {json.dumps(out["kinds"], ensure_ascii=False)},',
         f'"mythCollections": {json.dumps(out["mythCollections"])},',
         '"stories": {',
         ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in stories.items()),

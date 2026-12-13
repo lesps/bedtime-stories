@@ -144,9 +144,9 @@ Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, E
 **Live:** https://lesps.github.io/bedtime-stories/
 
 - Browse by collection, culture (Japanese, Norwegian, French…, grouped into 15 regions such as
-  East Asia or Pacific and Australia), theme (animals, tricksters, gentle & cosy…) or, for the
-  myths, kind of story (how the world began, tricksters, journeys to the land of the dead, love
-  stories…); each region has a page with a section per people, myths first; search titles and tags;
+  East Asia or Pacific and Australia) or theme: kinds of story (how the world began, why things
+  are as they are, tricksters, journeys to the land of the dead, love stories…) and what they're
+  about (animals, magic, gentle & cosy…); each region has a page with a section per people, myths first; search titles and tags;
   filter by length with a two-handled slider (in the library and on every collection, tag and
   region page).
 - Serif reader with light / sepia / dark themes (Auto follows your phone), 5 text sizes, relaxed
@@ -162,8 +162,8 @@ Polish and Czech, Serbian, Romanian and Albanian, Hungarian, Caucasus, Basque, E
   the top, or (in a story) close the book.
 - Favorites, reading positions and read history — stored only on your device.
   Swipe a story left to mark it unread (or read).
-- **Surprise me**: one story or "Give me 3", filtered by length range, collection, culture and
-  theme (include or leave out — "no monsters tonight"), unread or favorites, with one-tap presets
+- **Surprise me**: one story or "Give me 3", filtered by length range, collection, culture,
+  kind of story and theme (include or leave out — "no monsters tonight"), unread or favorites, with one-tap presets
   (Quick & gentle, Something new, Old favorite). Avoids your last 10 picks and other translations
   of them.
 - Works on phones, tablets and desktops: a bottom tab bar on small screens, a sidebar with wider,

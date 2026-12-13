@@ -137,7 +137,7 @@ tools/readability.py      Flesch-Kincaid grade, words per sentence, reading band
 tools/compendium_io.py    shared helpers: write story files, upsert a collection in index.json, and
                           give a story in another book a new version's workId (link_work)
 tools/tag_stories.py      culture, region, theme and kind-of-story tags → public/compendium/tags.json
-                          (rules + OVERRIDES; REGIONS; KIND_STORIES)
+                          (rules + OVERRIDES; REGIONS; HAND_THEMES and STORY_THEMES)
 tools/lighthouse.mjs      scripted Lighthouse check (median of 3 runs per page)
 tools/image-sizes.mjs     reads JPEG/WebP dimensions into src/data/imageSizes.json
 src/data/                 types.ts, schema.ts (zod), client.ts (loadIndex/loadTags/loadStory, DataError),
@@ -241,12 +241,13 @@ ship ahead of the code: `readingLevel` (index + story), `{ fkGrade, avgSentenceW
 band one of `early`, `middle` or `advanced` (rules in `tools/readability.py`), set on the myth
 collections; and, on story files, `adaptation` and `adaptedBy`.
 
-`tags.json`: `{ schemaVersion: 1, regions: {id,label}[], cultures: {id,label,region}[], themes:
-{id,label}[], kinds: {id,label}[], mythCollections: string[], stories: { [id]: { cultures, themes,
-kinds } } }`. Every story has ≥1 culture and theme; every defined tag is used; every culture names
-one of the 15 regions and every region is used; only myths (and originals elsewhere of a myth
-retelling, like Lang's Perseus) have kinds, and an original has its retelling's; a
-`land-of-the-dead` story is never `gentle` (integrity tests). Regions come from `REGIONS` in `tag_stories.py`
+`tags.json`: `{ schemaVersion: 1, regions: {id,label}[], cultures: {id,label,region}[],
+themeGroups: {id,label}[], themes: {id,label,group}[], mythCollections: string[], stories: { [id]:
+{ cultures, themes } } }`. Every story has ≥1 culture and theme; every defined tag is used; every
+culture names one of the 15 regions and every region is used; every theme is in a known group,
+`kinds` first; every listed myth has at least one kind of story; an original has its retelling's
+hand-assigned themes; every story with a `livingTradition` is `legends`; a `land-of-the-dead`
+story is never `gentle` (integrity tests). Regions come from `REGIONS` in `tag_stories.py`
 (Greece and Rome; Britain, Ireland and Brittany; … Pacific and Australia). `mythCollections` is
 every collection but the twelve fairy-tale and fable books in `TALE_COLLECTIONS` (Aesop, Grimm,
 Andersen, Lang, Jacobs's English, Kipling, Potter, Hunt, Ozaki, James, Busch).
@@ -263,12 +264,22 @@ and `myths-melanesian-micronesian`, and in
 Spence's, Alexander's and Westervelt's books, as its own people (`efik`, `zulu`, `african-american`, `cherokee`, `kiche`, `mexica`, `maori`, `samoan` and so on;
 Popocatépetl, a modern legend, is `mexican`); the Arthurian legends
 are their own culture, `arthurian`)
-and 16 themes. 8 kinds of story, for the mythology shelf: How the world began (creation and floods),
-Sun, moon and stars, Fire, food and gifts, Tricksters, Heroes and monsters, Journeys to the land of
-the dead, Founders and first kings, Love stories. They replace the old "How things came to be" and
-"Gods & heroes" themes, and are assigned by hand in `KIND_STORIES` (kind → listed myths; a myth may
-have several or none, about a third have none): vocabulary rules were too noisy for them. A new
-myth gets a kind only by being added there. Regenerate with `python3 tools/tag_stories.py` after any data change.
+and 25 themes in one list, in two groups (`THEME_GROUPS`). **Kinds of story** (17, shown in their
+defined order): How the world began, Why things are as they are, Sun, moon and stars, Fire, food
+and gifts, Heroes and great deeds, Tricksters & clever escapes, Journeys & quests, Journeys to the
+land of the dead, Transformations, Founders and first kings, Love stories, Faith & sacred stories,
+Fables with a moral, Wishes & bargains, Kindness rewarded, Greed & pride punished, Fools & silly
+folk. **What they're about** (8, by size): Animals, Kings, queens & castles, Magic & enchantment,
+Giants, witches & monsters, Brothers, sisters & family, Youngest & underdogs, Ghosts & spirits,
+Gentle & cosy. The kinds vocabulary can't judge (`HAND_ONLY`: creation, why, sky, gifts, heroes,
+land-of-the-dead, transformations, founders, love, legends) come only from the hand tables
+`HAND_THEMES` (theme → stories) and `STORY_THEMES` (story → themes); `legends` is also every story
+with a `livingTradition`; `tricksters` is by hand on the mythology shelf and by rule elsewhere. The
+hand tables may add any other theme. Every listed myth must be in a hand table (the script stops
+otherwise), so a new myth gets its kind of story there. Tales get the hand-only kinds only where
+listed: Kipling's Just So Stories and a few Grimm why-stories are "Why things are as they are",
+Grimm's legends and pious tales, two of Andersen's and two of James's are "Faith & sacred
+stories"; there are no tale love stories, heroes or transformations yet. Regenerate with `python3 tools/tag_stories.py` after any data change.
 
 ## Behaviour rules
 
@@ -379,11 +390,14 @@ fine)`.
   rules (Aesop → fables, Potter → animals) and hand `OVERRIDES` in the script; a theme an override
   removes is never the fallback for a story left with none. `gentle` = no monsters/ghosts, not
   mature, few violent words, and not a journey to the land of the dead. It's an editorial first
-  pass: fix a wrong tag by adding to `OVERRIDES` (or `KIND_STORIES`), never by editing `tags.json`.
-  The library has a "Browse by Collections / Cultures / Themes / Kinds of story" switch (`?by=`;
-  themes by size, kinds in their defined order), tag pages at `#/tags/:kind/:id` (`cultures`,
-  `themes`, `kinds`), tag chips in the reader (cultures, kinds, themes), and search matches tag
-  labels. Counts respect visibility. Surprise me filters on cultures and themes only, not kinds.
+  pass: fix a wrong tag by adding to `OVERRIDES` (or `HAND_THEMES` / `STORY_THEMES` for a
+  hand-only theme), never by editing `tags.json`. The library has a "Browse by Collections /
+  Cultures / Themes" switch (`?by=`); the Themes view has a section per theme group, kinds of
+  story first in their defined order, the rest by size. Tag pages are at `#/tags/:kind/:id`
+  (`cultures`, `themes`); the old `#/tags/kinds/:id` and `?by=kinds` links redirect to the themes
+  (`heroes-monsters` → `heroes`). The reader shows culture and theme chips, and search matches tag
+  labels. Counts respect visibility. Surprise me has a chip group per theme group, both filtering
+  `picker.themes`.
 - **Regions** (`domain/regions.ts`, `components/TagCards.tsx`, `pages/RegionPage.tsx`): the
   Cultures view groups its cards under region headings, in `REGIONS` order, cultures by listed-story
   count; a region or culture with no listed stories is left out. Each heading links to the region

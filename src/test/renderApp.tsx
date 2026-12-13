@@ -93,13 +93,16 @@ export const fixtureTags: Tags = {
     { id: 'german', label: 'German', region: 'western-central-europe' },
     { id: 'english', label: 'English', region: 'britain-ireland' },
   ],
-  themes: [
-    { id: 'animals', label: 'Animals' },
-    { id: 'fables', label: 'Fables with a moral' },
-    { id: 'royalty', label: 'Kings, queens & castles' },
-    { id: 'gentle', label: 'Gentle & cosy' },
+  themeGroups: [
+    { id: 'kinds', label: 'Kinds of story' },
+    { id: 'about', label: 'What they’re about' },
   ],
-  kinds: [],
+  themes: [
+    { id: 'fables', label: 'Fables with a moral', group: 'kinds' },
+    { id: 'animals', label: 'Animals', group: 'about' },
+    { id: 'royalty', label: 'Kings, queens & castles', group: 'about' },
+    { id: 'gentle', label: 'Gentle & cosy', group: 'about' },
+  ],
   mythCollections: [],
   stories: Object.fromEntries(
     fixtureStories.map((e) => [
@@ -109,7 +112,6 @@ export const fixtureTags: Tags = {
         themes: e.id.startsWith('aesop')
           ? ['animals', 'fables', ...(e.id === 'aesop--the-heron' ? ['gentle'] : [])]
           : ['royalty'],
-        kinds: [],
       },
     ]),
   ),

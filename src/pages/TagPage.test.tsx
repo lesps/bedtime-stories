@@ -42,8 +42,8 @@ describe('TagPage', () => {
     expect(await screen.findByText(/Culture/)).toBeInTheDocument();
   });
 
-  it('lists the listed stories of a kind of story, linking back to the kinds', async () => {
-    renderApp('/tags/kinds/love', createStore(localStorage), {}, versionsData);
+  it('lists the listed stories of a kind of story, linking back to the themes', async () => {
+    renderApp('/tags/themes/love', createStore(localStorage), {}, versionsData);
     expect(await screen.findByRole('heading', { level: 1, name: 'Love stories' })).toBeVisible();
     // The mature original is hidden; its retelling is listed.
     expect(
@@ -51,10 +51,14 @@ describe('TagPage', () => {
         .getAllByRole('listitem')
         .map((li) => li.querySelector('.story-title')?.textContent),
     ).toEqual(['Deirdre and the Sons of Usna', 'Oisin in Tir na nOg']);
-    expect(screen.getByRole('link', { name: '‹ Kinds of story' })).toHaveAttribute(
-      'href',
-      '/?by=kinds',
-    );
+    expect(screen.getByRole('link', { name: '‹ Themes' })).toHaveAttribute('href', '/?by=themes');
+  });
+
+  it('sends old kind-of-story links to the theme that replaced them', async () => {
+    renderApp('/tags/kinds/heroes-monsters', createStore(localStorage), {}, versionsData);
+    expect(
+      await screen.findByRole('heading', { level: 1, name: 'Heroes and great deeds' }),
+    ).toBeVisible();
   });
 
   it('shows not found for an unknown tag or kind', async () => {

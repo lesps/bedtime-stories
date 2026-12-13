@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Fragment, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { usePrefersReducedMotion } from '../app/theme';
 import { useHiddenVersions, useListedStories, useVisibleStories } from '../app/useVisibleStories';
@@ -156,13 +156,17 @@ export function SurprisePage() {
           value={picker.cultures}
           onChange={(cultures) => setPicker({ cultures })}
         />
-        <h2 className="filter-h">Themes</h2>
-        <TagFilterChips
-          label="Themes"
-          defs={tags.themes}
-          value={picker.themes}
-          onChange={(themes) => setPicker({ themes })}
-        />
+        {tags.themeGroups.map((group) => (
+          <Fragment key={group.id}>
+            <h2 className="filter-h">{group.label}</h2>
+            <TagFilterChips
+              label={group.label}
+              defs={tags.themes.filter((t) => t.group === group.id)}
+              value={picker.themes}
+              onChange={(themes) => setPicker({ themes })}
+            />
+          </Fragment>
+        ))}
         <div className="toggles">
           <label className="toggle">
             <input

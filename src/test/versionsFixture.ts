@@ -67,12 +67,12 @@ const index = makeIndex(stories, [
   collection({ id: 'myths-irish', title: 'Irish Legends, Simply Told' }),
 ]);
 
-const KINDS: Record<string, string[]> = {
+const KINDS_OF_STORY: Record<string, string[]> = {
   'joyce--usna': ['love'],
   'myths-irish--usna': ['love'],
   'joyce--oisin': ['love'],
-  'hull--cuchulain': ['heroes-monsters'],
-  'myths-irish--cuchulain': ['heroes-monsters'],
+  'hull--cuchulain': ['heroes'],
+  'myths-irish--cuchulain': ['heroes'],
 };
 
 const tags: Tags = {
@@ -85,21 +85,23 @@ const tags: Tags = {
     { id: 'greek', label: 'Ancient Greek', region: 'greece-rome' },
     { id: 'irish', label: 'Irish', region: 'britain-ireland' },
   ],
-  themes: [
-    { id: 'animals', label: 'Animals' },
-    { id: 'family', label: 'Brothers, sisters & family' },
+  themeGroups: [
+    { id: 'kinds', label: 'Kinds of story' },
+    { id: 'about', label: 'What they’re about' },
   ],
-  kinds: [
-    { id: 'heroes-monsters', label: 'Heroes and monsters' },
-    { id: 'love', label: 'Love stories' },
+  themes: [
+    { id: 'heroes', label: 'Heroes and great deeds', group: 'kinds' },
+    { id: 'love', label: 'Love stories', group: 'kinds' },
+    { id: 'animals', label: 'Animals', group: 'about' },
+    { id: 'family', label: 'Brothers, sisters & family', group: 'about' },
   ],
   mythCollections: ['joyce', 'hull', 'myths-irish'],
   stories: Object.fromEntries(
     stories.map((s) => [
       s.id,
       s.id.startsWith('aesop')
-        ? { cultures: ['greek'], themes: ['animals'], kinds: [] }
-        : { cultures: ['irish'], themes: ['family'], kinds: KINDS[s.id] ?? [] },
+        ? { cultures: ['greek'], themes: ['animals'] }
+        : { cultures: ['irish'], themes: [...(KINDS_OF_STORY[s.id] ?? []), 'family'] },
     ]),
   ),
 };
