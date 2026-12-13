@@ -37,6 +37,14 @@ versioning: [SemVer](https://semver.org/).
 
 ### Changed
 
+- Responsive pass at six sizes, from a 320px phone to a 1920px desktop, with standards written
+  down in the README and checked by `e2e/responsive.spec.ts`: on phones a story's tags are one
+  row that scrolls sideways instead of three or four rows above the story; Browse by is a one-row
+  switch even at 320px; on landscape and short screens an opening illustration is capped at 52vh
+  (was 70vh), so the story starts on the first screen of a laptop; wide desktops (90rem+) get a
+  76rem page with four card columns and three story-row columns; the search box's clear button
+  is drawn in the theme's colours; "About & credits" has a 44px tap target; the search
+  placeholder ("Title, culture or theme") fits a 320px phone.
 - One browse taxonomy: the kinds of story joined the themes. `tags.json` drops `kinds` and gains
   `themeGroups`; each theme names its group, "Kinds of story" (17) or "What they're about" (8).
   The library's Browse by is Collections / Cultures / Themes, the Themes view has a section per
@@ -79,6 +87,7 @@ versioning: [SemVer](https://semver.org/).
 
 ### Fixed
 
+- Settings checkboxes were squeezed to 13–18px wide when their label wrapped on a phone.
 - "Make all stories available offline" lost stories once there were more than 1000: the download
   fetches through the service worker, whose `stories` cache was capped at 1000 entries, so the
   oldest were evicted (Grimm's Iron Hans, at 1210 stories, in the e2e test). Both caps are now 5000,

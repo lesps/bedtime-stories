@@ -204,6 +204,24 @@ main {
   font-size: 0.95rem;
   cursor: pointer;
 }
+/* A switch of a few equal options (Browse by): one row, equal widths, even on a 320px phone. */
+.chips.segmented {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  max-width: 28rem;
+}
+.chips.segmented .chip {
+  min-height: 44px;
+  padding-inline: 0.5rem;
+  white-space: nowrap;
+}
+@media (max-width: 22rem) {
+  .chips.segmented .chip {
+    padding-inline: 0.25rem;
+    font-size: 0.9rem;
+  }
+}
 .chip[aria-pressed='true'],
 .chip[aria-checked='true'] {
   background: var(--accent);
@@ -215,6 +233,13 @@ main {
   align-items: center;
   gap: 0.6rem;
   min-height: 44px;
+}
+/* A long label wraps; the box keeps its size instead of being squeezed by the text. */
+.toggle input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
 }
 .toggle input {
   width: 1.25rem;
@@ -270,6 +295,18 @@ main {
   color: var(--text);
   font: inherit;
   font-size: 1rem;
+}
+/* The browser's own clear button is blue and tiny; draw it in the palette at a usable size. */
+.search::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-left: 0.5rem;
+  cursor: pointer;
+  background: var(--muted);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 6l12 12M18 6L6 18' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E")
+    center / contain no-repeat;
 }
 .collections {
   list-style: none;
@@ -376,6 +413,11 @@ main {
 .footer-links {
   margin-top: 2rem;
   text-align: center;
+}
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 .credits {
   padding-left: 1.2rem;
@@ -566,7 +608,17 @@ figure img {
 /* Known size: cap the height at 70vh with a width the browser can lay out before the image
    arrives (a max-height alone would leave the box unsized and shift the text). */
 figure img[style] {
-  width: min(100%, var(--w), calc(70vh * var(--ar)));
+  width: min(100%, var(--w), calc(var(--img-cap) * var(--ar)));
+}
+:root {
+  --img-cap: 70vh;
+}
+/* On a landscape or short screen 70vh leaves the opening illustration filling the first screen
+   and the story below it; a smaller cap brings the first lines closer. */
+@media (orientation: landscape), (max-height: 44rem) {
+  :root {
+    --img-cap: 52vh;
+  }
 }
 :root[data-theme='dark'] figure img {
   filter: brightness(0.88);
@@ -942,6 +994,24 @@ figure img[style] {
 .tag-chip[data-kind='cultures'] {
   border-color: var(--accent);
   color: var(--accent);
+}
+/* On a phone a story's tags would stack three or four rows deep above its first line: keep them
+   to one row that scrolls sideways, fading out at the edge. */
+@media (max-width: 40rem) {
+  .tag-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+    mask-image: linear-gradient(to right, #000 calc(100% - 1.5rem), transparent);
+  }
+  .tag-chips::-webkit-scrollbar {
+    display: none;
+  }
+  .tag-chip {
+    white-space: nowrap;
+  }
 }
 
 /* Reading shelf */
@@ -1323,5 +1393,16 @@ mark.hl:focus-visible {
     margin: 0;
     border-radius: 0;
     border-left: 1px solid var(--border);
+  }
+}
+
+/* Wide desktops: use the room for another column instead of a narrow strip in the middle. The
+   reader keeps its 65ch measure. */
+@media (min-width: 90rem) {
+  .page {
+    max-width: 76rem;
+  }
+  .story-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

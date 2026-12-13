@@ -70,7 +70,7 @@ export function LibraryPage() {
         <input
           type="search"
           className="search"
-          placeholder="Search titles, cultures, themes"
+          placeholder="Title, culture or theme"
           aria-label="Search titles"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
@@ -88,7 +88,7 @@ export function LibraryPage() {
       ) : (
         <section aria-labelledby="browse-h">
           <h2 id="browse-h">Browse by</h2>
-          <div className="chips" role="radiogroup" aria-label="Browse by">
+          <div className="chips segmented" role="radiogroup" aria-label="Browse by">
             {BROWSE.map((b) => (
               <button
                 key={b.id}
