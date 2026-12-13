@@ -185,6 +185,25 @@ describe('compendium integrity', () => {
     }
   });
 
+  it('gives a tradition note only to a story sacred to a living tradition, the same on both versions', () => {
+    const read = (id: string) =>
+      JSON.parse(readFileSync(join(root, 'stories', `${id}.json`), 'utf8')) as {
+        livingTradition?: string;
+        traditionNote?: { text: string; url: string };
+        adaptedFrom?: string;
+      };
+    const noted = index.stories.filter((entry) => read(entry.id).traditionNote);
+    expect(noted.length).toBeGreaterThan(0);
+    for (const entry of noted) {
+      const story = read(entry.id);
+      expect(story.livingTradition, entry.id).toBeTruthy();
+      expect(story.traditionNote?.url, entry.id).toMatch(/^https:\/\//);
+      if (story.adaptedFrom) {
+        expect(read(story.adaptedFrom).traditionNote, entry.id).toEqual(story.traditionNote);
+      }
+    }
+  });
+
   it('never tags a story sacred to a living tradition with magic or ghosts', () => {
     const sacred = index.stories.filter((entry) => {
       const story = JSON.parse(readFileSync(join(root, 'stories', `${entry.id}.json`), 'utf8')) as {

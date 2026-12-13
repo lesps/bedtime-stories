@@ -5,8 +5,10 @@
     python3 tools/extract_australian.py src
 
 Parker heard these from the Noongahburrah, a Yuwaalaraay-speaking people on the Narran River in
-north-west New South Wales, and names them on her title page. Four of her thirty-one tales: Dinewan
-the emu and Goomblegubbon the bustard, the fire makers, Bahloo the moon, and Mayrah the spring wind.
+north-west New South Wales, and names them on her title page. Six of her thirty-one tales: Dinewan
+the emu and Goomblegubbon the bustard, the fire makers, Bahloo the moon, Mayrah the spring wind, the
+galah and Oolah the lizard, and Goolahwilleel the topknot pigeons. Her second book, More Australian
+Legendary Tales (1898), has no copy to work from in the mirrors this repository uses.
 Left out: the Seven Sisters (parts of it are restricted, as the expansion plan notes), and tales in
 which a man takes a wife by force or eats people (the rainbow, the turtle, the morning star).
 """
@@ -42,6 +44,13 @@ STORIES = [
      "Parker calls the people \"black fellows\", as settlers did then.",
      "At the beginning of winter, the iguanas hide", "to be blown away again by\nMayrah the loved of all, and "
      "the bringer of plenty."),
+    ("The Galah, and Oolah the Lizard", "yuwaalaraay-galah-oolah", NOTE + "The galah is a pink and grey cockatoo, "
+     "and Oolah a small prickly lizard. A bubberah is a boomerang that comes back to the thrower, and the "
+     "bindeah is a prickly bush.",
+     "Oolah the lizard was tired of lying in the sun", "covered with\nspikes like bindeah prickles."),
+    ("Goolahwilleel the Topknot Pigeons", "yuwaalaraay-topknot-pigeons", NOTE + "Goolahwilleel is the topknot "
+     "pigeon, a crested pigeon that flies in flocks; wattle-gum is the sticky sap of the wattle tree.",
+     "Young Goolahwilleeel used to go out hunting every day.", "in search of food."),
 ]
 
 
@@ -52,7 +61,8 @@ def main(src):
     for title, wid, note, start, end in STORIES:
         blocks = run(paras, start.replace("\n", " "), end.replace("\n", " "))
         for b in blocks:
-            b["text"] = b["text"].replace("Diriewan", "Dinewan").replace("Babloo", "Bahloo")
+            b["text"] = (b["text"].replace("Diriewan", "Dinewan").replace("Babloo", "Bahloo")
+                         .replace("Goolahwilleeel", "Goolahwilleel"))
         stories.append(make_story(PARKER, len(stories) + 1, title, blocks, work_id=wid, note=note, living=LIVING))
     index = load_index()
     upsert_collection(index, PARKER, stories)

@@ -162,6 +162,14 @@ function ReaderPage({ storyId }: { storyId: string }) {
               This story is sacred to {load.story.livingTradition} today.
             </p>
           )}
+          {load.status === 'ready' && load.story.traditionNote && (
+            <p className="tradition-note">
+              {load.story.traditionNote.text}{' '}
+              <a href={load.story.traditionNote.url} rel="noopener noreferrer" target="_blank">
+                Read more
+              </a>
+            </p>
+          )}
           {otherVersion && (
             <p className="version-link">
               <Link to={`/s/${otherVersion.entry.id}`}>

@@ -20,7 +20,7 @@ original: its front matter gives `basedOn` (what it was retold from) and `workId
 `adaptedFrom`, and its end note says there is no original in the app to compare it with. It may
 also set `livingTradition`, for a story sacred to people today.
 
-The story inherits `workId` (and `livingTradition`, where set) from its original, gets `adaptation`, `adaptedBy`, `adaptedFrom`
+The story inherits `workId` (and `livingTradition` and `traditionNote`, where set) from its original, gets `adaptation`, `adaptedBy`, `adaptedFrom`
 and `readingLevel`, and ends with a note naming the original (and, if the original is hidden by default, the setting
 that shows it). The original gets
 `simplifiedId` pointing back, and so does every story in `alsoSimplifies` (which must share the
@@ -708,6 +708,8 @@ def main():
             story["source"] = orig["source"]
         if "livingTradition" in orig:
             story["livingTradition"] = orig["livingTradition"]
+        if "traditionNote" in orig:
+            story["traditionNote"] = orig["traditionNote"]
         by_collection[cid].append(finish(story))
         originals[orig["id"]] = sid
         for other in filter(None, (x.strip() for x in meta.get("alsoSimplifies", "").split(","))):

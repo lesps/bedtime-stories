@@ -57,6 +57,8 @@ export type Story = Omit<IndexEntry, 'hasImages'> & {
   originalTitle?: string;
   /** Who holds this story sacred today, e.g. "Jews and Christians"; the reader says so. */
   livingTradition?: string;
+  /** Context on how the text came to be written down, with a page to read more. */
+  traditionNote?: { text: string; url: string };
 };
 
 export type TagKind = 'cultures' | 'themes' | 'kinds';

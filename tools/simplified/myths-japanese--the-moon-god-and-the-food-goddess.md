@@ -2,7 +2,7 @@
 title: The Moon God and the Food Goddess
 basedOn: the Nihon Shoki, the Chronicles of Japan (720), Book 1, as one of its "other writings" tells it
 workId: ja-tsukuyomi-ukemochi
-order: 1
+order: 3
 livingTradition: followers of Shinto
 namesNote: Izanagi is the father of the gods, who made the islands of Japan. Amaterasu is the goddess of the sun, Tsukuyomi the god of the moon, and Susanoo the god of the sea and storms. Ukemochi is the goddess of food. The Kojiki tells a story like this one, about Susanoo and a food goddess called Ōgetsu-hime.
 ---

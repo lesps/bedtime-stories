@@ -1,0 +1,120 @@
+{
+ "id": "ellis-yoruba--tortoise-rides-the-elephant-to-town",
+ "collectionId": "ellis-yoruba",
+ "order": 2,
+ "title": "Tortoise Rides the Elephant to Town",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "One of the alo, or folk tales, that Ellis heard among the Yoruba of what is now south-west Nigeria. Tortoise, Awon, is the great trickster of Yoruba stories, and \"the bald-headed elf\" is one of his nicknames. \"Broken-back\", another, is for the notches on his shell. He calls the elephant \"my father\" to flatter him."
+  },
+  {
+   "type": "p",
+   "text": "My alo is about Tortoise and the elephant."
+  },
+  {
+   "type": "p",
+   "text": "The bald-headed elf one day told the other animals that he would ride the elephant, but all the animals said: \"No, you can't ride the elephant.\""
+  },
+  {
+   "type": "p",
+   "text": "The bald-headed elf said: \"Well, I will make a wager that I will ride the elephant into town.\" And the other animals agreed to the wager."
+  },
+  {
+   "type": "p",
+   "text": "Tortoise went into the forest and met the elephant. He said to him: \"My father, all the animals say you are too stout and big to come to town.\""
+  },
+  {
+   "type": "p",
+   "text": "The elephant was vexed. He said: \"The animals are fools. If I do not come to town it is because I prefer the forest. Besides, I do not know the way to town.\""
+  },
+  {
+   "type": "p",
+   "text": "\"Oh!\" said the bald-headed elf, \"then come with me. I will show you the way to the town, and you can put all the animals to shame.\""
+  },
+  {
+   "type": "p",
+   "text": "So the elephant followed him."
+  },
+  {
+   "type": "p",
+   "text": "When they were near the town the bald-headed elf said: \"My father, I am tired. Will you kindly allow me to get on your back.\""
+  },
+  {
+   "type": "p",
+   "text": "\"All right,\" said the elephant. He knelt down, and Tortoise climbed up on his back. Then they went on along the road."
+  },
+  {
+   "type": "p",
+   "text": "The bald-headed elf said: \"My father, when I scratch your back you must run, and when I knock my head against your back you must run faster; then you will make a fine display in the town.\" The elephant said: \"Very well.\""
+  },
+  {
+   "type": "p",
+   "text": "When they came near the town, the bald-headed elf scratched the elephant's back, and he began to run. He knocked his back with his head, and the elephant ran faster."
+  },
+  {
+   "type": "p",
+   "text": "The animals, when they saw this, were frightened. They went into their houses, but they looked out of their windows. And Tortoise called out to them: \"Did I not say I would ride my father's slave to town?\""
+  },
+  {
+   "type": "p",
+   "text": "\"What do you mean by 'your father's slave'?\" said the elephant, growing angry."
+  },
+  {
+   "type": "p",
+   "text": "\"I am only praising you,\" said Tortoise."
+  },
+  {
+   "type": "p",
+   "text": "But the elephant saw the other animals laughing, and grew more angry. \"I will throw you down on the hard stones here, and break you to pieces,\" he cried."
+  },
+  {
+   "type": "p",
+   "text": "\"Yes, yes, that is right,\" said the bald-headed elf."
+  },
+  {
+   "type": "p",
+   "text": "\"Throw me down here. That will be all right. Then I shall not die; then I shall not be hurt. If you really want to kill me, you ought to carry me to a swamp. There I shall die at once, for the mud and water will drown me.\""
+  },
+  {
+   "type": "p",
+   "text": "The elephant believed the bald-headed elf. He ran to the swamp, and threw Tortoise into the mud."
+  },
+  {
+   "type": "p",
+   "text": "Then he stretched out his foot to kick him, but the bald-headed elf dived in the mire, and came up in another place."
+  },
+  {
+   "type": "p",
+   "text": "The other animals were there, looking on, and Tortoise called out to them, \"Did I not say I would ride my father's slave to town?\""
+  },
+  {
+   "type": "p",
+   "text": "When the elephant found that he could not catch the bald-headed elf, he ran away at full speed back to the forest."
+  },
+  {
+   "type": "p",
+   "text": "When he reached there he said to the other elephants, \"Do you know what that broken-back has done to me?\" And he told them the story."
+  },
+  {
+   "type": "p",
+   "text": "The other elephants said, \"You were a fool to carry that broken-back to town.\""
+  },
+  {
+   "type": "p",
+   "text": "Since then the elephant has not come to town any more."
+  }
+ ],
+ "workId": "yoruba-tortoise-elephant",
+ "wordCount": 611,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 3.5,
+  "avgSentenceWords": 12.3,
+  "band": "early"
+ }
+}

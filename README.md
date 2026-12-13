@@ -1,6 +1,6 @@
 # Storybook
 
-A calm, offline-capable reader for 1466 public-domain children's stories in 173 collections — Aesop
+A calm, offline-capable reader for 1482 public-domain children's stories in 175 collections — Aesop
 (with Milo Winter's illustrations), Grimm (Taylor's selection and Hunt's complete translation),
 Andersen, Beatrix Potter's 21 illustrated tales, Lang's Blue Fairy Book, Jacobs' English Fairy
 Tales, Kipling's Just So Stories, two collections of Japanese fairy tales (Ozaki; James with Warwick
@@ -87,8 +87,10 @@ Immortals from E. T. C. Werner's Myths and Legends of China (1922), and the herd
 maiden, Nezha and the Monkey King from Richard Wilhelm's The Chinese Fairy Book (1921); and, retold by
 Claude without a public-domain source, Fu Xi, Shennong, Cangjie, Yu and the flood, the carp at the
 Dragon Gate, Lady White Snake, Lady Meng Jiang, the Butterfly Lovers, the zodiac race and Nian.
-Japanese: Ōkuninushi's trials and Ninigi's descent from Basil Hall Chamberlain's Kojiki (1882), and,
-retold by Claude without a public-domain source, the moon god and the food goddess. Korean, retold by
+Japanese: Izanagi and Izanami, Amaterasu's rock-cave, Ōkuninushi's trials and Ninigi's descent from Basil
+Hall Chamberlain's Kojiki (1882), and,
+retold by Claude without a public-domain source, the moon god and the food goddess. Chukchi: Raven
+makes the world, from Waldemar Bogoras's Chukchee Mythology (1910). Korean, retold by
 Claude without a public-domain source: Princess Bari, the brother and sister who became the sun and
 the moon, and Heungbu and Nolbu; Vietnamese: the turtle who took back Lê Lợi's sword. Filipino: why the
 sky is high, the sun and the moon, why the ocean is salty, and the monkey and the turtle, from Dean S.
@@ -98,21 +100,21 @@ Folk-Lore of Farther India (1899); and, retold by Claude without a public-domain
 Maganda, the Bakunawa, Dewi Sri, Malin Kundang, Sang Kancil, the princess of Mount Ledang, Nyai Roro
 Kidul, Mekhala and Ramasoon, Khun Borom and Preah Thong. African and diaspora, each story named by
 its people: Efik and Ibibio tales from Elphinstone Dayrell (1910), a Hausa tale from Maalam Shaihua and
-R. S. Rattray (1913), Yoruba Shango from A. B. Ellis (1894), the Zulu chameleon from Henry Callaway
+R. S. Rattray (1913), Yoruba Shango and two tortoise tales from A. B. Ellis (1894), the Zulu chameleon from Henry Callaway
 (1868), the Xhosa Hlakanyana from George McCall Theal (1886), the |xam sun from Bleek and Lloyd (1911),
 Nama fables from W. H. I. Bleek (1864), Makeda and Solomon from the Kebra Nagast (Budge, 1922) and a
 Jamaican Anansi story from Walter Jekyll (1907); and, retold by Claude without a public-domain source,
-fourteen more African stories and Brer Rabbit, Bouki and Malice and Yemanjá. North American, each named
+sixteen more African stories (two of them Anansi tales) and Brer Rabbit, Bouki and Malice and Yemanjá. North American, each named
 by its people: Cherokee myths from James Mooney (1900), Dakota stories from Zitkala-Ša (1901) and the
 Eastmans (1909), Blackfoot from George Bird Grinnell (1892), Wabanaki Glooskap from Charles G. Leland
 (1884), Ojibwe from Henry Rowe Schoolcraft (1856), the Diné Twins from Washington Matthews (1897), Inuit
 Sedna from Franz Boas (1888), the Seneca sky woman from J. N. B. Hewitt (1903) and the Hopi origin from
-H. R. Voth (1905); and, retold by Claude without a public-domain source, the Peacemaker, Raven and the
+H. R. Voth (1905), and the Zuni emergence from Frank Hamilton Cushing (1896); and, retold by Claude without a public-domain source, the Peacemaker, Raven and the
 light, Coyote and fire, Thunderbird and Whale, Morning Star and Evening Star, and the seven sisters.
 Mesoamerican, Andean, Caribbean and South American, each named by its people: the K'iche' Maya Popol
 Vuh and the Mexica Quetzalcoatl, Huitzilopochtli and founding of Mexico from Lewis Spence (1913), with
 his Inca Manco Ccapac; the Taíno origins, the Mexica Fifth Sun and bones from the underworld, the Akawaio
-tree of all fruits and the Tupi Mani and Amazon from Hartley Burr Alexander (1920); Coniraya and the
+tree of all fruits, the Muisca Bochica and the Tupi Mani and Amazon from Hartley Burr Alexander (1920); Coniraya and the
 llama who warned of the flood from Ávila's Huarochirí narrative, and Viracocha from Sarmiento, both in
 Clements R. Markham's translations; and, retold by Claude without a public-domain source, Quetzalcoatl
 and the mountain of food, Popocatépetl and Iztaccíhuatl, Pachamama, how night came, the guaraná eyes,
@@ -123,7 +125,7 @@ Pele and the snow-goddess from W. D. Westervelt (1910, 1916) and the Menehunes f
 (1907); the Samoan creation in George Pratt's translation (1891) and Sina and the eel; Hotu Matu'a from
 William J. Thomson's Easter Island (1891); and, retold by Claude without a public-domain source, Tane
 and the first woman, Kupe and the octopus, Pania of the reef, Ta'aroa and the birdman race.
-Aboriginal Australian, Melanesian and Micronesian: four Yuwaalaraay (Euahlayi) tales from K. Langloh
+Aboriginal Australian, Melanesian and Micronesian: six Yuwaalaraay (Euahlayi) tales from K. Langloh
 Parker's Australian Legendary Tales (1896); and, retold by Claude without a public-domain source, the
 Gunai Tiddalik, Qat buying the night (Banks Islands), To Kabinana and To Karvuvu (Tolai), Ndengei
 (Fiji), Nareau (Kiribati) and Olofat (the Caroline Islands).
