@@ -197,6 +197,26 @@ npm run build && npm run test:e2e && npm run perf
 See `CLAUDE.md` for architecture, commands and conventions, and `SPEC.md` for the original spec
 and data schema.
 
+### Responsive standards
+
+The layout is checked at six sizes: small phone (320×568), large phone (430×932), tablet portrait
+(768×1024), tablet landscape (1024×768), laptop (1366×768) and wide desktop (1920×1080), in the
+light, sepia and dark themes. It's held to these, and `e2e/responsive.spec.ts` checks the ones
+marked ✓:
+
+- ✓ No sideways scrolling on any main view at any size.
+- The story column stays at 65ch or narrower (45–75 characters a line), at 19px by default.
+- Tap targets for controls are at least 44px tall (text links inside sentences are exempt).
+- ✓ A switch of a few options (Browse by) is one row, even at 320px.
+- ✓ On a phone, a story's tags are one row that scrolls sideways, so they don't push the story
+  down; on a tablet or wider they wrap.
+- ✓ On a landscape screen (and any screen under 44rem tall) an opening illustration is capped at
+  52vh, so the first lines of the story are on the first screen.
+- ✓ A checkbox keeps its size when its label wraps.
+- Wide desktops (90rem and up) use the room: the page widens to 76rem, with four columns of cards
+  and three of story rows, instead of a narrow strip in the middle.
+- Every control is drawn in the theme's palette, including the search box's clear button.
+
 ## Deployment
 
 `.github/workflows/deploy.yml` runs typecheck, lint, unit, e2e and Lighthouse on every push and PR,

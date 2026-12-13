@@ -168,7 +168,8 @@ src/test/                 setup, fixtures (incl. mulberry32), renderApp harness,
 e2e/                      a11y (axe, all themes), happy path, offline, touch swipe, length slider,
                           surprise (Give me 3), reading tab (+ reader bar), notes, nav (tab re-taps,
                           back keeps scroll), desktop (sidebar, hover actions, drawer, a11y),
-                          regions (a region page from the Cultures view)
+                          regions (a region page from the Cultures view), responsive (six
+                          viewports: overflow, one-row switches and tags, image cap, checkboxes)
 ```
 
 ## Data contract (summary)
@@ -342,7 +343,12 @@ progress, history, recentPicks, openStoryId, annotations, storyNotes }`. Progres
   layout (bottom tab bar, single column). At and above it, the tab bar is a left sidebar
   (`--sidebar`, 13rem, with a "Storybook" wordmark), pages widen to 60rem, story lists and
   Settings cards go two-up, collection/tag cards three-up, the highlight sheet is a centred
-  dialog and the Notes panel docks on the right. The reader stays at 65ch. Hover styles live
+  dialog and the Notes panel docks on the right. The reader stays at 65ch. At 90rem and up pages
+  widen to 76rem (four card columns, three story-row columns). Below 40rem a story's tag chips
+  are one sideways-scrolling row; Browse by is a `.chips.segmented` switch (equal columns, one
+  row at 320px). Opening illustrations are capped at `--img-cap`: 70vh, or 52vh in landscape or
+  under 44rem tall. The standards are in README ("Responsive standards") and
+  `e2e/responsive.spec.ts`. Hover styles live
   under `@media (hover: hover)`; mouse/trackpad specifics under `(hover: hover) and (pointer:
 fine)`.
 - **Dialogs** (`components/useDialog.ts`): the highlight sheet and Notes panel move focus inside
