@@ -12,7 +12,8 @@ maize and the first sunrise), Quetzalcoatl's
 departure from Tollan (after Sahagún), the founding of Mexico, Huitzilopochtli's birth and the
 coming of Manco Ccapac. Hartley Burr Alexander's Latin-American Mythology (1920): the Taíno origins,
 from Fray Ramón Pané; the Mexica Fifth Sun and the bones from the underworld, from Sahagún and
-Mendieta; the Akawaio tree of all fruits, from Brett; Mani, from Couto de Magalhães; and the Amazon's
+Mendieta; the Muisca's Bochica and the flood of Bogotá, from Simón and Piedrahíta; the Akawaio
+tree of all fruits, from Brett; Mani, from Couto de Magalhães; and the Amazon's
 sun and moon, from Barbosa Rodrigues. From sacred-texts.com (the mahabrain mirror), in Clements R.
 Markham's translations: Francisco de Ávila's narrative of Huarochirí (1608; Narratives of the Rites
 and Laws of the Yncas, 1873), for Coniraya and the llama who warned of the flood, and Pedro Sarmiento
@@ -126,6 +127,15 @@ ALEXANDER_STORIES = [
      "the dead, and Xolotl is the dog-headed god. The friar Gerónimo de Mendieta wrote this down in the 1590s.",
      [("A complete version of the same myth is given by Mendieta",
        "they were assigned as servants to the several gods.")], {}),
+    ("Bochica and the Flood of Bogotá", "muisca-bochica", "The Muisca, whom the Spanish called the Chibcha, "
+     "lived in the high valleys around Bogotá, in what is now Colombia. Alexander follows the friar Pedro Simón "
+     "(1620s) and the bishop Lucas Fernández de Piedrahíta (1688). Chiminizagagua, the Messenger of "
+     "Chiminigagua (the creator, the giver of light), is another name for Bochica; Chibchachum is the god who looked after the people of Bogotá, and Chuchaviva is the rainbow. The "
+     "Tequendama Falls are where the Bogotá River drops off the high plain. Alexander's comments between the "
+     "parts of the story are left out.",
+     [("Like the other civilized American nations the Chibcha preserved", "the victims of snake-bite"),
+      ("A curious episode follows the departure of the culture hero.", "changed his wife Chia into the Moon"),
+      ("Chibchachum, the tutelary of the natives of Bogotá", "\"one of the wonders of the world.\"")], {}),
     ("Sigu and the Tree of All Fruits", "akawaio-tree", "The Akawaio live in the forests of Guyana, Venezuela and "
      "Brazil, and Alexander quotes the missionary William Henry Brett, who heard this from them. The acouri is an "
      "agouti, a forest rodent; the arauta is the howler monkey. The Danaïdes, in Greek myth, were made to fill a "
@@ -192,7 +202,9 @@ def main(src):
     sarmiento = paragraphs(inca / "inca01.md")
     books = [
         (SPENCE, build(SPENCE, spence, SPENCE_STORIES, [(" (See Mictlan, pp. 95, 96.)", "")])),
-        (ALEXANDER, build(ALEXANDER, alexander, ALEXANDER_STORIES)),
+        # Two Bochica passages are cut where Alexander's own comment begins mid-sentence.
+        (ALEXANDER, build(ALEXANDER, alexander, ALEXANDER_STORIES, [("victims of snake-bite", "victims of snake-bite."),
+                                                                    ("Chia into the Moon", "Chia into the Moon.")])),
         # Markham's footnote numbers sit in the running text.
         (AVILA, build(AVILA, avila, AVILA_STORIES, [("filthy.\"1", "filthy.\""), ("alquenti,2", "alquenti,"),
                                                      ("Spanish),3", "Spanish),"), ("Urxayhuachac.4", "Urxayhuachac."),

@@ -1,0 +1,37 @@
+{
+ "id": "alexander-latin-american--bochica-and-the-flood-of-bogota",
+ "collectionId": "alexander-latin-american",
+ "order": 4,
+ "title": "Bochica and the Flood of Bogotá",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "The Muisca, whom the Spanish called the Chibcha, lived in the high valleys around Bogotá, in what is now Colombia. Alexander follows the friar Pedro Simón (1620s) and the bishop Lucas Fernández de Piedrahíta (1688). Chiminizagagua, the Messenger of Chiminigagua (the creator, the giver of light), is another name for Bochica; Chibchachum is the god who looked after the people of Bogotá, and Chuchaviva is the rainbow. The Tequendama Falls are where the Bogotá River drops off the high plain. Alexander's comments between the parts of the story are left out."
+  },
+  {
+   "type": "p",
+   "text": "Like the other civilized American nations the Chibcha preserved the tradition of a bearded old man, clothed in long robes who came from the east to instruct them in the arts of life and to raise them from primeval barbarism; and like other churchly writers Fray Pedro Simon regarded this as evidence of the preaching of the Gospel by an apostle. Nempterequeteva, or Nemquetheba, and Xue, or Zuhé, are two of the names of this culture hero, worshipped as the god Bochica. He taught the weaving of cotton, the cultivation of fruits, the building of houses, the adoration of the gods; and then he passed on his mysterious way, leaving as proof of his mission designs of crosses and serpents, and the custom of erecting crosses over the graves of the victims of snake-bite."
+  },
+  {
+   "type": "p",
+   "text": "A curious episode follows the departure of the culture hero. Among the people appeared a woman, beautiful and resplendent--\"or, better to say, a devil in her figure\"--who taught doctrines wholly opposed to the injunctions of Chiminizagagua. Dancing and carousal were the tenets of her evangel; and in displeasure at this, Chiminizagagua transformed the woman (variously known as Chie, Huytaca, or Xubchasgagua) into an owl, condemning her to walk the night. Humboldt says that Bochica changed his wife Chia into the Moon."
+  },
+  {
+   "type": "p",
+   "text": "Chibchachum, the tutelary of the natives of Bogotá, being offended by the people, who murmured against him and indeed openly offended, sent a flood to punish them, whereupon they, in their peril, appealed to Bochica, who appeared to them upon a rainbow, and, striking the mountains with his staff, opened a conduit for the waters. Chibchachum was punished, as Zeus punished the Titans, by being thrust beneath the earth to take the place of the lignum-vitae-trees which had hitherto upheld it, and his weary restlessness is the cause of earthquakes; while the rainbow, Chuchaviva, was thenceforth honoured as a deity, though not without fear; for Chibchachum, in revenge for his disgrace, announced that when it appeared, many would die. In the version of this tale given by Piedrahíta, Huytaca plays a part, for it is as a result of her artifices that the waters rise; but Bochica is again the deliverer, and the place opened for the issuance of the waters was shown at the cataract of Téquendama--\"one of the wonders of the world.\""
+  }
+ ],
+ "workId": "muisca-bochica",
+ "wordCount": 480,
+ "readingMinutes": 3,
+ "readingLevel": {
+  "fkGrade": 17.9,
+  "avgSentenceWords": 39.7,
+  "band": "advanced"
+ },
+ "simplifiedId": "myths-andean--bochica-and-the-flood"
+}

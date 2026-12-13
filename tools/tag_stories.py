@@ -77,6 +77,7 @@ CULTURES = [
     ("ainu", "Ainu"),
     ("ryukyuan", "Ryukyuan"),
     ("korean", "Korean"),
+    ("chukchi", "Chukchi"),
     ("vietnamese", "Vietnamese"),
     ("filipino", "Filipino"),
     ("indonesian", "Indonesian"),
@@ -120,6 +121,7 @@ CULTURES = [
     ("quileute", "Quileute"),
     ("pawnee", "Pawnee"),
     ("kiowa", "Kiowa"),
+    ("zuni", "Zuni"),
     ("kiche", "K'iche' Maya"),
     ("mexica", "Mexica (Aztec)"),
     ("mexican", "Mexican"),
@@ -131,6 +133,7 @@ CULTURES = [
     ("tupi", "Tupi"),
     ("satere-mawe", "Sateré-Mawé"),
     ("mapuche", "Mapuche"),
+    ("muisca", "Muisca"),
     ("maori", "Māori"),
     ("hawaiian", "Hawaiian"),
     ("samoan", "Samoan"),
@@ -157,15 +160,15 @@ REGIONS = [
     ("bible-quran", "Bible and Qur'an stories", "hebrew jewish christian islamic"),
     ("persia-central-asia", "Persia, Arabia and Central Asia", "persian arabian turkish turkic kyrgyz mongol altai"),
     ("south-asia", "South Asia and the Himalaya", "hindu tamil buddhist jain sikh sinhalese nepalese tibetan"),
-    ("east-asia", "East Asia", "chinese japanese ainu ryukyuan korean"),
+    ("east-asia", "East Asia", "chinese japanese ainu ryukyuan korean chukchi"),
     ("southeast-asia", "Southeast Asia", "vietnamese filipino indonesian malay thai lao khmer"),
     ("africa", "Africa and the diaspora",
      "efik hausa yoruba akan fon mande kikuyu maasai ganda nyanga swahili ethiopian malagasy zulu xhosa "
      "sotho san khoekhoe jamaican african-american haitian afro-brazilian"),
     ("north-america", "North America",
-     "cherokee dakota blackfoot wabanaki ojibwe dine inuit haudenosaunee hopi haida karuk quileute pawnee kiowa"),
+     "cherokee dakota blackfoot wabanaki ojibwe dine inuit haudenosaunee hopi haida karuk quileute pawnee kiowa zuni"),
     ("latin-america", "Mexico, Central and South America",
-     "kiche mexica mexican taino inca huarochiri quechua-aymara akawaio tupi satere-mawe mapuche"),
+     "kiche mexica mexican taino inca huarochiri quechua-aymara akawaio tupi satere-mawe mapuche muisca"),
     ("pacific", "Pacific and Australia",
      "maori hawaiian samoan tahitian rapanui yuwaalaraay gunai banks-islands tolai fijian kiribati carolinian"),
 ]
@@ -319,6 +322,7 @@ COLLECTION_CULTURE = {
     "chinese-sources": "chinese",
     "myths-chinese": "chinese",
     "chamberlain-kojiki": "japanese",
+    "bogoras-chukchee": "chukchi",
     "myths-japanese": "japanese",
     "ainu-sources": "ainu",
     "ryukyuan-sources": "ryukyuan",
@@ -352,6 +356,7 @@ COLLECTION_CULTURE = {
     "boas-central-eskimo": "inuit",
     "hewitt-iroquoian": "haudenosaunee",
     "voth-hopi": "hopi",
+    "cushing-zuni": "zuni",
     "myths-north-american": "cherokee",
     "spence-mexico-peru": "kiche",
     "alexander-latin-american": "mexica",
@@ -464,10 +469,13 @@ STORY_CULTURE = {
     "myths-andean--coniraya-and-cavillaca": "huarochiri",
     "myths-andean--the-llama-who-warned-of-the-flood": "huarochiri",
     "myths-andean--pachamama": "quechua-aymara",
+    "myths-andean--bochica-and-the-flood": "muisca",
+    "alexander-latin-american--bochica-and-the-flood-of-bogota": "muisca",
     "myths-south-american--the-caves-the-gourd-and-the-sea": "taino",
     "myths-south-american--sigu-and-the-tree-of-all-fruits": "akawaio",
     "myths-south-american--the-guarana-eyes": "satere-mawe",
     "myths-south-american--trentren-and-caicai": "mapuche",
+    "myths-north-american--the-zuni-emergence": "zuni",
     "westervelt-maui--sina-and-the-eel": "samoan",
     "myths-polynesian--tangaloa-and-the-rock": "samoan",
     "myths-polynesian--the-kumulipo": "hawaiian",
@@ -531,7 +539,9 @@ KIND_STORIES = {
         myths-polynesian--how-pele-came-to-hawaii myths-polynesian--tane-and-the-first-woman
         myths-polynesian--taaroa myths-melanesian-micronesian--qat-buys-the-night
         myths-melanesian-micronesian--to-kabinana-and-to-karvuvu myths-melanesian-micronesian--ndengei
-        myths-melanesian-micronesian--nareau-the-spider
+        myths-melanesian-micronesian--nareau-the-spider myths-japanese--izanagi-and-izanami
+        myths-north-american--the-zuni-emergence myths-andean--bochica-and-the-flood
+        bogoras-chukchee--raven-makes-the-world
     """,
     "sky": """
         myths-greek--callisto-and-the-great-bear myths-greek--phaethon-and-the-sun-chariot
@@ -555,6 +565,7 @@ KIND_STORIES = {
         myths-andean--viracocha-makes-the-world myths-south-american--the-sun-the-moon-and-the-amazon
         westervelt-maui--maui-snares-the-sun myths-polynesian--maui-and-the-sun
         myths-polynesian--hina-the-woman-in-the-moon myths-australian--bahloo-the-moon
+        myths-japanese--amaterasu-and-the-cave
     """,
     "gifts": """
         myths-greek--prometheus-pandora-and-the-flood myths-norse--how-odin-won-the-runes
@@ -576,7 +587,7 @@ KIND_STORIES = {
         myths-south-american--sigu-and-the-tree-of-all-fruits myths-south-american--mani-and-the-manioc
         myths-south-american--the-guarana-eyes westervelt-maui--sina-and-the-eel
         myths-polynesian--maui-brings-fire myths-australian--the-fire-makers
-        myths-melanesian-micronesian--olofat-brings-fire
+        myths-melanesian-micronesian--olofat-brings-fire myths-african--anansi-and-the-pot-of-wisdom
     """,
     "tricksters": """
         myths-greek--the-wooden-horse myths-greek--odysseus-and-the-cyclops
@@ -613,6 +624,9 @@ KIND_STORIES = {
         myths-polynesian--maui-fishes-up-the-land myths-polynesian--maui-brings-fire
         myths-polynesian--the-death-of-maui parker-australian--dinewan-the-emu-and-goomblegubbon-the-bustard
         myths-australian--the-fire-makers myths-melanesian-micronesian--olofat-brings-fire
+        myths-african--anansi-and-the-pot-of-wisdom myths-african--why-anansi-hides-in-the-corners
+        ellis-yoruba--tortoise-rides-the-elephant-to-town ellis-yoruba--tortoise-and-the-rock-of-yams
+        parker-australian--goolahwilleel-the-topknot-pigeons
     """,
     "heroes-monsters": """
         myths-greek--theseus-and-the-minotaur myths-greek--heracles-and-the-pygmies
@@ -664,6 +678,7 @@ KIND_STORIES = {
         myths-japanese--okuninushi-and-his-brothers myths-korean--princess-bari myths-african--mwindo
         myths-mesoamerican--the-princess-of-xibalba myths-mesoamerican--the-hero-twins-in-xibalba
         myths-mesoamerican--the-bones-from-the-underworld myths-polynesian--the-death-of-maui
+        myths-japanese--izanagi-and-izanami
     """,
     "founders": """
         myths-greek--cadmus-and-the-dragon-s-teeth myths-roman--aeneas-comes-to-italy
@@ -1421,6 +1436,10 @@ JAPANESE = {
         {"add": ["family", "quests", "animals", "legends"], "remove": ["royalty"]},
     ("chamberlain-kojiki--the-descent-of-the-august-grandchild", "ninigi-and-the-two-princesses"):
         {"add": ["royalty", "family", "legends"], "remove": ["gentle"]},
+    ("chamberlain-kojiki--the-island-of-onogoro-and-the-land-of-hades", "izanagi-and-izanami"):
+        {"add": ["family", "legends"], "remove": ["quests"]},
+    ("chamberlain-kojiki--the-heavenly-rock-dwelling", "amaterasu-and-the-cave"):
+        {"add": ["tricksters", "family", "legends"]},
 }
 for (_orig, _retold), _o in JAPANESE.items():
     OVERRIDES[_orig] = OVERRIDES[f"myths-japanese--{_retold}"] = _o
@@ -1507,6 +1526,10 @@ AFRICA = {
 for (_orig, _retold), _o in AFRICA.items():
     OVERRIDES[_orig] = OVERRIDES[_retold] = _o
 for _sid, _o in {
+    "myths-african--anansi-and-the-pot-of-wisdom": {"add": ["tricksters", "greed-pride"], "remove": ["quests"]},
+    "myths-african--why-anansi-hides-in-the-corners": {"add": ["tricksters"], "remove": ["kindness"]},
+    "ellis-yoruba--tortoise-rides-the-elephant-to-town": {"add": ["tricksters"], "remove": ["family", "fools"]},
+    "ellis-yoruba--tortoise-and-the-rock-of-yams": {"add": ["tricksters", "greed-pride"]},
     "callaway-amazulu--unkulunkulu-the-chameleon-and-the-lizard": {"add": ["animals", "legends"], "remove": ["quests"]},
     "theal-xhosa--the-birth-of-hlakanyana": {"add": ["tricksters", "magic"], "remove": ["animals"]},
     "myths-african--anansi-and-the-sky-gods-stories": {"add": ["tricksters"], "remove": ["magic", "legends"]},
@@ -1554,6 +1577,8 @@ NORTH_AMERICA = {
     ("hewitt-iroquoian--the-woman-who-fell-from-the-sky", "sky-woman"):
         {"add": ["animals", "family", "legends"], "remove": ["quests"]},
 }
+NORTH_AMERICA[("cushing-zuni--the-genesis-of-the-worlds", "the-zuni-emergence")] = {
+    "add": ["legends"], "remove": ["gentle"]}
 for (_orig, _retold), _o in NORTH_AMERICA.items():
     OVERRIDES[_orig] = OVERRIDES[f"myths-north-american--{_retold}"] = _o
 for _sid, _o in {
@@ -1613,6 +1638,8 @@ LATIN_AMERICA = {
         {"add": ["animals", "legends"], "remove": ["fools"]},
     ("sarmiento-incas--viracocha-makes-the-world", "myths-andean--viracocha-makes-the-world"):
         {"add": ["magic", "legends"], "remove": ["quests"]},
+    ("alexander-latin-american--bochica-and-the-flood-of-bogota", "myths-andean--bochica-and-the-flood"):
+        {"add": ["magic", "legends"], "remove": ["tricksters", "gentle"]},
 }
 for (_orig, _retold), _o in LATIN_AMERICA.items():
     OVERRIDES[_orig] = OVERRIDES[_retold] = _o
@@ -1685,12 +1712,16 @@ OCEANIA = {
         {"add": ["animals", "legends"]},
     ("parker-australian--mayrah-the-wind-that-blows-the-winter-away", "myths-australian--mayrah"):
         {"add": ["animals", "legends", "gentle"]},
+    ("parker-australian--the-galah-and-oolah-the-lizard", "myths-australian--the-galah-and-the-lizard"):
+        {"add": ["animals", "greed-pride"], "remove": ["kindness"]},
 }
 for (_orig, _retold), _o in OCEANIA.items():
     OVERRIDES[_orig] = OVERRIDES[_retold] = _o
 for _sid, _o in {
     "parker-australian--dinewan-the-emu-and-goomblegubbon-the-bustard":
         {"add": ["animals", "fables"]},
+    "parker-australian--goolahwilleel-the-topknot-pigeons": {"add": ["tricksters"]},
+    "bogoras-chukchee--raven-makes-the-world": {"add": ["legends"], "remove": ["quests"]},
     "myths-australian--tiddalik": {"add": ["legends"], "remove": ["fools"]},
     "myths-melanesian-micronesian--qat-buys-the-night": {"add": ["magic", "legends"],
                                                          "remove": ["family", "quests"]},

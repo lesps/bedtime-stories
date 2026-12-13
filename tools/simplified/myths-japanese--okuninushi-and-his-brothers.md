@@ -1,7 +1,7 @@
 ---
 title: Ōkuninushi and His Brothers
 adaptedFrom: chamberlain-kojiki--mount-tema-and-the-nether-distant-land
-order: 2
+order: 4
 namesNote: Ōkuninushi is first called Ōnamuchi, the Great-Name-Possessor; his new name means Master of the Great Land. It was he who helped the white hare of Inaba on the way to the princess. Kamimusubi is one of the first gods of heaven. Susanoo is the god of storms, and Suseri-bime his daughter.
 ---
 

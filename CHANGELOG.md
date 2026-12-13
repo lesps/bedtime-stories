@@ -21,6 +21,15 @@ versioning: [SemVer](https://semver.org/).
   "Kinds of story", with tag pages at `#/tags/kinds/:id`, reader chips and search. Integrity tests:
   kinds only on myths, an original has its retelling's, and a journey to the land of the dead is
   never tagged gentle.
+- Nine myth gaps filled (sources public domain everywhere): Izanagi and Izanami and the Heavenly
+  Rock-Dwelling from Chamberlain's Kojiki, with retellings (James's "The Land of Yomi" shares the
+  Izanagi workId); the Zuni emergence from Cushing's Outlines of Zuñi Creation Myths (new
+  `cushing-zuni`, `tools/extract_zuni.py`), retold; the Muisca Bochica from Alexander's
+  Latin-American Mythology, retold in `myths-andean`; two Yoruba tortoise tales from Ellis; two
+  more Yuwaalaraay tales from Parker (the galah and Oolah, retold, and Goolahwilleel); Raven makes
+  the world from Bogoras's Chukchee Mythology (new `bogoras-chukchee`,
+  `tools/extract_siberian.py`); and two ‡ Anansi stories in `myths-african`. New cultures `zuni`,
+  `muisca` and `chukchi` (128 in all); 1482 stories in 175 collections.
 
 ### Changed
 

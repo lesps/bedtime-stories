@@ -1451,7 +1451,7 @@
    "license": "Public domain in the USA",
    "language": "en",
    "originalLanguage": "ja",
-   "storyCount": 2
+   "storyCount": 4
   },
   {
    "contributor": "Translated by Claude (Anthropic), 2026",
@@ -1487,7 +1487,7 @@
    "license": "Public domain in the USA",
    "language": "en",
    "originalLanguage": "en",
-   "storyCount": 3
+   "storyCount": 5
   },
   {
    "contributor": "Translated by Claude (Anthropic), 2026",
@@ -1631,7 +1631,7 @@
    "originalLanguage": "yo",
    "license": "Public domain in the USA",
    "language": "en",
-   "storyCount": 1
+   "storyCount": 3
   },
   {
    "id": "callaway-amazulu",
@@ -1715,7 +1715,7 @@
    "license": "Public domain in the USA",
    "language": "en",
    "originalLanguage": "en",
-   "storyCount": 23
+   "storyCount": 25
   },
   {
    "id": "myths-african-diaspora",
@@ -1859,7 +1859,7 @@
    "license": "Public domain in the USA",
    "language": "en",
    "originalLanguage": "en",
-   "storyCount": 17
+   "storyCount": 18
   },
   {
    "id": "spence-mexico-peru",
@@ -1883,7 +1883,7 @@
    "originalLanguage": "es",
    "license": "Public domain in the USA",
    "language": "en",
-   "storyCount": 6
+   "storyCount": 7
   },
   {
    "id": "avila-huarochiri",
@@ -1931,7 +1931,7 @@
    "license": "Public domain in the USA",
    "language": "en",
    "originalLanguage": "en",
-   "storyCount": 5
+   "storyCount": 6
   },
   {
    "id": "myths-south-american",
@@ -2051,7 +2051,7 @@
    "originalLanguage": "kld",
    "license": "Public domain in the USA",
    "language": "en",
-   "storyCount": 4
+   "storyCount": 6
   },
   {
    "id": "myths-australian",
@@ -2063,7 +2063,7 @@
    "license": "Public domain in the USA",
    "language": "en",
    "originalLanguage": "en",
-   "storyCount": 4
+   "storyCount": 5
   },
   {
    "id": "myths-melanesian-micronesian",
@@ -2076,6 +2076,30 @@
    "language": "en",
    "originalLanguage": "en",
    "storyCount": 5
+  },
+  {
+   "id": "cushing-zuni",
+   "title": "Outlines of Zuñi Creation Myths",
+   "author": "Frank Hamilton Cushing",
+   "contributor": null,
+   "firstPublished": 1896,
+   "source": "https://www.gutenberg.org/ebooks/48342",
+   "originalLanguage": "zun",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
+  },
+  {
+   "id": "bogoras-chukchee",
+   "title": "Chukchee Mythology",
+   "author": "Waldemar Bogoras",
+   "contributor": null,
+   "firstPublished": 1910,
+   "source": "https://sacred-texts.com/asia/cm/index.htm",
+   "originalLanguage": "ckt",
+   "license": "Public domain in the USA",
+   "language": "en",
+   "storyCount": 1
   }
  ],
  "stories": [
@@ -9017,7 +9041,8 @@
    "flags": [
     "mature-themes"
    ],
-   "hasImages": false
+   "hasImages": false,
+   "workId": "ja-izanagi-izanami"
   },
   {
    "id": "japan-james--the-spring-lover-and-the-autumn-lover",
@@ -20712,9 +20737,49 @@
    }
   },
   {
-   "id": "chamberlain-kojiki--mount-tema-and-the-nether-distant-land",
+   "id": "chamberlain-kojiki--the-island-of-onogoro-and-the-land-of-hades",
    "collectionId": "chamberlain-kojiki",
    "order": 1,
+   "title": "The Island of Onogoro and the Land of Hades",
+   "wordCount": 1275,
+   "readingMinutes": 7,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "ja-izanagi-izanami",
+   "readingLevel": {
+    "fkGrade": 10.0,
+    "avgSentenceWords": 23.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-japanese--izanagi-and-izanami"
+  },
+  {
+   "id": "chamberlain-kojiki--the-heavenly-rock-dwelling",
+   "collectionId": "chamberlain-kojiki",
+   "order": 2,
+   "title": "The Heavenly Rock-Dwelling",
+   "wordCount": 919,
+   "readingMinutes": 5,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "ja-amaterasu-cave",
+   "readingLevel": {
+    "fkGrade": 24.6,
+    "avgSentenceWords": 58.2,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-japanese--amaterasu-and-the-cave"
+  },
+  {
+   "id": "chamberlain-kojiki--mount-tema-and-the-nether-distant-land",
+   "collectionId": "chamberlain-kojiki",
+   "order": 3,
    "title": "Mount Tema and the Nether-Distant Land",
    "wordCount": 1130,
    "readingMinutes": 6,
@@ -20732,7 +20797,7 @@
   {
    "id": "chamberlain-kojiki--the-descent-of-the-august-grandchild",
    "collectionId": "chamberlain-kojiki",
-   "order": 2,
+   "order": 4,
    "title": "The Descent of the August Grandchild",
    "wordCount": 1013,
    "readingMinutes": 6,
@@ -20886,9 +20951,45 @@
    }
   },
   {
-   "id": "myths-japanese--the-moon-god-and-the-food-goddess",
+   "id": "myths-japanese--izanagi-and-izanami",
    "collectionId": "myths-japanese",
    "order": 1,
+   "title": "Izanagi and Izanami",
+   "wordCount": 1031,
+   "readingMinutes": 6,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ja-izanagi-izanami",
+   "readingLevel": {
+    "fkGrade": 5.2,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "chamberlain-kojiki--the-island-of-onogoro-and-the-land-of-hades"
+  },
+  {
+   "id": "myths-japanese--amaterasu-and-the-cave",
+   "collectionId": "myths-japanese",
+   "order": 2,
+   "title": "Amaterasu and the Cave",
+   "wordCount": 731,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "ja-amaterasu-cave",
+   "readingLevel": {
+    "fkGrade": 5.2,
+    "avgSentenceWords": 14.9,
+    "band": "middle"
+   },
+   "adaptedFrom": "chamberlain-kojiki--the-heavenly-rock-dwelling"
+  },
+  {
+   "id": "myths-japanese--the-moon-god-and-the-food-goddess",
+   "collectionId": "myths-japanese",
+   "order": 3,
    "title": "The Moon God and the Food Goddess",
    "wordCount": 483,
    "readingMinutes": 3,
@@ -20905,7 +21006,7 @@
   {
    "id": "myths-japanese--okuninushi-and-his-brothers",
    "collectionId": "myths-japanese",
-   "order": 2,
+   "order": 4,
    "title": "Ōkuninushi and His Brothers",
    "wordCount": 986,
    "readingMinutes": 5,
@@ -20923,7 +21024,7 @@
   {
    "id": "myths-japanese--ninigi-and-the-two-princesses",
    "collectionId": "myths-japanese",
-   "order": 3,
+   "order": 5,
    "title": "Ninigi and the Two Princesses",
    "wordCount": 738,
    "readingMinutes": 4,
@@ -21615,6 +21716,40 @@
    "simplifiedId": "myths-african--shango-and-the-fire-charm"
   },
   {
+   "id": "ellis-yoruba--tortoise-rides-the-elephant-to-town",
+   "collectionId": "ellis-yoruba",
+   "order": 2,
+   "title": "Tortoise Rides the Elephant to Town",
+   "wordCount": 611,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yoruba-tortoise-elephant",
+   "readingLevel": {
+    "fkGrade": 3.5,
+    "avgSentenceWords": 12.3,
+    "band": "early"
+   }
+  },
+  {
+   "id": "ellis-yoruba--tortoise-and-the-rock-of-yams",
+   "collectionId": "ellis-yoruba",
+   "order": 3,
+   "title": "Tortoise and the Rock of Yams",
+   "wordCount": 714,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yoruba-tortoise-yams",
+   "readingLevel": {
+    "fkGrade": 2.2,
+    "avgSentenceWords": 10.1,
+    "band": "early"
+   }
+  },
+  {
    "id": "callaway-amazulu--unkulunkulu-the-chameleon-and-the-lizard",
    "collectionId": "callaway-amazulu",
    "order": 1,
@@ -22136,6 +22271,40 @@
     "fkGrade": 5.3,
     "avgSentenceWords": 14.5,
     "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--anansi-and-the-pot-of-wisdom",
+   "collectionId": "myths-african",
+   "order": 24,
+   "title": "Anansi and the Pot of Wisdom",
+   "wordCount": 468,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "akan-anansi-wisdom",
+   "readingLevel": {
+    "fkGrade": 4.0,
+    "avgSentenceWords": 12.5,
+    "band": "middle"
+   }
+  },
+  {
+   "id": "myths-african--why-anansi-hides-in-the-corners",
+   "collectionId": "myths-african",
+   "order": 25,
+   "title": "Why Anansi Hides in the Corners",
+   "wordCount": 659,
+   "readingMinutes": 4,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "akan-anansi-corners",
+   "readingLevel": {
+    "fkGrade": 3.4,
+    "avgSentenceWords": 12.1,
+    "band": "early"
    }
   },
   {
@@ -22848,6 +23017,24 @@
    }
   },
   {
+   "id": "myths-north-american--the-zuni-emergence",
+   "collectionId": "myths-north-american",
+   "order": 18,
+   "title": "The Climb into the Light",
+   "wordCount": 1256,
+   "readingMinutes": 7,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "zuni-emergence",
+   "readingLevel": {
+    "fkGrade": 5.5,
+    "avgSentenceWords": 17.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "cushing-zuni--the-genesis-of-the-worlds"
+  },
+  {
    "id": "spence-mexico-peru--the-people-of-wood",
    "collectionId": "spence-mexico-peru",
    "order": 1,
@@ -23085,9 +23272,27 @@
    "simplifiedId": "myths-mesoamerican--the-bones-from-the-underworld"
   },
   {
-   "id": "alexander-latin-american--sigu-and-the-tree-of-all-fruits",
+   "id": "alexander-latin-american--bochica-and-the-flood-of-bogota",
    "collectionId": "alexander-latin-american",
    "order": 4,
+   "title": "Bochica and the Flood of Bogotá",
+   "wordCount": 480,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "muisca-bochica",
+   "readingLevel": {
+    "fkGrade": 17.9,
+    "avgSentenceWords": 39.7,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-andean--bochica-and-the-flood"
+  },
+  {
+   "id": "alexander-latin-american--sigu-and-the-tree-of-all-fruits",
+   "collectionId": "alexander-latin-american",
+   "order": 5,
    "title": "Sigu and the Tree of All Fruits",
    "wordCount": 507,
    "readingMinutes": 3,
@@ -23105,7 +23310,7 @@
   {
    "id": "alexander-latin-american--mani-and-the-manioc",
    "collectionId": "alexander-latin-american",
-   "order": 5,
+   "order": 6,
    "title": "Mani and the Manioc",
    "wordCount": 150,
    "readingMinutes": 1,
@@ -23123,7 +23328,7 @@
   {
    "id": "alexander-latin-american--the-sun-the-moon-and-the-amazon",
    "collectionId": "alexander-latin-american",
-   "order": 6,
+   "order": 7,
    "title": "The Sun, the Moon and the Amazon",
    "wordCount": 143,
    "readingMinutes": 1,
@@ -23496,6 +23701,24 @@
     "avgSentenceWords": 13.8,
     "band": "middle"
    }
+  },
+  {
+   "id": "myths-andean--bochica-and-the-flood",
+   "collectionId": "myths-andean",
+   "order": 6,
+   "title": "Bochica and the Flood",
+   "wordCount": 542,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "muisca-bochica",
+   "readingLevel": {
+    "fkGrade": 5.1,
+    "avgSentenceWords": 13.9,
+    "band": "middle"
+   },
+   "adaptedFrom": "alexander-latin-american--bochica-and-the-flood-of-bogota"
   },
   {
    "id": "myths-south-american--the-caves-the-gourd-and-the-sea",
@@ -24387,6 +24610,41 @@
    "simplifiedId": "myths-australian--mayrah"
   },
   {
+   "id": "parker-australian--the-galah-and-oolah-the-lizard",
+   "collectionId": "parker-australian",
+   "order": 5,
+   "title": "The Galah, and Oolah the Lizard",
+   "wordCount": 410,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-galah-oolah",
+   "readingLevel": {
+    "fkGrade": 7.1,
+    "avgSentenceWords": 19.5,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-australian--the-galah-and-the-lizard"
+  },
+  {
+   "id": "parker-australian--goolahwilleel-the-topknot-pigeons",
+   "collectionId": "parker-australian",
+   "order": 6,
+   "title": "Goolahwilleel the Topknot Pigeons",
+   "wordCount": 470,
+   "readingMinutes": 3,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-topknot-pigeons",
+   "readingLevel": {
+    "fkGrade": 4.1,
+    "avgSentenceWords": 11.5,
+    "band": "middle"
+   }
+  },
+  {
    "id": "myths-australian--the-fire-makers",
    "collectionId": "myths-australian",
    "order": 2,
@@ -24456,6 +24714,24 @@
     "avgSentenceWords": 10.6,
     "band": "middle"
    }
+  },
+  {
+   "id": "myths-australian--the-galah-and-the-lizard",
+   "collectionId": "myths-australian",
+   "order": 6,
+   "title": "The Galah and the Lizard",
+   "wordCount": 383,
+   "readingMinutes": 2,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "yuwaalaraay-galah-oolah",
+   "readingLevel": {
+    "fkGrade": 4.9,
+    "avgSentenceWords": 14.2,
+    "band": "middle"
+   },
+   "adaptedFrom": "parker-australian--the-galah-and-oolah-the-lizard"
   },
   {
    "id": "myths-melanesian-micronesian--qat-buys-the-night",
@@ -24540,6 +24816,43 @@
     "fkGrade": 4.0,
     "avgSentenceWords": 13.9,
     "band": "middle"
+   }
+  },
+  {
+   "id": "cushing-zuni--the-genesis-of-the-worlds",
+   "collectionId": "cushing-zuni",
+   "order": 1,
+   "title": "The Genesis of the Worlds",
+   "wordCount": 2623,
+   "readingMinutes": 15,
+   "excluded": false,
+   "flags": [
+    "mature-themes"
+   ],
+   "hasImages": false,
+   "workId": "zuni-emergence",
+   "readingLevel": {
+    "fkGrade": 13.3,
+    "avgSentenceWords": 33.1,
+    "band": "advanced"
+   },
+   "simplifiedId": "myths-north-american--the-zuni-emergence"
+  },
+  {
+   "id": "bogoras-chukchee--raven-makes-the-world",
+   "collectionId": "bogoras-chukchee",
+   "order": 1,
+   "title": "Raven Makes the World",
+   "wordCount": 1381,
+   "readingMinutes": 8,
+   "excluded": false,
+   "flags": [],
+   "hasImages": false,
+   "workId": "chukchi-raven-creation",
+   "readingLevel": {
+    "fkGrade": 2.8,
+    "avgSentenceWords": 8.6,
+    "band": "early"
    }
   }
  ]

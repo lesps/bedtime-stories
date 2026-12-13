@@ -1,0 +1,112 @@
+{
+ "id": "ellis-yoruba--tortoise-and-the-rock-of-yams",
+ "collectionId": "ellis-yoruba",
+ "order": 3,
+ "title": "Tortoise and the Rock of Yams",
+ "origin": null,
+ "excluded": false,
+ "flags": [],
+ "moral": null,
+ "blocks": [
+  {
+   "type": "note",
+   "text": "One of the alo, or folk tales, that Ellis heard among the Yoruba of what is now south-west Nigeria. Tortoise, Awon, is the great trickster of Yoruba stories, and \"the bald-headed elf\" is one of his nicknames. A plantation is a farm, and yams are big roots, like potatoes, that are the Yoruba's daily food."
+  },
+  {
+   "type": "p",
+   "text": "My alo is about Tortoise."
+  },
+  {
+   "type": "p",
+   "text": "There was a famine, and there was a great scarcity of food all through the country."
+  },
+  {
+   "type": "p",
+   "text": "One day the lizard was in a plantation searching for something to eat, when he found a large rock full of yams."
+  },
+  {
+   "type": "p",
+   "text": "The owner of the plantation was near the rock. He cried \"Rock, open,\" and the rock opened. He went in and took yams, and came out again. Then he said, \"Rock, shut,\" and the rock closed up."
+  },
+  {
+   "type": "p",
+   "text": "The lizard saw all this. He heard also what the man said, and he went home."
+  },
+  {
+   "type": "p",
+   "text": "Next morning, at cock-crow, he went to the rock. He said, \"Rock, open,\" and the rock opened. He went in and carried out yams to take home and eat. Then he said, \"Rock, shut,\" and the rock shut. Every day the lizard did this."
+  },
+  {
+   "type": "p",
+   "text": "One day Tortoise, the bald-headed elf, met the lizard on the road carrying yams. He said to him, \"Where did you get your food from, comrade?"
+  },
+  {
+   "type": "p",
+   "text": "The lizard said, \"If I were to tell you that, and take you to the place, I should be killed.\" The bald-headed elf answered, \"No, I will not say a word to anyone. Please take me.\" And the lizard said, \"Very well, then; come and call me to-morrow morning at cock-crow, and we will go together.\""
+  },
+  {
+   "type": "p",
+   "text": "Next morning, long before cock-crow, Tortoise came to the house of the lizard. He stood outside the house and cried \"Cock-a-doodle-do.\" Again he cried \"Cock-a-doodle-do.\" Then he went in and woke the lizard. \"The cock has crowed,\" he said."
+  },
+  {
+   "type": "p",
+   "text": "\"Let me sleep,\" said the lizard; \"it is not yet cock-crow.\" \"Very well,\" said Tortoise. And they both went to sleep till cock-crow."
+  },
+  {
+   "type": "p",
+   "text": "Then the lizard got up, and the two went together. As soon as they arrived at the place the lizard said, \"Rock, open,\" and the rock opened. The lizard went in, took yams, and came out again."
+  },
+  {
+   "type": "p",
+   "text": "He said to Tortoise, \"It is time to go. Take your yams and come.\" \"Wait a minute,\" said Tortoise."
+  },
+  {
+   "type": "p",
+   "text": "\"Very well,\" said the lizard. \"Rock, shut.\" And he went away without waiting."
+  },
+  {
+   "type": "p",
+   "text": "Tortoise, the bald-headed elf, helped himself to yams. He put yams on his back and yams on his head; he put yams on his arms and yams on his legs."
+  },
+  {
+   "type": "p",
+   "text": "The lizard had already gone home. He lighted a fire. Then he lay on his back, with his feet in the air, as if he were dead; and he remained like that all day."
+  },
+  {
+   "type": "p",
+   "text": "When Tortoise, the bald-headed elf, was ready to go, he wanted to make the rock open. But he could not remember what he ought to say. He said many many words, but not the right words; and the rock remained shut."
+  },
+  {
+   "type": "p",
+   "text": "By-and-bye came the plantation-owner. He opened the rock, and found Tortoise inside. He took him and beat him. He beat him badly."
+  },
+  {
+   "type": "p",
+   "text": "\"Who brought you here?\" asked the man. \"It was the lizard who brought me,\" replied Tortoise. Then the man tied a string to Tortoise, and took him to the lizard."
+  },
+  {
+   "type": "p",
+   "text": "When the man reached the house of the lizard, he found the lizard lying on his back, with his feet in the air, as if he were dead. He shook him. He said to him, \"This bald-headed elf says it was you who took him to my plantation, and showed him my store of yams.\""
+  },
+  {
+   "type": "p",
+   "text": "\"I?\" said the lizard. \"You can see for yourself that it is impossible. I am not in a state to go out. I have been sick here for three months, lying on my back. I do not even know where your plantation is.\""
+  },
+  {
+   "type": "p",
+   "text": "Then the man took Tortoise and smashed him. And Tortoise, groaning and moaning, said in a pitiful voice, \"Cockroach, come and mend me. Ant, come and mend me.\""
+  },
+  {
+   "type": "p",
+   "text": "And the cockroach and the ant mended him. And the places where they mended him are those parts of Tortoise which are rough."
+  }
+ ],
+ "workId": "yoruba-tortoise-yams",
+ "wordCount": 714,
+ "readingMinutes": 4,
+ "readingLevel": {
+  "fkGrade": 2.2,
+  "avgSentenceWords": 10.1,
+  "band": "early"
+ }
+}

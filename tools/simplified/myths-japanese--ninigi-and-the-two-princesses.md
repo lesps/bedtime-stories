@@ -1,7 +1,7 @@
 ---
 title: Ninigi and the Two Princesses
 adaptedFrom: chamberlain-kojiki--the-descent-of-the-august-grandchild
-order: 3
+order: 5
 flags: none
 namesNote: Amaterasu is the goddess of the sun, and Ninigi her grandson. Ame-no-Uzume is the goddess whose dance once brought Amaterasu out of the rock-cave, and Sarutahiko is a god of the earth. Konohana-sakuya-hime's name means Princess of the Blossoming Trees, and Iwa-naga-hime's means Princess Long-as-the-Rocks. The mirror, the jewels and the sword are the three treasures of Japan's emperors to this day.
 ---

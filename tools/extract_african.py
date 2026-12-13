@@ -15,7 +15,9 @@ Folklore (1911, |xam San) and Budge's Kebra Nagast (1922). From Gutenberg: Bleek
 in South Africa (1864, Khoekhoe) and Jekyll's Jamaican Song and Story (1907).
 
 Ellis's Shango myth is one paragraph of his account of the Yoruba gods; the rest of the chapter is
-his commentary. Callaway's narrator numbers his notes in the text ("slowly;8"); they are left out.
+his commentary. His two Tortoise tales are the elephant ride and the rock of yams (his third and
+sixth); his footnotes, which break into the text, are left out, and so are the tales of Adun and of
+Buje (a rape). Callaway's narrator numbers his notes in the text ("slowly;8"); they are left out.
 Hlakanyana stops after his first trick: in the rest of Theal's long tale he gets a boy killed and
 boils an old woman. Bleek and Lloyd's footnotes break their paragraphs across pages; they are left
 out and the paragraphs joined up again. The Kebra Nagast runs from the merchant Tamrin to Makeda
@@ -145,6 +147,27 @@ def main(src):
                                      note="One of the myths of Shango, the Yoruba god of thunder and lightning, from Ellis's "
                                      "account of the Yoruba gods. Obatala is the chief of the gods, and Oya, Oshun and Oba are "
                                      "goddesses of rivers. Oyo was the capital of the old Yoruba kingdom, in what is now Nigeria.")]
+    tortoise_note = ("One of the alo, or folk tales, that Ellis heard among the Yoruba of what is now south-west "
+                     "Nigeria. Tortoise, Awon, is the great trickster of Yoruba stories, and \"the bald-headed elf\" "
+                     "is one of his nicknames. ")
+    for title, wid, start, end, note, fixes in [
+        ("Tortoise Rides the Elephant to Town", "yoruba-tortoise-elephant", "My alo is about Tortoise and the elephant.",
+         "Since then the elephant has not come to town any more.",
+         "\"Broken-back\", another, is for the notches on his shell. He calls the elephant \"my father\" to flatter him.",
+         [("Ile said: \"The animals", "He said: \"The animals"), ("allow me to get, on your back", "allow me to get on your back"),
+          ("Tortoise climbed -up on his back", "Tortoise climbed up on his back"),
+          ("That will be all right. 'Then I shall not die", "That will be all right. Then I shall not die")]),
+        ("Tortoise and the Rock of Yams", "yoruba-tortoise-yams", "My alo is about Tortoise.",
+         "those parts of Tortoise which are rough.",
+         "A plantation is a farm, and yams are big roots, like potatoes, that are the Yoruba's daily food.",
+         [("Where did yoti get", "Where did you get"), ("The cock lias crowed", "The cock has crowed"),
+          ("As soon as they arrived at the. place", "As soon as they arrived at the place"),
+          ("\"Wait a mimite,\"", "\"Wait a minute,\""), ("The baldheaded elf", "The bald-headed elf"),
+          ("You call see for yourself", "You can see for yourself")]),
+    ]:
+        blocks = [b for b in pages(src, [(AFR + "yor/yor12.md", start, end)], fixes) if not b["text"].startswith("[1.")]
+        built[ELLIS["id"]].append(make_story(ELLIS, len(built[ELLIS["id"]]) + 1, title, blocks, work_id=wid,
+                                             note=tortoise_note + note))
     zulu = pages(src, [(AFR + "rsa/rsa01.md", "UNKULUNKULU is no longer known.", "men will die.\"")])
     for b in zulu:
         b["text"] = re.sub(r"(?<=[a-z.;,\"!])\d{1,2}(?=[\s\"]|$)", "", b["text"])

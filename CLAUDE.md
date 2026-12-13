@@ -100,8 +100,10 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           extract_himalayan.py: the lake of Nepal from Hamilton's An Account of the
                           Kingdom of Nepal; extract_chinese.py: six myths from Werner's Myths and
                           Legends of China and six tales (four of them the Monkey King) from
-                          Wilhelm's The Chinese Fairy Book; extract_japanese.py: Ōkuninushi's trials and
-                          Ninigi's descent from Chamberlain's Kojiki, sacred-texts.com's edition;
+                          Wilhelm's The Chinese Fairy Book; extract_japanese.py: Izanagi and Izanami, the
+                          rock-cave, Ōkuninushi's trials and Ninigi's descent from Chamberlain's
+                          Kojiki, sacred-texts.com's edition; extract_siberian.py: Bogoras's Chukchee
+                          Raven creation from sacred-texts.com;
                           extract_southeast_asian.py: four tales from Fansler's Filipino Popular Tales
                           and four from Fleeson's Laos Folk-Lore of Farther India; extract_african.py:
                           Dayrell, Rattray's Hausa Folk-Lore, Ellis, Callaway, Theal, Bleek and Lloyd and
@@ -109,15 +111,16 @@ tools/extract_*.py        reproduce compendium patches 001–003 (Andersen #2720
                           Africa and Jekyll's Jamaican Song and Story from Gutenberg;
                           extract_north_american.py: Mooney, Zitkala-Ša, the Eastmans, Grinnell, Leland,
                           Schoolcraft, Matthews and Boas from Gutenberg, Hewitt's Seneca sky woman and
-                          Voth's Hopi origin from sacred-texts.com; extract_latin_american.py:
+                          Voth's Hopi origin from sacred-texts.com; extract_zuni.py: Cushing's Outlines
+                          of Zuñi Creation Myths from Gutenberg (GITenberg); extract_latin_american.py:
                           Spence's Myths of Mexico and Peru (his Popol Vuh, Quetzalcoatl, the founding of
                           Mexico, Huitzilopochtli, Manco Ccapac) and Alexander's Latin-American Mythology
-                          (Taíno, Mexica, Akawaio and Tupi) from Gutenberg, and Markham's Ávila
+                          (Taíno, Mexica, Akawaio, Muisca and Tupi) from Gutenberg, and Markham's Ávila
                           (Huarochirí) and Sarmiento (Viracocha) from sacred-texts.com;
                           extract_polynesian.py: Grey's Polynesian Mythology, Liliuokalani's Kumulipo,
                           Westervelt's Legends of Maui and Hawaiian Legends of Volcanoes, Thrum's
                           Hawaiian Folk Tales, Pratt's Samoan creation and Thomson's Easter Island,
-                          all sacred-texts.com's editions; extract_australian.py: four Yuwaalaraay
+                          all sacred-texts.com's editions; extract_australian.py: six Yuwaalaraay
                           tales from Parker's Australian Legendary Tales)
 tools/sacred_texts.py     shared helpers for sacred-texts.com pages: paragraphs, runs, FIXES
 tools/plain_text.py       shared helpers for Gutenberg plain texts: paragraphs, make_story, report
@@ -181,7 +184,7 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
 sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
-failures throw `DataError` (`kind: network | http | invalid`). 1466 stories, 173 collections, ~12 MB
+failures throw `DataError` (`kind: network | http | invalid`). 1482 stories, 175 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
 
@@ -210,8 +213,8 @@ them.
   zodiac race and Nian), the Japanese moon god and food goddess, Princess Bari, the Korean sun and moon, Heungbu and
   Nolbu, the Vietnamese turtle's sword, Malakas and Maganda and the Bakunawa, five Indonesian
   and Malay legends (Dewi Sri, Malin Kundang, Sang Kancil, the princess of Mount Ledang, Nyai Roro
-  Kidul), Mekhala and Ramasoon, Khun Borom and Preah Thong, fourteen African stories (Anansi and the Sky
-  God, the Golden Stool, Obatala, Eshu's hat, Mawu-Lisa, Bayajidda, Sundiata, Gikuyu and Mumbi, Enkai,
+  Kidul), Mekhala and Ramasoon, Khun Borom and Preah Thong, sixteen African stories (Anansi and the Sky
+  God, Anansi's pot of wisdom, why Anansi hides in the corners, the Golden Stool, Obatala, Eshu's hat, Mawu-Lisa, Bayajidda, Sundiata, Gikuyu and Mumbi, Enkai,
   Kintu and Nambi, Mwindo, Liongo, the banana and the moon, Litaolane) and three of the diaspora (Brer
   Rabbit, Bouki and Malice, Yemanjá), and six North American stories (the Peacemaker, Raven and the
   light, Coyote and fire, Thunderbird and Whale, Morning Star and Evening Star, the seven sisters and
@@ -246,7 +249,7 @@ retelling, like Lang's Perseus) have kinds, and an original has its retelling's;
 (Greece and Rome; Britain, Ireland and Brittany; … Pacific and Australia). `mythCollections` is
 every collection but the twelve fairy-tale and fable books in `TALE_COLLECTIONS` (Aesop, Grimm,
 Andersen, Lang, Jacobs's English, Kipling, Potter, Hunt, Ozaki, James, Busch).
-125 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
+128 cultures (tale origin, not editor: Lang's book is split by `origin`, and `STORY_CULTURE` tags
 Bulfinch's Roman sections `roman`, Tages `etruscan`, Baldwin's Tell and Winkelried `swiss`,
 the Manx and Breton retellings in `myths-celtic` as `manx` and `breton`, the Estonian and Sámi
 ones in `myths-finnic` as `estonian` and `sami`, Libuše in `myths-west-slavic` as `czech`, Manole
@@ -524,9 +527,13 @@ fine)`.
   a reachable public-domain English text are ‡, and the zodiac race and Nian are labelled in their
   notes as late folk stories, not ancient myths. Ozaki's "Empress Jokwa" shares Werner's Nü Kua
   workId, and Grace James's "The Star Lovers" (Tanabata) Wilhelm's herd boy's (`link_work`).
-- Japanese: Grace James and Ozaki already retell most of the Kojiki myths the plan named (the islands
-  and Yomi, Susanoo, the rock-cave and the serpent, the hare, the fish-hook), so Basil Hall
-  Chamberlain's Kojiki (d. 1935) adds only Ōkuninushi's trials and Ninigi's descent; Chamberlain put
+- Japanese: Grace James and Ozaki already retell several of the Kojiki myths the plan named (the islands
+  and Yomi, Susanoo, the rock-cave and the serpent, the hare, the fish-hook), but as fairy tales for
+  the tale shelf, so Basil Hall Chamberlain's Kojiki (d. 1935) gives the mythology shelf Izanagi and
+  Izanami (the islands, the fire god's birth, Yomi and the purification, without the Latin courtship
+  and the lists of gods), the Heavenly Rock-Dwelling, Ōkuninushi's trials and Ninigi's descent. The
+  first two are `mature-themes` (Izanami's death and her rotting body; the weaver's death and Uzume's
+  dance) and their retellings are unflagged; James's "The Land of Yomi" shares the Izanagi workId; Chamberlain put
   the Kojiki's sexual passages into Latin, and the one sentence of it in Ninigi's story is
   `mature-themes` and named in the note. Aston's Nihongi, for the moon god and the food goddess, could
   not be reached (sacred-texts.com's copy starts at Book III), so that story is ‡. The Ainu songs are
@@ -555,7 +562,10 @@ fine)`.
   bed; Bleek and Lloyd's sun is the |xam text without its footnotes. Rattray's Akan-Ashanti
   Folk-Tales, Frobenius, Chatelain, Roscoe, Routledge, Tremearne, Casalis and Werner's Liongo could not
   be reached, and Hollis's The Masai (d. 1961) and Ogumefu's Yoruba Legends (death date unknown) aren't
-  usable, hence the ‡ stories. Left out: the San girl who made the stars (the text is about a girl's
+  usable, hence the ‡ stories. Two Anansi stories are ‡ too: Barker and Sinclair's West African
+  Folk-Tales (1917) has them, but Cecilia Sinclair's death date is unknown. Two of Ellis's Yoruba
+  tortoise tales (III and VI) are used whole, early-band so not retold; Adun and Buje (a rape) is
+  left out. Left out: the San girl who made the stars (the text is about a girl's
   first seclusion) and the Moon and the hare as the |xam tell it (the hare's human flesh), Dogon
   cosmology, Mbaba Mwana Waresa, Wagadu's snake and the Mbundu Sudika-mbambi. Brer Rabbit is retold,
   not taken from Harris, whose plantation frame and minstrel dialect the plan ruled out.
@@ -567,8 +577,12 @@ fine)`.
   Sedna is `mature-themes` (her father cuts off her fingers; her dogs maim him); the retelling keeps
   the fingers becoming the sea animals and leaves out the dogs. Swanton (d. 1958), Parker (d. 1955),
   Speck (d. 1950) and Rasmussen's translator (death date unknown) aren't public domain everywhere,
-  hence the ‡ stories; Curtin's Wintu Olelbis, Cushing's Zuñi creation and Kanati and Selu (the boys kill their mother) are
-  left out. White Buffalo Calf Woman is left out, as agreed.
+  hence the ‡ stories; Curtin's Wintu Olelbis and Kanati and Selu (the boys kill their mother) are
+  left out. Cushing (d. 1900) gives the Zuni emergence, from "Before the beginning of the new-making"
+  to the first sandals; it is `mature-themes` (the earth and sky "lying together", the names of the
+  cave-wombs, the six races of men) and its retelling, which leaves those out, is unflagged. Both
+  carry `livingTradition` "the Zuni". Cushing published what he was told as an initiate, which many
+  Zuni objected to then and since; that is why the plan had left it out. White Buffalo Calf Woman is left out, as agreed.
 - Latin America: Spence (d. 1955), Alexander (d. 1939), and Clements R. Markham (d. 1916) for Ávila's
   Huarochirí narrative (1608) and Sarmiento's History of the Incas (1572). Spence's Popol Vuh is a
   retelling, split into six stories; in it the Twins' father and uncle become the sun and moon, and the
@@ -582,7 +596,9 @@ fine)`.
   Sarmiento's Cañari flood fable (a concubine), his asides and his picture of Viracocha as a white
   man in a priest's robe are left out. Couto de Magalhães's O Selvagem, Koch-Grünberg's Vom Roroima
   zum Orinoco, Garcilaso's Royal Commentaries and Bourne's Pané could not be reached, hence the ‡
-  South American stories; Alexander has the Mapuche flood in one sentence only.
+  South American stories; Alexander has the Mapuche flood in one sentence only. Alexander's Muisca
+  Bochica (from Simón and Piedrahíta) is retold in `myths-andean`, tagged `muisca` and
+  `latin-america`; his comments between the parts are left out.
 - Polynesia: Sir George Grey (d. 1898), Liliuokalani (d. 1917), Westervelt (d. 1939), Thrum (d. 1932),
   George Pratt (d. 1894) for Thomas Powell's Samoan text (Powell d. 1887; John Fraser, its editor, d.
   1904), and William J. Thomson (d. 1909). Grey's legend of Maui is cut into five stories; the episodes
@@ -596,17 +612,24 @@ fine)`.
   Ancient Tahiti, Smith's Hawaiki and Gill's Myths and Songs could not be reached, and Routledge's bird
   cult is ethnography rather than a tale, hence the ‡ Ta'aroa, Kupe, Pania and birdman race.
 - Australia, Melanesia and Micronesia: K. Langloh Parker (d. 1940), who names the Noongahburrah, a
-  Yuwaalaraay (Euahlayi) people, as her storytellers; four of her tales, three retold (their settler
+  Yuwaalaraay (Euahlayi) people, as her storytellers; six of her tales, four retold (their settler
   wording, "the blacks" and "black fellows", is "people" in the retellings and named in the
   originals' notes). Left out: her Seven Sisters (parts are restricted, as the plan says) and the
   tales of a wife taken by force (the rainbow, the turtle) or of cannibals (the morning star); a
-  generic Rainbow Serpent, as the plan says; Bunjil, since Smyth and Howitt could not be reached and
+  generic Rainbow Serpent, as the plan says (no single public-domain text, and sacred); Wirreenun the
+  rainmaker (a ritual practice) and Dinewan and Wahn (a burning); her More Australian Legendary Tales
+  (1898) isn't in the mirrors; Bunjil, since Smyth and Howitt could not be reached and
   the Kulin hold him sacred today. Roland B. Dixon's Oceanic Mythology (d. 1934) is only partly in the
   sacred-texts mirror, so the Melanesian and Micronesian stories are ‡, retold from his summaries
   (of Codrington for Qat, and others) as sacred-texts.com shows them; Codrington, Landtman's Kiwai
   folk-tales and Grimble (d. 1956, public domain everywhere only from 2027) could not be used.
   Dixon's version of To Kabinana's coconut women, which sorts people by skin colour, is left out, and
   so are Sido and Hainuwele (the girl's killing is the story).
+- Chukchi: Waldemar Bogoras (d. 1936), Chukchee Mythology (1910): Raven makes the world, told by
+  Aɛ´ttin·qeu at Mariinsky Post in 1900, stopping before its ending (the first people learn to
+  copulate); Raven making the land from his droppings is kept. Early band, so no retelling. Tagged
+  `chukchi` in East Asia, the region nearest by geography; Persia and Central Asia was the other
+  choice.
 - Content flags and exclusions in the patches are editorial first passes (see each patch's notes);
   `excluded` alone decides the antisemitic-caricature stories.
 
