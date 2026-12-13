@@ -38,11 +38,14 @@ const tags: Tags = {
     { id: 'irish', label: 'Irish', region: 'britain-ireland' },
     { id: 'egyptian', label: 'Ancient Egyptian', region: 'egypt-near-east' },
   ],
-  themes: [{ id: 'animals', label: 'Animals' }],
-  kinds: [],
+  themeGroups: [
+    { id: 'kinds', label: 'Kinds of story' },
+    { id: 'about', label: 'What they’re about' },
+  ],
+  themes: [{ id: 'animals', label: 'Animals', group: 'about' }],
   mythCollections: ['myths-greek', 'myths-roman', 'myths-irish'],
   stories: Object.fromEntries(
-    stories.map((s) => [s.id, { cultures: [cultureOf(s.id)], themes: ['animals'], kinds: [] }]),
+    stories.map((s) => [s.id, { cultures: [cultureOf(s.id)], themes: ['animals'] }]),
   ),
 };
 

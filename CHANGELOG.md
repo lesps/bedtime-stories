@@ -37,6 +37,22 @@ versioning: [SemVer](https://semver.org/).
 
 ### Changed
 
+- One browse taxonomy: the kinds of story joined the themes. `tags.json` drops `kinds` and gains
+  `themeGroups`; each theme names its group, "Kinds of story" (17) or "What they're about" (8).
+  The library's Browse by is Collections / Cultures / Themes, the Themes view has a section per
+  group, and Surprise me filters on kinds of story too (a chip group per theme group). Old
+  `#/tags/kinds/:id` and `?by=kinds` links redirect.
+  - "Tricksters" (kind) and "Tricksters & clever escapes" (theme) are one theme; on the mythology
+    shelf it is assigned by hand (41 myths added; 14 that only word-matching called tricksters dropped), elsewhere by rule.
+  - "Heroes and monsters" is "Heroes and great deeds" (id `heroes`), apart from "Giants, witches &
+    monsters".
+  - New kinds: "Why things are as they are" (Kipling's Just So Stories, except "The Butterfly That
+    Stamped", plus why-myths and a few Grimm tales) and "Transformations".
+  - "Faith & legends", which word-matching gave to 371 of 523 myths, is "Faith & sacred stories":
+    every story with a `livingTradition`, plus saints' and pious legends by hand.
+  - Fables, wishes, kindness rewarded, greed punished, fools and journeys are kinds of story now.
+  - Every listed myth has at least one kind of story: the 186 without one were typed by hand
+    (`STORY_THEMES` in `tag_stories.py`), and the script refuses a myth left out.
 - README: the count of "Simply Told" collections had drifted (it said twenty-seven); it now matches
   `build_simplified.py`.
 - The sacred-texts.com page reader, passage cutter and fix-up helper moved from

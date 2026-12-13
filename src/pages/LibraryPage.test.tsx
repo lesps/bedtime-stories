@@ -155,18 +155,27 @@ describe('LibraryPage', () => {
     expect(screen.queryByRole('link', { name: /The Aesop for Children/ })).not.toBeInTheDocument();
   });
 
-  it('browses by kind of story, in the order the kinds are defined, counting listed stories', async () => {
+  it('groups themes: kinds of story in their defined order, then the rest by size', async () => {
     renderApp('/', createStore(localStorage), {}, versionsData);
-    await userEvent.click(await screen.findByRole('radio', { name: 'Kinds of story' }));
-    const cards = screen
-      .getAllByRole('link')
-      .filter((a) => a.getAttribute('href')?.startsWith('/tags/kinds/'));
-    expect(cards.map((a) => a.querySelector('.collection-title')?.textContent)).toEqual([
-      'Heroes and monsters',
-      'Love stories',
-    ]);
-    expect(cards[0]).toHaveTextContent('1 story');
-    expect(cards[1]).toHaveTextContent('2 stories');
+    await userEvent.click(await screen.findByRole('radio', { name: 'Themes' }));
+    const titles = (name: string) =>
+      within(screen.getByRole('list', { name }))
+        .getAllByRole('link')
+        .map((a) => a.querySelector('.collection-title')?.textContent);
+    expect(screen.getByRole('heading', { name: 'Kinds of story' })).toBeVisible();
+    expect(titles('Kinds of story')).toEqual(['Heroes and great deeds', 'Love stories']);
+    expect(titles('What they’re about')).toEqual(['Brothers, sisters & family', 'Animals']);
+    const love = within(screen.getByRole('list', { name: 'Kinds of story' })).getByRole('link', {
+      name: /Love stories/,
+    });
+    expect(love).toHaveAttribute('href', '/tags/themes/love');
+    expect(love).toHaveTextContent('2 stories');
+    expect(screen.queryByRole('radio', { name: 'Kinds of story' })).not.toBeInTheDocument();
+  });
+
+  it('opens the themes for an old ?by=kinds link', async () => {
+    renderApp('/?by=kinds', createStore(localStorage), {}, versionsData);
+    expect(await screen.findByRole('radio', { name: 'Themes' })).toBeChecked();
   });
 
   it('finds stories by kind of story in search', async () => {

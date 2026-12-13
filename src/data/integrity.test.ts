@@ -50,33 +50,61 @@ describe('compendium integrity', () => {
     for (const id of tags.mythCollections) expect(ids.has(id), id).toBe(true);
   });
 
-  it('gives known kinds of story only to myths, and uses every kind', () => {
-    const kinds = new Set(tags.kinds.map((k) => k.id));
-    const myths = new Set(tags.mythCollections);
-    const used = new Set<string>();
-    for (const entry of index.stories) {
-      const own = tags.stories[entry.id]?.kinds ?? [];
-      // An original elsewhere (Lang's Perseus) takes its myth retelling's kinds.
-      if (!myths.has(entry.collectionId) && !entry.simplifiedId) expect(own, entry.id).toEqual([]);
-      for (const k of own) {
-        expect(kinds.has(k), `${entry.id}: ${k}`).toBe(true);
-        used.add(k);
-      }
-    }
-    for (const k of tags.kinds) expect(used.has(k.id), k.id).toBe(true);
+  it('puts every theme in a known group, kinds of story first, and uses every group', () => {
+    const groups = tags.themeGroups.map((g) => g.id);
+    expect(groups[0]).toBe('kinds');
+    for (const t of tags.themes) expect(groups, t.id).toContain(t.group);
+    for (const g of groups)
+      expect(
+        tags.themes.some((t) => t.group === g),
+        g,
+      ).toBe(true);
   });
 
-  it('gives an original the same kinds of story as its retelling', () => {
+  it('gives every listed myth at least one kind of story', () => {
+    const myths = new Set(tags.mythCollections);
+    const kinds = new Set(tags.themes.filter((t) => t.group === 'kinds').map((t) => t.id));
     for (const entry of index.stories)
-      if (entry.simplifiedId)
-        expect(tags.stories[entry.id]?.kinds, entry.id).toEqual(
-          tags.stories[entry.simplifiedId]?.kinds,
-        );
+      if (myths.has(entry.collectionId) && !entry.simplifiedId)
+        expect(
+          tags.stories[entry.id]?.themes.some((t) => kinds.has(t)),
+          entry.id,
+        ).toBe(true);
+  });
+
+  it('gives an original the hand-assigned kinds of story of its retelling', () => {
+    // HAND_ONLY in tools/tag_stories.py, plus tricksters, which is by hand on the mythology shelf.
+    const hand = new Set([
+      'creation',
+      'why',
+      'sky',
+      'gifts',
+      'heroes',
+      'land-of-the-dead',
+      'transformations',
+      'founders',
+      'love',
+      'legends',
+      'tricksters',
+    ]);
+    const own = (id: string) => tags.stories[id]?.themes.filter((t) => hand.has(t));
+    for (const entry of index.stories)
+      if (entry.simplifiedId) expect(own(entry.id), entry.id).toEqual(own(entry.simplifiedId));
+  });
+
+  it('files every story sacred to a living tradition under Faith & sacred stories', () => {
+    for (const entry of index.stories) {
+      const story = JSON.parse(readFileSync(join(root, 'stories', `${entry.id}.json`), 'utf8')) as {
+        livingTradition?: string;
+      };
+      if (story.livingTradition)
+        expect(tags.stories[entry.id]?.themes, entry.id).toContain('legends');
+    }
   });
 
   it('never tags a journey to the land of the dead as gentle', () => {
     const dead = Object.entries(tags.stories).filter(([, t]) =>
-      t.kinds.includes('land-of-the-dead'),
+      t.themes.includes('land-of-the-dead'),
     );
     expect(dead.length).toBeGreaterThan(0);
     for (const [id, t] of dead) expect(t.themes, id).not.toContain('gentle');

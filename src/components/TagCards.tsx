@@ -29,8 +29,8 @@ function Card({
 
 /**
  * One card per tag with its listed-story count; tags with no listed stories are left out.
- * Cultures are grouped under their regions, each heading linking to the region's page; kinds of
- * story keep the order they are defined in.
+ * Cultures are grouped under their regions, each heading linking to the region's page. Themes are
+ * grouped too: the kinds of story keep the order they are defined in, the rest go by size.
  */
 export function TagCards({ kind }: { kind: TagKind }) {
   const { tags, tagsOf } = useIndex();
@@ -57,14 +57,25 @@ export function TagCards({ kind }: { kind: TagKind }) {
       </div>
     );
 
-  // Kinds of story read best in their own order (creation first); themes go by size.
-  const defs = tags[kind].filter((d) => counts.get(d.id));
-  if (kind === 'themes') defs.sort((a, b) => counts.get(b.id)! - counts.get(a.id)!);
   return (
-    <ul className="collections tag-cards">
-      {defs.map((d) => (
-        <Card key={d.id} kind={kind} id={d.id} label={d.label} count={counts.get(d.id)!} />
-      ))}
-    </ul>
+    <div className="region-groups">
+      {tags.themeGroups.map((group, i) => {
+        const defs = tags.themes.filter((d) => d.group === group.id && counts.get(d.id));
+        if (i > 0) defs.sort((a, b) => counts.get(b.id)! - counts.get(a.id)!);
+        if (defs.length === 0) return null;
+        return (
+          <section key={group.id} aria-labelledby={`themes-${group.id}`}>
+            <h3 id={`themes-${group.id}`} className="region-heading">
+              {group.label}
+            </h3>
+            <ul className="collections tag-cards" aria-label={group.label}>
+              {defs.map((d) => (
+                <Card key={d.id} kind={kind} id={d.id} label={d.label} count={counts.get(d.id)!} />
+              ))}
+            </ul>
+          </section>
+        );
+      })}
+    </div>
   );
 }

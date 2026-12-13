@@ -94,9 +94,9 @@ describe('ReaderPage', () => {
     await screen.findByText('The Hound of Culann begins here.');
     expect(
       within(screen.getByRole('list', { name: 'Tags' })).getByRole('link', {
-        name: 'Heroes and monsters',
+        name: 'Heroes and great deeds',
       }),
-    ).toHaveAttribute('href', '/tags/kinds/heroes-monsters');
+    ).toHaveAttribute('href', '/tags/themes/heroes');
   });
 
   it('links other visible versions of the same tale', async () => {
