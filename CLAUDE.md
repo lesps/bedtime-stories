@@ -183,7 +183,8 @@ such as `egy` for Ancient Egyptian). Each story entry has `id` (`<collectionId>-
 `moral`, `blocks` (`p | verse | moral | heading | note | image`; image `src` is relative to
 `compendium/`, JPEG or WebP, `alt` may be empty = decorative) and optional `firstPublished`,
 `source` (per-book, Potter), `originalTitle` (Hunt) and `livingTradition` (who holds the story
-sacred today, e.g. "Jews and Christians"). Everything is validated with zod on load;
+sacred today, e.g. "Jews and Christians") with an optional `traditionNote` (`{ text, url }`: how the
+text came to be written down, shown under that line with a Read more link; a retelling inherits it). Everything is validated with zod on load;
 failures throw `DataError` (`kind: network | http | invalid`). 1482 stories, 175 collections, ~12 MB
 of story JSON and ~35 MB of illustrations. Tests derive counts from `index.json`; never hardcode
 them.
@@ -582,7 +583,8 @@ fine)`.
   to the first sandals; it is `mature-themes` (the earth and sky "lying together", the names of the
   cave-wombs, the six races of men) and its retelling, which leaves those out, is unflagged. Both
   carry `livingTradition` "the Zuni". Cushing published what he was told as an initiate, which many
-  Zuni objected to then and since; that is why the plan had left it out. White Buffalo Calf Woman is left out, as agreed.
+  Zuni objected to; that is why the plan had left it out. Both versions carry a `traditionNote`
+  saying so, linking to Cushing's Wikipedia article. White Buffalo Calf Woman is left out, as agreed.
 - Latin America: Spence (d. 1955), Alexander (d. 1939), and Clements R. Markham (d. 1916) for Ávila's
   Huarochirí narrative (1608) and Sarmiento's History of the Incas (1572). Spence's Popol Vuh is a
   retelling, split into six stories; in it the Twins' father and uncle become the sun and moon, and the

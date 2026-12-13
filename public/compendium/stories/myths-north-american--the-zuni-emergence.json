@@ -94,6 +94,10 @@
  "adaptedBy": "Claude (Anthropic), 2026",
  "adaptedFrom": "cushing-zuni--the-genesis-of-the-worlds",
  "livingTradition": "the Zuni",
+ "traditionNote": {
+  "text": "Many Zuni objected to Cushing writing down and publishing what he learned of their sacred knowledge, and to the sacred objects he took.",
+  "url": "https://en.wikipedia.org/wiki/Frank_Hamilton_Cushing"
+ },
  "wordCount": 1256,
  "readingMinutes": 7,
  "readingLevel": {

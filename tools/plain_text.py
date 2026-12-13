@@ -45,12 +45,15 @@ def slug(title):
     return re.sub(r"[^a-z0-9]+", "-", plain.lower().replace("'", "")).strip("-")
 
 
-def make_story(collection, order, title, blocks, *, work_id=None, note=None, flags=(), living=None, **extra):
+def make_story(collection, order, title, blocks, *, work_id=None, note=None, flags=(), living=None,
+               tradition_note=None, **extra):
     story = {"id": f"{collection['id']}--{slug(title)}", "collectionId": collection["id"], "order": order,
              "title": title, "origin": None, "excluded": False, "flags": list(flags), "moral": None,
              "blocks": ([{"type": "note", "text": note}] if note else []) + blocks, "workId": work_id, **extra}
     if living:
         story["livingTradition"] = living
+    if tradition_note:
+        story["traditionNote"] = tradition_note
     return finish(story)
 
 

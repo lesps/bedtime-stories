@@ -9,8 +9,9 @@ Cushing lived at Zuni Pueblo, in western New Mexico, from 1879 to 1884. The stor
 first section of his myths, "The Genesis of the Worlds", to the people's first days in the light,
 where "The Origin of Priests and of Knowledge" begins and the rest of the migration follows.
 Cushing's section titles, set in capitals, become headings. Writes `cushing-zuni`, its story marked
-`livingTradition` and `mature-themes` (the earth and sky "lying together", the names of the
-cave-wombs, the six races of men).
+`livingTradition` (with a `traditionNote` on the controversy over his publishing it) and
+`mature-themes` (the earth and sky "lying together", the names of the cave-wombs, the six races of
+men).
 """
 import sys
 from pathlib import Path
@@ -23,6 +24,10 @@ from sacred_texts import run  # noqa: E402
 CUSHING = {"id": "cushing-zuni", "title": "Outlines of Zuñi Creation Myths", "author": "Frank Hamilton Cushing",
            "contributor": None, "firstPublished": 1896, "source": "https://www.gutenberg.org/ebooks/48342",
            "originalLanguage": "zun", "license": "Public domain in the USA", "language": "en"}
+# Shown under "sacred to the Zuni" in the reader, and inherited by the retelling.
+TRADITION_NOTE = {"text": "Many Zuni objected to Cushing writing down and publishing what he learned of their "
+                          "sacred knowledge, and to the sacred objects he took.",
+                  "url": "https://en.wikipedia.org/wiki/Frank_Hamilton_Cushing"}
 NOTE = ("Frank Hamilton Cushing lived at Zuni Pueblo, in western New Mexico, from 1879 to 1884, and wrote "
         "this down from the stories its priests told. Áwonawílona is the maker of all; Póshaiyaŋk‘ya is the "
         "first and wisest of men; the Beloved Twain are the twin war gods, sons of the Sun-father. The four "
@@ -50,7 +55,7 @@ def main(src):
     if used != set(HEADINGS):
         raise SystemExit(f"headings not found: {set(HEADINGS) - used}")
     stories = [make_story(CUSHING, 1, "The Genesis of the Worlds", blocks, work_id="zuni-emergence", note=NOTE,
-                          flags=["mature-themes"], living="the Zuni")]
+                          flags=["mature-themes"], living="the Zuni", tradition_note=TRADITION_NOTE)]
     index = load_index()
     upsert_collection(index, CUSHING, stories)
     report(stories)

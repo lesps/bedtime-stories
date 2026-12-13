@@ -30,6 +30,10 @@ versioning: [SemVer](https://semver.org/).
   the world from Bogoras's Chukchee Mythology (new `bogoras-chukchee`,
   `tools/extract_siberian.py`); and two ‡ Anansi stories in `myths-african`. New cultures `zuni`,
   `muisca` and `chukchi` (128 in all); 1482 stories in 175 collections.
+- A story may carry `traditionNote` (`{ text, url }`), shown in the reader under the "sacred to"
+  line with a Read more link, and inherited by its retelling. The Zuni emergence uses it for the
+  Zuni objections to Cushing's publishing it. Integrity test: only on a story with
+  `livingTradition`, an https link, the same on both versions.
 
 ### Changed
 

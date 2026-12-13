@@ -142,6 +142,26 @@ describe('ReaderPage', () => {
     ).toBeInTheDocument();
   });
 
+  it('adds a note on the tradition with a link to read more, under the sacred line', async () => {
+    renderApp('/s/aesop--the-heron', createStore(localStorage), {
+      'aesop--the-heron': {
+        ...fixtureStoryBodies['aesop--the-heron']!,
+        livingTradition: 'the Zuni',
+        traditionNote: {
+          text: 'Many Zuni objected to this being published.',
+          url: 'https://en.wikipedia.org/wiki/Frank_Hamilton_Cushing',
+        },
+      },
+    });
+    expect(
+      await screen.findByText(/Many Zuni objected to this being published\./),
+    ).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Read more' })).toHaveAttribute(
+      'href',
+      'https://en.wikipedia.org/wiki/Frank_Hamilton_Cushing',
+    );
+  });
+
   it('has no such line for other stories', async () => {
     renderApp('/s/aesop--the-heron');
     await screen.findByText('The Heron begins here.');
